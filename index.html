@@ -41,13 +41,13 @@ nav a{font-size:11px;color:#a66e82;text-decoration:none;padding:8px 12px;border:
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
 
 /* Секретные летающие сердечки */
-.heart-hunt{position:fixed;inset:0;z-index:8;pointer-events:none;overflow:hidden}
-.floating-heart{position:absolute;pointer-events:auto;border:0;background:transparent;padding:8px;font-size:25px;line-height:1;cursor:pointer;opacity:.82;filter:drop-shadow(0 3px 5px #9f647022);animation:heart-drift 7s ease-in-out infinite alternate;transition:transform .25s,opacity .25s}
+.heart-hunt{position:fixed;inset:0;z-index:15;pointer-events:none;overflow:hidden}
+.floating-heart{position:absolute;pointer-events:auto;touch-action:manipulation;border:0;background:transparent;padding:10px;font-size:29px;line-height:1;cursor:pointer;opacity:.92;filter:drop-shadow(0 3px 5px #9f647022);animation:heart-drift 7s ease-in-out infinite alternate;transition:transform .25s,opacity .25s}
 .floating-heart:hover{transform:scale(1.35) rotate(12deg)}
 .floating-heart.pink{color:#e99bb6}.floating-heart.lilac{color:#b7a0d8}
 .floating-heart.collected{opacity:0;transform:scale(1.8);pointer-events:none}
 @keyframes heart-drift{0%{translate:0 0;rotate:-12deg}100%{translate:12px -28px;rotate:13deg}}
-.heart-counter{position:fixed;right:13px;bottom:13px;z-index:9;background:#fffafcE8;border:1px solid #efd9e2;border-radius:22px;padding:9px 13px;font-size:11px;color:#98717f;box-shadow:0 5px 18px #9f647015;pointer-events:none;backdrop-filter:blur(8px)}
+.heart-counter{position:fixed;right:13px;bottom:13px;z-index:16;background:#fffafcE8;border:1px solid #efd9e2;border-radius:22px;padding:9px 13px;font-size:11px;color:#98717f;box-shadow:0 5px 18px #9f647015;pointer-events:none;backdrop-filter:blur(8px)}
 .heart-counter b{font-weight:600}.heart-counter .p{color:#d77e9e}.heart-counter .l{color:#9e86c7}
 @media(max-width:600px){.floating-heart{font-size:22px}.heart-counter{font-size:10px;right:8px;bottom:8px;padding:8px 10px}}
 </style></head>
@@ -165,8 +165,16 @@ function startHeartHunt(){
    document.getElementById(type+'Count').textContent=heartSets[type].count;
    if(heartSets[type].count>=5&&!heartSets[type].unlocked){
     heartSets[type].unlocked=true;
-    // Открываем вкладку прямо из нажатия, чтобы браузер не заблокировал её.
-    window.open(heartSets[type].page,'_blank','noopener');
+    // Открываем вкладку прямо из нажатия через ссылку — так мобильные браузеры
+    // реже блокируют переход как всплывающее окно.
+    const link=document.createElement('a');
+    link.href=heartSets[type].page;
+    link.target='_blank';
+    link.rel='noopener';
+    link.style.display='none';
+    document.body.appendChild(link);
+    link.click();
+    link.remove();
    }
   });
   layer.appendChild(btn);
