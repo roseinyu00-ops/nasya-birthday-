@@ -42,12 +42,11 @@ nav a{font-size:11px;color:#a66e82;text-decoration:none;padding:8px 12px;border:
 
 /* Плавные секретные сердечки: закреплены относительно окна, а не страницы */
 .heart-hunt{position:fixed;inset:0;width:100vw;height:100vh;height:100dvh;z-index:4;pointer-events:none;overflow:hidden}
-.floating-heart{position:fixed;pointer-events:auto;touch-action:manipulation;border:0;background:transparent;padding:9px;font:25px/1 'DM Sans',sans-serif;cursor:pointer;opacity:.66;filter:blur(.18px) drop-shadow(0 2px 7px #b9859828);will-change:transform;animation:heart-drift 23s ease-in-out infinite;transition:opacity .5s ease,filter .5s ease}
+.floating-heart{position:fixed;pointer-events:auto;touch-action:manipulation;border:0;background:transparent;padding:9px;font:25px/1 'DM Sans',sans-serif;cursor:pointer;opacity:.66;filter:blur(.2px) drop-shadow(0 2px 7px #b9859828);will-change:transform;transition:opacity .5s ease,filter .5s ease}
 .floating-heart:hover{opacity:.9;filter:blur(0) drop-shadow(0 3px 9px #b9859838)}
 .floating-heart.pink{color:#d9a0b1;text-shadow:0 0 9px #f4dce4a8}
 .floating-heart.lilac{color:#b7a7ca;text-shadow:0 0 9px #e8e0f1a8}
-.floating-heart.collected{opacity:0;transform:scale(1.65);pointer-events:none;animation:none}
-@keyframes heart-drift{0%{transform:translate3d(0,0,0) rotate(-10deg) scale(.94)}25%{transform:translate3d(48px,-54px,0) rotate(2deg) scale(1.02)}50%{transform:translate3d(-18px,-105px,0) rotate(11deg) scale(1.06)}75%{transform:translate3d(-66px,-48px,0) rotate(-3deg) scale(.98)}100%{transform:translate3d(0,0,0) rotate(-10deg) scale(.94)}}
+.floating-heart.collected{opacity:0;transform:scale(1.65);pointer-events:none}
 .heart-counter{position:fixed;right:13px;bottom:13px;z-index:5;background:#fffafce8;border:1px solid #efdfe5;border-radius:22px;padding:8px 12px;font-size:10px;color:#987f88;box-shadow:0 3px 12px #9f64700d;pointer-events:none;backdrop-filter:blur(8px)}
 .heart-counter b{font-weight:600}.heart-counter .p{color:#c88e9f}.heart-counter .l{color:#a99abd}
 @media(max-width:600px){.floating-heart{font-size:23px;padding:7px}.heart-counter{font-size:9px;right:8px;bottom:8px;padding:7px 9px}}
@@ -165,8 +164,7 @@ function startHeartHunt(){
   btn.type='button';btn.className='floating-heart '+type;btn.textContent='♥';
   btn.setAttribute('aria-label',type==='pink'?'Собрать розовое сердечко':'Собрать сиреневое сердечко');
   btn.style.left=p.x+'vw';btn.style.top=p.y+'vh';
-  btn.style.animationDelay=(-i*1.9)+'s';
-  btn.style.animationDuration=(21+(i%5)*2.2)+'s';
+  btn.dataset.floatIndex=String(i);
   btn.addEventListener('click',()=>{
    if(btn.classList.contains('collected'))return;
    btn.classList.add('collected');heartSets[type].count++;
@@ -180,6 +178,23 @@ function startHeartHunt(){
   });
   layer.appendChild(btn);
  });
+ // Smooth independent floating: continuous sine curves, no keyframe resets.
+ const hearts=[...layer.querySelectorAll('.floating-heart')];
+ let start=null;
+ function floatHearts(now){
+  if(start===null)start=now;
+  const t=(now-start)/1000;
+  hearts.forEach((heart,i)=>{
+   if(heart.classList.contains('collected'))return;
+   const a=i*1.73, speed=.075+(i%5)*.006;
+   const dx=Math.sin(t*speed+a)*window.innerWidth*.105+Math.sin(t*speed*.47+a*1.9)*window.innerWidth*.035;
+   const dy=Math.cos(t*speed*.81+a*1.31)*window.innerHeight*.105+Math.sin(t*speed*.39+a)*window.innerHeight*.035;
+   const tilt=Math.sin(t*speed*.65+a)*7;
+   heart.style.transform='translate3d('+dx+'px,'+dy+'px,0) rotate('+tilt+'deg)';
+  });
+  requestAnimationFrame(floatHearts);
+ }
+ requestAnimationFrame(floatHearts);
 }
 
 document.addEventListener('DOMContentLoaded',()=>{renderQuestion();});
