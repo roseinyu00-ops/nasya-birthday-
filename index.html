@@ -42,12 +42,12 @@ nav a{font-size:11px;color:#a66e82;text-decoration:none;padding:8px 12px;border:
 
 /* Плавные секретные сердечки: закреплены относительно окна, а не страницы */
 .heart-hunt{position:fixed;inset:0;width:100vw;height:100vh;height:100dvh;z-index:4;pointer-events:none;overflow:hidden}
-.floating-heart{position:fixed;pointer-events:auto;touch-action:manipulation;border:0;background:transparent;padding:8px;font:26px/1 'DM Sans',sans-serif;cursor:pointer;opacity:.82;filter:drop-shadow(0 2px 5px #b985981c);will-change:transform;animation:heart-float 8s ease-in-out infinite alternate;transition:opacity .35s ease,filter .35s ease}
-.floating-heart:hover{opacity:1;filter:drop-shadow(0 3px 8px #b9859830)}
-.floating-heart.pink{color:#d9a0b1;text-shadow:0 0 7px #f4dce4a8}
-.floating-heart.lilac{color:#b7a7ca;text-shadow:0 0 7px #e8e0f1a8}
+.floating-heart{position:fixed;pointer-events:auto;touch-action:manipulation;border:0;background:transparent;padding:9px;font:25px/1 'DM Sans',sans-serif;cursor:pointer;opacity:.66;filter:blur(.18px) drop-shadow(0 2px 7px #b9859828);will-change:transform;animation:heart-drift 23s ease-in-out infinite;transition:opacity .5s ease,filter .5s ease}
+.floating-heart:hover{opacity:.9;filter:blur(0) drop-shadow(0 3px 9px #b9859838)}
+.floating-heart.pink{color:#d9a0b1;text-shadow:0 0 9px #f4dce4a8}
+.floating-heart.lilac{color:#b7a7ca;text-shadow:0 0 9px #e8e0f1a8}
 .floating-heart.collected{opacity:0;transform:scale(1.65);pointer-events:none;animation:none}
-@keyframes heart-float{0%{transform:translate3d(0,0,0) rotate(-8deg) scale(.96)}50%{transform:translate3d(10px,-22px,0) rotate(3deg) scale(1.04)}100%{transform:translate3d(-7px,-43px,0) rotate(9deg) scale(1)}}
+@keyframes heart-drift{0%{transform:translate3d(0,0,0) rotate(-10deg) scale(.94)}25%{transform:translate3d(48px,-54px,0) rotate(2deg) scale(1.02)}50%{transform:translate3d(-18px,-105px,0) rotate(11deg) scale(1.06)}75%{transform:translate3d(-66px,-48px,0) rotate(-3deg) scale(.98)}100%{transform:translate3d(0,0,0) rotate(-10deg) scale(.94)}}
 .heart-counter{position:fixed;right:13px;bottom:13px;z-index:5;background:#fffafce8;border:1px solid #efdfe5;border-radius:22px;padding:8px 12px;font-size:10px;color:#987f88;box-shadow:0 3px 12px #9f64700d;pointer-events:none;backdrop-filter:blur(8px)}
 .heart-counter b{font-weight:600}.heart-counter .p{color:#c88e9f}.heart-counter .l{color:#a99abd}
 @media(max-width:600px){.floating-heart{font-size:23px;padding:7px}.heart-counter{font-size:9px;right:8px;bottom:8px;padding:7px 9px}}
@@ -156,17 +156,17 @@ function startHeartHunt(){
  document.getElementById('heartCounter').hidden=false;
  const layer=document.getElementById('heartHunt');
  const spots=[
-  {x:2,y:18},{x:4,y:43},{x:2,y:72},{x:7,y:87},
-  {x:94,y:22},{x:97,y:49},{x:93,y:69},{x:97,y:85},
-  {x:3,y:57},{x:95,y:35},{x:6,y:29},{x:94,y:79}
+  {x:12,y:18},{x:31,y:34},{x:52,y:15},{x:72,y:31},
+  {x:88,y:17},{x:19,y:57},{x:43,y:72},{x:66,y:58},
+  {x:84,y:76},{x:9,y:84},{x:56,y:89},{x:91,y:48}
  ];
  spots.forEach((p,i)=>{
   const type=i%2===0?'pink':'lilac',btn=document.createElement('button');
   btn.type='button';btn.className='floating-heart '+type;btn.textContent='♥';
   btn.setAttribute('aria-label',type==='pink'?'Собрать розовое сердечко':'Собрать сиреневое сердечко');
   btn.style.left=p.x+'vw';btn.style.top=p.y+'vh';
-  btn.style.animationDelay=(-i*1.31)+'s';
-  btn.style.animationDuration=(7.5+(i%5)*1.3)+'s';
+  btn.style.animationDelay=(-i*1.9)+'s';
+  btn.style.animationDuration=(21+(i%5)*2.2)+'s';
   btn.addEventListener('click',()=>{
    if(btn.classList.contains('collected'))return;
    btn.classList.add('collected');heartSets[type].count++;
