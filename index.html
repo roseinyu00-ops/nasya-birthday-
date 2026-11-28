@@ -136,7 +136,7 @@ function answer(n){
  buttons.forEach((btn,i)=>{btn.disabled=true;if(i===item.correct)btn.classList.add('correct');else if(i===n)btn.classList.add('wrong');});
  const result=document.getElementById('result');
  if(n===item.correct){quizScore++;result.textContent='Верно! '+item.ok;}
- else result.textContent='Почти! Правильный ответ подсвечен ♡';
+ else result.textContent='ты даун, мы больше не элпе';
  if(quizIndex<quizQuestions.length-1)document.getElementById('quizNext').style.display='inline-block';
  else{
   result.textContent='Твой результат: '+quizScore+' из '+quizQuestions.length+'. '+(quizScore===quizQuestions.length?'Идеально! Ты главный эксперт по нашей дружбе! ♡':quizScore>=4?'Очень даже неплохо! Но нам ещё есть что вспомнить вместе. ♡':'Ничего страшного — впереди ещё миллион общих историй. Люблю тебя! ♡');
