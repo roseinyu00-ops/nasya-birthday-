@@ -42,10 +42,11 @@ nav a{font-size:11px;color:#a66e82;text-decoration:none;padding:8px 12px;border:
 
 /* Плавные секретные сердечки: закреплены относительно окна, а не страницы */
 .heart-hunt{position:fixed;inset:0;width:100vw;height:100vh;height:100dvh;z-index:1;pointer-events:none;overflow:hidden}
-.floating-heart{position:fixed;pointer-events:auto;touch-action:manipulation;border:0;background:transparent;padding:9px;font:25px/1 'DM Sans',sans-serif;cursor:pointer;opacity:.66;filter:blur(.2px) drop-shadow(0 2px 7px #b9859828);will-change:transform;transition:opacity .5s ease,filter .5s ease}
-.floating-heart:hover{opacity:.9;filter:blur(0) drop-shadow(0 3px 9px #b9859838)}
-.floating-heart.pink{color:#d9a0b1;text-shadow:0 0 9px #f4dce4a8}
-.floating-heart.lilac{color:#b7a7ca;text-shadow:0 0 9px #e8e0f1a8}
+.floating-heart{position:fixed;pointer-events:none;touch-action:manipulation;border:0;background:transparent;padding:8px;font:22px/1 'DM Sans',sans-serif;cursor:default;opacity:.34;filter:blur(.25px) drop-shadow(0 1px 4px #b985981c);will-change:transform;transition:opacity .4s ease,filter .4s ease}
+.floating-heart.target{pointer-events:auto;cursor:pointer;opacity:.9;font-size:25px;filter:blur(0) drop-shadow(0 0 7px #e7b6c8a8);text-shadow:0 0 5px #fff,0 0 11px currentColor}
+.floating-heart.target:after{content:"";position:absolute;inset:-7px;border-radius:50%;background:radial-gradient(circle,#fff8 0%,transparent 72%);z-index:-1;pointer-events:none}
+.floating-heart.pink{color:#d9a0b1}
+.floating-heart.lilac{color:#b7a7ca}
 .floating-heart.collected{opacity:0;transform:scale(1.65);pointer-events:none}
 .heart-counter{position:fixed;right:13px;bottom:13px;z-index:5;background:#fffafce8;border:1px solid #efdfe5;border-radius:22px;padding:8px 12px;font-size:10px;color:#987f88;box-shadow:0 3px 12px #9f64700d;pointer-events:none;backdrop-filter:blur(8px)}
 .heart-counter b{font-weight:600}.heart-counter .p{color:#c88e9f}.heart-counter .l{color:#a99abd}
@@ -155,18 +156,26 @@ function startHeartHunt(){
  document.getElementById('heartCounter').hidden=false;
  const layer=document.getElementById('heartHunt');
  const spots=[
-  {x:12,y:18},{x:31,y:34},{x:52,y:15},{x:72,y:31},
-  {x:88,y:17},{x:19,y:57},{x:43,y:72},{x:66,y:58},
-  {x:84,y:76},{x:9,y:84},{x:56,y:89},{x:91,y:48}
+  {x:5,y:12},{x:17,y:22},{x:29,y:12},{x:42,y:23},{x:56,y:13},{x:69,y:22},{x:82,y:12},{x:94,y:24},
+  {x:10,y:39},{x:23,y:49},{x:36,y:38},{x:49,y:51},{x:62,y:39},{x:75,y:50},{x:88,y:40},{x:97,y:55},
+  {x:4,y:68},{x:17,y:80},{x:30,y:67},{x:43,y:82},{x:57,y:68},{x:70,y:80},{x:83,y:68},{x:95,y:82},
+  {x:8,y:91},{x:25,y:94},{x:41,y:91},{x:59,y:94},{x:76,y:91},{x:91,y:94},
+  {x:13,y:30},{x:34,y:28},{x:53,y:31},{x:73,y:30},{x:90,y:31},
+  {x:7,y:56},{x:27,y:58},{x:47,y:60},{x:67,y:57},{x:87,y:59},
+  {x:18,y:72},{x:39,y:73},{x:60,y:74},{x:80,y:73},{x:96,y:14},
+  {x:3,y:48},{x:31,y:88},{x:51,y:8},{x:72,y:88},{x:98,y:68}
  ];
+ const targetIndexes=new Set([2,7,11,16,20,24,28,33,38,43]);
  spots.forEach((p,i)=>{
+  const isTarget=targetIndexes.has(i);
   const type=i%2===0?'pink':'lilac',btn=document.createElement('button');
-  btn.type='button';btn.className='floating-heart '+type;btn.textContent='♥';
-  btn.setAttribute('aria-label',type==='pink'?'Собрать розовое сердечко':'Собрать сиреневое сердечко');
+  btn.type='button';btn.className='floating-heart '+type+(isTarget?' target':'');btn.textContent='♥';
+  btn.setAttribute('aria-label',isTarget?(type==='pink'?'Собрать розовое сердечко':'Собрать сиреневое сердечко'):'Сердечко');
   btn.style.left=p.x+'vw';btn.style.top=p.y+'vh';
   btn.dataset.floatIndex=String(i);
+  if(!isTarget){btn.tabIndex=-1;btn.setAttribute('aria-hidden','true');}
   btn.addEventListener('click',()=>{
-   if(btn.classList.contains('collected'))return;
+   if(!isTarget||btn.classList.contains('collected'))return;
    btn.classList.add('collected');heartSets[type].count++;
    document.getElementById(type+'Count').textContent=heartSets[type].count;
    if(heartSets[type].count>=5&&!heartSets[type].unlocked){
@@ -186,10 +195,11 @@ function startHeartHunt(){
   const t=(now-start)/1000;
   hearts.forEach((heart,i)=>{
    if(heart.classList.contains('collected'))return;
-   const a=i*1.73, speed=.075+(i%5)*.006;
-   const dx=Math.sin(t*speed+a)*window.innerWidth*.105+Math.sin(t*speed*.47+a*1.9)*window.innerWidth*.035;
-   const dy=Math.cos(t*speed*.81+a*1.31)*window.innerHeight*.105+Math.sin(t*speed*.39+a)*window.innerHeight*.035;
-   const tilt=Math.sin(t*speed*.65+a)*7;
+   const a=i*1.73, speed=.035+(i%5)*.003;
+   const range=heart.classList.contains('target')?0.035:0.045;
+   const dx=Math.sin(t*speed+a)*window.innerWidth*range+Math.sin(t*speed*.47+a*1.9)*window.innerWidth*.012;
+   const dy=Math.cos(t*speed*.81+a*1.31)*window.innerHeight*range+Math.sin(t*speed*.39+a)*window.innerHeight*.012;
+   const tilt=Math.sin(t*speed*.65+a)*4;
    heart.style.transform='translate3d('+dx+'px,'+dy+'px,0) rotate('+tilt+'deg)';
   });
   requestAnimationFrame(floatHearts);
