@@ -42,8 +42,8 @@ nav a{font-size:11px;color:#a66e82;text-decoration:none;padding:8px 12px;border:
 
 /* Плавные секретные сердечки: закреплены относительно окна, а не страницы */
 .heart-hunt{position:absolute;top:0;left:0;width:100%;height:100%;z-index:1;pointer-events:none;overflow:visible}
-.floating-heart{position:absolute;pointer-events:none;touch-action:manipulation;border:0;background:transparent;padding:8px;font:22px/1 'DM Sans',sans-serif;cursor:default;opacity:.34;filter:blur(.25px) drop-shadow(0 1px 4px #b985981c);will-change:transform;transition:opacity .4s ease,filter .4s ease}
-.floating-heart.target{pointer-events:auto;cursor:pointer;opacity:.9;font-size:25px;filter:blur(0) drop-shadow(0 0 7px #e7b6c8a8);text-shadow:0 0 5px #fff,0 0 11px currentColor}
+.floating-heart{position:absolute;pointer-events:none;touch-action:manipulation;border:0;background:transparent;padding:8px;font:28px/1 'DM Sans',sans-serif;cursor:default;opacity:.34;filter:blur(.25px) drop-shadow(0 1px 4px #b985981c);will-change:transform;transition:opacity .4s ease,filter .4s ease}
+.floating-heart.target{pointer-events:auto;cursor:pointer;opacity:.9;font-size:33px;filter:blur(0) drop-shadow(0 0 7px #e7b6c8a8);text-shadow:0 0 5px #fff,0 0 11px currentColor}
 .floating-heart.target:after{content:"";position:absolute;inset:-7px;border-radius:50%;background:radial-gradient(circle,#fff8 0%,transparent 72%);z-index:-1;pointer-events:none}
 .floating-heart.pink{color:#d9a0b1}
 .floating-heart.lilac{color:#b7a7ca}
@@ -165,7 +165,12 @@ function startHeartHunt(){
   {x:13,y:30},{x:34,y:28},{x:53,y:31},{x:73,y:30},{x:90,y:31},
   {x:7,y:56},{x:27,y:58},{x:47,y:60},{x:67,y:57},{x:87,y:59},
   {x:18,y:72},{x:39,y:73},{x:60,y:74},{x:80,y:73},{x:96,y:14},
-  {x:3,y:48},{x:31,y:88},{x:51,y:8},{x:72,y:88},{x:98,y:68}
+  {x:3,y:48},{x:31,y:88},{x:51,y:8},{x:72,y:88},{x:98,y:68},
+  {x:9,y:5},{x:24,y:16},{x:38,y:7},{x:64,y:8},{x:78,y:17},{x:91,y:6},
+  {x:2,y:27},{x:19,y:35},{x:45,y:34},{x:58,y:27},{x:84,y:35},{x:98,y:29},
+  {x:12,y:45},{x:32,y:43},{x:54,y:46},{x:72,y:43},{x:93,y:48},
+  {x:5,y:63},{x:22,y:64},{x:40,y:65},{x:59,y:62},{x:78,y:64},{x:96,y:61},
+  {x:10,y:84},{x:27,y:78},{x:48,y:86},{x:66,y:79},{x:86,y:87},{x:97,y:96}
  ];
  const targetIndexes=new Set([2,7,11,16,20,24,33,38,43,47]);
  spots.forEach((p,i)=>{
@@ -198,10 +203,10 @@ function startHeartHunt(){
   hearts.forEach((heart,i)=>{
    if(heart.classList.contains('collected'))return;
    const a=i*1.73, speed=.035+(i%5)*.003;
-   const range=heart.classList.contains('target')?0.035:0.045;
-   const dx=Math.sin(t*speed+a)*window.innerWidth*range+Math.sin(t*speed*.47+a*1.9)*window.innerWidth*.012;
-   const dy=Math.cos(t*speed*.81+a*1.31)*window.innerHeight*.035+Math.sin(t*speed*.39+a)*window.innerHeight*.012;
-   const tilt=Math.sin(t*speed*.65+a)*4;
+   const range=heart.classList.contains('target')?0.065:0.075;
+   const dx=Math.sin(t*speed+a)*window.innerWidth*range+Math.sin(t*speed*.47+a*1.9)*window.innerWidth*.022;
+   const dy=Math.cos(t*speed*.81+a*1.31)*window.innerHeight*.065+Math.sin(t*speed*.39+a)*window.innerHeight*.022;
+   const tilt=Math.sin(t*speed*.65+a )*7;
    heart.style.transform='translate3d('+dx+'px,'+dy+'px,0) rotate('+tilt+'deg)';
   });
   requestAnimationFrame(floatHearts);
