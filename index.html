@@ -84,7 +84,7 @@ function openEnvelope(){
  if(envelopeOpened)return;
  envelopeOpened=true;
  const music=document.getElementById('birthdayMusic');
- if(music){music.volume=0.75;const playback=music.play();if(playback&&typeof playback.catch==='function')playback.catch(()=>{});}
+ if(music){music.volume=0.35;const playback=music.play();if(playback&&typeof playback.catch==='function')playback.catch(()=>{});}
  const cover=document.getElementById('cover');
  cover.classList.add('opening');
  document.getElementById('openBtn').textContent='Письмо открывается… ♡';
