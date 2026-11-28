@@ -39,11 +39,6 @@ nav a{font-size:11px;color:#a66e82;text-decoration:none;padding:8px 12px;border:
 .footer{text-align:center;color:#bc8d9d;font:italic 16px 'Playfair Display',serif;margin-top:70px}.spark{color:#d99bb0}
 @media(max-width:600px){.hero{padding:55px 4px}.grid{gap:10px}.photo{padding:7px 7px 23px}.photo .placeholder{font-size:13px}.section h2{font-size:29px}.letter{padding:27px 19px}.cover-title{font-size:30px}.top{font-size:9px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
-
-.music-card{max-width:560px;margin:0 auto;background:#fff;padding:18px;border:1px solid var(--line);box-shadow:0 10px 30px #9f647010;text-align:center}
-.music-card p{font-size:12px;color:#987b84;margin:8px 0 14px}
-.music-card audio{display:block;width:100%;margin:12px auto 4px;accent-color:#bd718c}
-.music-link{display:inline-block;margin-top:12px;color:#a66e82;font-size:11px;text-decoration:none;border-bottom:1px solid #e8c8d2;padding-bottom:3px}
 </style></head>
 <body>
 <div class="cover" id="cover">
@@ -76,7 +71,8 @@ nav a{font-size:11px;color:#a66e82;text-decoration:none;padding:8px 12px;border:
 <section class="section" id="quiz"><div class="section-head"><small>04 · важнейший экзамен</small><h2>Насколько хорошо ты нас знаешь?</h2></div><div class="quiz"><div class="quiz-q" id="question">Чем мы обычно заполняем неловкую тишину?</div><div id="answers"><button onclick="answer(0)">Глубокими разговорами</button><button onclick="answer(1)">«Хей мамасита, нега ай яй яяяй…»</button><button onclick="answer(2)">Театральной паузой</button></div><div class="result" id="result" aria-live="polite"></div></div></section>
 <section class="section" id="secret"><div class="section-head"><small>05 · засекречено</small><h2>Некоторые моменты легендарны</h2></div><p class="intro">Один случай заслуживает отдельного места в нашей истории. Но сначала убедись, что готова.</p><div style="text-align:center"><button class="secretbtn" id="secretBtn" onclick="reveal()">Открыть секретное досье ♡</button></div><div class="secret" id="secretPhoto"><img src="assets/secret-clown.jpg" alt="Секретное досье THE DK INCIDENT"><p>«ЛИЦЕМЕР». Это уже история.</p></div></section>
 <section class="section"><div class="section-head"><small>06 · самое главное</small><h2>Письмо для тебя</h2></div><div class="letter"><div class="write">Моя дорогая Настя,</div><p>Здесь будет твоё личное поздравление. ♡</p><p>Спасибо, что ты есть. Я очень тебя люблю.</p><div class="write">Всегда твоя, я ♡</div></div></section>
-<section class="section" id="music"><div class="section-head"><small>07 · музыка для нас</small><h2>Пусть играет наша песня ♡</h2></div><div class="music-card"><p>маленький музыкальный подарок для тебя ♡</p><audio id="birthdayMusic" preload="auto"><source src="%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D1%8C%20%D1%81%D0%B5%D0%B1%D0%B5%20-%20mzlff,%20pyrokinesis.mp3" type="audio/mpeg">Твой браузер не поддерживает воспроизведение аудио.</audio><p>Нажми на Play — и пусть этот момент будет с музыкой ♡</p></div></section>\n<footer class="footer">сделано с любовью, только для тебя <span class="spark">୨୧</span></footer>
+<audio id="birthdayMusic" preload="auto" style="display:none"><source src="%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D1%8C%20%D1%81%D0%B5%D0%B1%D0%B5%20-%20mzlff,%20pyrokinesis.mp3" type="audio/mpeg"></audio>
+<footer class="footer">сделано с любовью, только для тебя <span class="spark">୨୧</span></footer>
 </main>
 <script>
 let envelopeOpened=false;
