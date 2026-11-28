@@ -75,7 +75,8 @@ nav a{font-size:11px;color:#a66e82;text-decoration:none;padding:8px 12px;border:
 <footer class="footer">сделано с любовью, только для тебя <span class="spark">୨୧</span></footer>
 </main>
 <script>
-let envelopeOpened=false;\nconst quizQuestions=[
+let envelopeOpened=false;
+const quizQuestions=[
  {q:'Где началась наша дружба?',a:['В детском саду','На первом курсе','В музыкальной школе'],correct:0,ok:'С самого детства, представляешь? ♡'},
  {q:'Сколько лет мы учились в одном классе?',a:['Три года','Девять лет','Все одиннадцать'],correct:1,ok:'Целых девять лет бок о бок!'},
  {q:'Какую фразу мы поём, когда повисает неловкая тишина?',a:['«Калинка-малинка»','«Хей мамасита, нега ай яй яяяй…»','«Happy birthday»'],correct:1,ok:'ЭТО НАША КЛАССИКА. Мамасита навсегда.'},
@@ -85,6 +86,21 @@ let envelopeOpened=false;\nconst quizQuestions=[
  {q:'За что я тебя ценю?',a:['Только за смешные видео','За всё. Просто за то, что ты есть','За то, что ты даёшь списывать'],correct:1,ok:'Вот это самый главный правильный ответ. Люблю тебя!'}
 ];
 let quizIndex=0,quizScore=0,quizLocked=false;
+function openEnvelope(){
+ if(envelopeOpened)return;
+ envelopeOpened=true;
+ const music=document.getElementById('birthdayMusic');
+ if(music){music.volume=0.35;const playback=music.play();if(playback&&typeof playback.catch==='function')playback.catch(()=>{});}
+ const cover=document.getElementById('cover');
+ cover.classList.add('opening');
+ document.getElementById('openBtn').textContent='Письмо открывается… ♡';
+ document.getElementById('coverSub').textContent='Для тебя — целая история';
+ setTimeout(()=>{
+  cover.classList.add('gone');
+  document.body.classList.add('opened');
+  window.scrollTo({top:0,behavior:'auto'});
+ },1250);
+}
 function renderQuestion(){
  const item=quizQuestions[quizIndex],answers=document.getElementById('answers');
  document.getElementById('quizProgress').textContent='Вопрос '+(quizIndex+1)+' из '+quizQuestions.length;
@@ -109,33 +125,16 @@ function answer(n){
  else result.textContent='Почти! Правильный ответ подсвечен ♡';
  if(quizIndex<quizQuestions.length-1)document.getElementById('quizNext').style.display='inline-block';
  else{
-  document.getElementById('quizNext').style.display='none';
   result.textContent='Твой результат: '+quizScore+' из '+quizQuestions.length+'. '+(quizScore===quizQuestions.length?'Идеально! Ты главный эксперт по нашей дружбе! ♡':quizScore>=4?'Очень даже неплохо! Но нам ещё есть что вспомнить вместе. ♡':'Ничего страшного — впереди ещё миллион общих историй. Люблю тебя! ♡');
   document.getElementById('quizRestart').style.display='inline-block';
  }
 }
 function nextQuestion(){if(quizIndex<quizQuestions.length-1){quizIndex++;renderQuestion();}}
 function restartQuiz(){quizIndex=0;quizScore=0;renderQuestion();}
-function openEnvelope(){
- if(envelopeOpened)return;
- envelopeOpened=true;
- const music=document.getElementById('birthdayMusic');
- if(music){music.volume=0.35;const playback=music.play();if(playback&&typeof playback.catch==='function')playback.catch(()=>{});}
- const cover=document.getElementById('cover');
- cover.classList.add('opening');
- document.getElementById('openBtn').textContent='Письмо открывается… ♡';
- document.getElementById('coverSub').textContent='Для тебя — целая история';
- setTimeout(()=>{
-  cover.classList.add('gone');
-  document.body.classList.add('opened');
-  window.scrollTo({top:0,behavior:'instant'});
- },1250);
-}
-renderQuestion();}}
-function restartQuiz(){quizIndex=0;quizScore=0;renderQuestion();}
-renderQuestion();\nfunction reveal(){
+function reveal(){
  document.getElementById('secretPhoto').style.display='block';
  document.getElementById('secretBtn').textContent='Назад дороги нет ♡';
 }
+document.addEventListener('DOMContentLoaded',renderQuestion);
 </script>
 </body></html>
