@@ -139,7 +139,7 @@ function answer(n){
  else result.textContent='ты даун, мы больше не элпе';
  if(quizIndex<quizQuestions.length-1)document.getElementById('quizNext').style.display='inline-block';
  else{
-  result.textContent='Твой результат: '+quizScore+' из '+quizQuestions.length+'. '+(quizScore===8?'Идеально! Ты главный эксперт по нашей дружбе! ♡':'позорище, ты не прошла тест на дружбу');
+  result.textContent='Твой результат: '+quizScore+' из '+quizQuestions.length+'. '+(quizScore===8?'позорище, как ты все запомнила. горжусь':'позорище, ты не прошла тест на дружбу');
   document.getElementById('quizRestart').style.display='inline-block';
  }
 }
