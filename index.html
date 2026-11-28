@@ -46,11 +46,9 @@ nav a{font-size:11px;color:#a66e82;text-decoration:none;padding:8px 12px;border:
 .floating-heart.target{z-index:3;pointer-events:auto;cursor:pointer;opacity:.9;font-size:33px;filter:blur(0) drop-shadow(0 0 7px #e7b6c8a8);text-shadow:0 0 5px #fff,0 0 11px currentColor}
 .floating-heart.target:after{content:"";position:absolute;inset:-7px;border-radius:50%;background:radial-gradient(circle,#fff8 0%,transparent 72%);z-index:-1;pointer-events:none}
 .floating-heart.pink{color:#d9a0b1}
-.floating-heart.lilac{color:#b7a7ca}
+.floating-heart.lilac{color:#d5ccdf}
 .floating-heart.collected{opacity:0;transform:scale(1.65);pointer-events:none}
-.heart-counter{position:fixed;right:13px;bottom:13px;z-index:5;background:#fffafce8;border:1px solid #efdfe5;border-radius:22px;padding:8px 12px;font-size:10px;color:#987f88;box-shadow:0 3px 12px #9f64700d;pointer-events:none;backdrop-filter:blur(8px)}
-.heart-counter b{font-weight:600}.heart-counter .p{color:#c88e9f}.heart-counter .l{color:#a99abd}
-@media(max-width:600px){.floating-heart{font-size:23px;padding:7px}.heart-counter{font-size:9px;right:8px;bottom:8px;padding:7px 9px}}
+@media(max-width:600px){.floating-heart{font-size:23px;padding:7px}}
 </style></head>
 <body>
 <div class="cover" id="cover">
@@ -66,7 +64,7 @@ nav a{font-size:11px;color:#a66e82;text-decoration:none;padding:8px 12px;border:
   <div class="hint">можно нажать прямо на конверт</div>
  </div>
 </div>
-<div class="heart-hunt" id="heartHunt" aria-label="Собери секретные сердечки"></div><div class="heart-counter" id="heartCounter" aria-live="polite" hidden><span class="p">♥ <b id="pinkCount">0</b>/5</span>　<span class="l">♥ <b id="lilacCount">0</b>/5</span></div>\n<main class="wrap" id="main">
+<div class="heart-hunt" id="heartHunt" aria-label="Собери секретные сердечки"></div>\n<main class="wrap" id="main">
 <header class="top"><span>альбом наших воспоминаний</span><span>21 декабря · ♡</span></header>
 <nav aria-label="Навигация"><a href="#note">письмо</a><a href="#photos">фотографии</a><a href="#timeline">наша история</a><a href="#quiz">тест</a><a href="#secret">секретик</a></nav>
 <section class="hero"><div class="bow">୨୧</div><div class="eyebrow">сегодня всё для тебя</div><h1>С днём <em>рождения!</em><br>Насюша ♡</h1><p class="sub">Моему любимому человеку, с которым мы растём уже столько лет.</p><div class="pill">15+ лет дружбы <span class="spark">♡</span></div></section>
@@ -153,7 +151,6 @@ const heartSets={pink:{count:0,unlocked:false,page:'secret-pink.html'},lilac:{co
 let heartSpawned=false;
 function startHeartHunt(){
  if(heartSpawned)return;heartSpawned=true;
- document.getElementById('heartCounter').hidden=false;
  const layer=document.getElementById('heartHunt');
  const sizeHeartLayer=()=>{layer.style.height=Math.max(document.documentElement.scrollHeight,document.body.scrollHeight)+'px';};
  sizeHeartLayer();window.addEventListener('resize',sizeHeartLayer);window.addEventListener('load',sizeHeartLayer);
@@ -184,7 +181,6 @@ function startHeartHunt(){
   btn.addEventListener('click',()=>{
    if(!isTarget||btn.classList.contains('collected'))return;
    btn.classList.add('collected');heartSets[type].count++;
-   document.getElementById(type+'Count').textContent=heartSets[type].count;
    if(heartSets[type].count>=5&&!heartSets[type].unlocked){
     heartSets[type].unlocked=true;
     const link=document.createElement('a');
