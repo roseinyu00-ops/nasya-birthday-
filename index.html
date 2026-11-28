@@ -76,13 +76,15 @@ nav a{font-size:11px;color:#a66e82;text-decoration:none;padding:8px 12px;border:
 <section class="section" id="quiz"><div class="section-head"><small>04 · важнейший экзамен</small><h2>Насколько хорошо ты нас знаешь?</h2></div><div class="quiz"><div class="quiz-q" id="question">Чем мы обычно заполняем неловкую тишину?</div><div id="answers"><button onclick="answer(0)">Глубокими разговорами</button><button onclick="answer(1)">«Хей мамасита, нега ай яй яяяй…»</button><button onclick="answer(2)">Театральной паузой</button></div><div class="result" id="result" aria-live="polite"></div></div></section>
 <section class="section" id="secret"><div class="section-head"><small>05 · засекречено</small><h2>Некоторые моменты легендарны</h2></div><p class="intro">Один случай заслуживает отдельного места в нашей истории. Но сначала убедись, что готова.</p><div style="text-align:center"><button class="secretbtn" id="secretBtn" onclick="reveal()">Открыть секретное досье ♡</button></div><div class="secret" id="secretPhoto"><div class="placeholder">ДОСЬЕ № 67<br>🤡<br>THE DK INCIDENT</div><p>«ЛИЦЕМЕР». Это уже история.</p></div></section>
 <section class="section"><div class="section-head"><small>06 · самое главное</small><h2>Письмо для тебя</h2></div><div class="letter"><div class="write">Моя дорогая Настя,</div><p>Здесь будет твоё личное поздравление. ♡</p><p>Спасибо, что ты есть. Я очень тебя люблю.</p><div class="write">Всегда твоя, я ♡</div></div></section>
-<section class="section" id="music"><div class="section-head"><small>07 · музыка для нас</small><h2>Пусть играет наша песня ♡</h2></div><div class="music-card"><p>маленький музыкальный подарок для тебя ♡</p><audio controls preload="metadata"><source src="song.mp3" type="audio/mpeg">Твой браузер не поддерживает воспроизведение аудио.</audio><p>Нажми на Play — и пусть этот момент будет с музыкой ♡</p></div></section>\n<footer class="footer">сделано с любовью, только для тебя <span class="spark">୨୧</span></footer>
+<section class="section" id="music"><div class="section-head"><small>07 · музыка для нас</small><h2>Пусть играет наша песня ♡</h2></div><div class="music-card"><p>маленький музыкальный подарок для тебя ♡</p><audio id="birthdayMusic" preload="auto"><source src="song.mp3" type="audio/mpeg">Твой браузер не поддерживает воспроизведение аудио.</audio><p>Нажми на Play — и пусть этот момент будет с музыкой ♡</p></div></section>\n<footer class="footer">сделано с любовью, только для тебя <span class="spark">୨୧</span></footer>
 </main>
 <script>
 let envelopeOpened=false;
 function openEnvelope(){
  if(envelopeOpened)return;
  envelopeOpened=true;
+ const music=document.getElementById('birthdayMusic');
+ if(music){music.volume=0.75;const playback=music.play();if(playback&&typeof playback.catch==='function')playback.catch(()=>{});}
  const cover=document.getElementById('cover');
  cover.classList.add('opening');
  document.getElementById('openBtn').textContent='Письмо открывается… ♡';
