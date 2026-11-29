@@ -49,7 +49,60 @@ nav a{font-size:11px;color:#a66e82;text-decoration:none;padding:8px 12px;border:
 .floating-heart.lilac{color:#d5ccdf}
 .floating-heart.collected{opacity:0;transform:scale(1.65);pointer-events:none}
 @media(max-width:600px){.floating-heart{font-size:23px;padding:7px}}
-.my-person{display:inline-block;color:#b76f89;font-weight:700;font-style:italic;text-shadow:0 2px 12px #e9b6c8a8;}</style></head>
+.my-person{display:inline-block;color:#b76f89;font-weight:700;font-style:italic;text-shadow:0 2px 12px #e9b6c8a8;}
+/* COQUETTE DIARY — кружево, бумага, ленты и рукописные заметки */
+:root{--pink:#e9aebf;--rose:#bd718c;--ink:#57434b;--paper:#fff9fa;--line:#f0dce2;--plum:#805565}
+body{background-color:#fff8fa;background-image:radial-gradient(ellipse at 10% 12%,#f8e9ef 0,transparent 30%),radial-gradient(ellipse at 92% 70%,#f9edf1 0,transparent 28%)}
+body:before{opacity:.17;background-image:radial-gradient(#c98da1 .65px,transparent .65px);background-size:13px 13px}
+.wrap{max-width:1020px}
+.top{padding:9px 13px;border-top:1px dashed #dfb9c6;border-bottom:1px dashed #dfb9c6;background:#fffafc}
+.top:before{content:"୨୧";color:#cf91a6;font-size:17px;margin-right:5px}
+nav a{border-style:dashed;background:#fffdfd;box-shadow:0 3px 8px #9f64700b}
+nav a:hover{background:#f9eaf0}
+.hero{position:relative;margin:25px 0 42px;padding:62px 16px 58px;background:linear-gradient(180deg,#fffdfd,#fff7fa);border:1px solid #efd9e1;box-shadow:0 10px 30px #a76b7d0d}
+.hero:before,.hero:after{content:"";position:absolute;left:13px;right:13px;height:9px;opacity:.65;background:radial-gradient(circle at 5px 4px,#d8a4b4 1.4px,transparent 1.8px) repeat-x;background-size:12px 9px}
+.hero:before{top:7px}.hero:after{bottom:7px}
+.hero .bow{font-size:43px;text-shadow:0 3px 0 #f6e2e9}
+.hero h1{letter-spacing:-.035em}
+.section{position:relative;padding:22px 0}
+.section-head{position:relative}
+.section-head:after{content:"♡  ─────  ୨୧  ─────  ♡";display:block;margin:12px auto 0;color:#d4a0b0;font-size:11px;letter-spacing:.2em}
+.section h2{font-style:italic}
+.intro{background:#fffdfd;border:1px dashed #ebcbd5;padding:25px 28px;position:relative}
+.intro:before{content:"✧";position:absolute;top:-11px;left:18px;background:#fff9fa;padding:0 7px;color:#c98ba0}
+.photo{position:relative;border:1px solid #ecd8df;box-shadow:0 9px 24px #a76b7d12}
+.photo:after{content:"";position:absolute;top:-7px;left:calc(50% - 24px);width:48px;height:15px;background:#e8c5ceaa;transform:rotate(-3deg);border-left:1px dashed #c88fa1;border-right:1px dashed #c88fa1}
+.timeline{border-left:1px dashed #dbaebe}
+.moment:before{content:"✿";font-size:16px}
+.quiz,.letter{border:1px dashed #e6bfcb;background:linear-gradient(145deg,#fff,#fff9fb);position:relative}
+.quiz:before,.letter:before{content:"୨୧";position:absolute;top:10px;right:15px;color:#d7a2b3;font-size:20px}
+.secretbtn,.quiz-next,.action{font-family:'Playfair Display',serif;font-style:italic}
+.footer{padding:25px 0;border-top:1px dashed #e6c6d0}
+.world-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;max-width:850px;margin:0 auto}
+.diary-card{position:relative;background:#fffdfd;border:1px solid #ecd8df;box-shadow:0 8px 22px #a76b7d10;padding:23px 20px;text-align:left;overflow:hidden}
+.diary-card:after{content:"";position:absolute;inset:7px;border:1px dashed #efdce2;pointer-events:none}
+.diary-card h3{font:italic 22px 'Playfair Display',serif;color:#956477;margin:4px 0 10px;position:relative;z-index:1}
+.diary-card p,.diary-card li{font-size:12px;line-height:1.8;color:#907982;position:relative;z-index:1}
+.diary-card .mini-label{font-size:9px;letter-spacing:.18em;text-transform:uppercase;color:#bd899b;position:relative;z-index:1}
+.diary-card button{position:relative;z-index:2}
+.coraline-card{background:linear-gradient(135deg,#fffdfd,#f4edf6)}
+.button-key{display:inline-grid;place-items:center;width:42px;height:42px;border-radius:50%;background:#27202c;color:#f5e8ed;font-size:20px;box-shadow:inset 0 0 0 4px #d8c4d9,0 3px 8px #0002;margin-right:8px;vertical-align:middle}
+.coraline-hidden{display:none;margin-top:14px;padding:13px;border-left:2px solid #b69ac8;background:#f5eff8;font:italic 14px/1.8 'Playfair Display',serif;color:#79648b;position:relative;z-index:1}
+.coraline-hidden.show{display:block;animation:paperIn .35s ease}
+@keyframes paperIn{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:none}}
+.diary-facts{padding-left:17px;margin:10px 0 0}
+.fandom-tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px;position:relative;z-index:1}
+.fandom-tags span{font-size:10px;color:#986e7e;background:#f9edf1;border:1px dashed #e6c6d0;padding:6px 9px;border-radius:20px}
+.pixel-heart{display:grid;grid-template-columns:repeat(5,27px);gap:4px;justify-content:center;margin:15px auto 10px;position:relative;z-index:1}
+.pixel-heart button{width:27px;height:27px;border:1px solid #d8c7e6;background:#f1ebf7;border-radius:3px;padding:0;cursor:pointer}
+.pixel-heart button.on{background:#d58eaa;border-color:#c77d9a;box-shadow:inset 0 0 0 3px #e9b5c8}
+.pixel-heart button.filled{background:#bf91d0;border-color:#a980c0}
+.pixel-status{font-size:11px!important;text-align:center;margin:9px 0 0!important}
+.handmade-card{background:linear-gradient(135deg,#fffaf4,#fffdfd)}
+.stitch{border:1px dashed #d9b5a2;padding:12px;margin-top:12px;font:italic 13px 'Playfair Display',serif;color:#9c7a6a;position:relative;z-index:1}
+.world-intro{max-width:660px;margin:0 auto 22px;text-align:center;color:#927984;font-size:13px;line-height:1.8}
+@media(max-width:650px){.world-grid{grid-template-columns:1fr}.hero{margin:18px 0 30px;padding:53px 12px}.intro{padding:21px 17px}.diary-card{padding:21px 17px}}
+</style></head>
 <body>
 <div class="cover" id="cover">
  <div class="cover-inner">
@@ -67,7 +120,7 @@ nav a{font-size:11px;color:#a66e82;text-decoration:none;padding:8px 12px;border:
 <div class="heart-hunt" id="heartHunt" aria-label="Собери секретные сердечки"></div>
 <main class="wrap" id="main">
 <header class="top"><span>альбом наших воспоминаний</span><span>21 декабря · ♡</span></header>
-<nav aria-label="Навигация"><a href="#note">письмо</a><a href="#photos">фотографии</a><a href="#timeline">наша история</a><a href="#quiz">тест</a><a href="#secret">секретик</a></nav>
+<nav aria-label="Навигация"><a href="#note">письмо</a><a href="#photos">фотографии</a><a href="#timeline">наша история</a><a href="#quiz">тест</a><a href="#secret">секретик</a><a href="#her-world">её мир</a></nav>
 <section class="hero"><div class="bow">୨୧</div><div class="eyebrow">сегодня всё для тебя</div><h1>С днём <em>рождения!</em><br>Насюша ♡</h1><p class="sub">Моему любимому человеку, с которым мы растём уже столько лет.</p><div class="pill">15+ лет дружбы <span class="spark">♡</span></div></section>
 <section class="section" id="note"><div class="section-head"><small>01 · несколько слов</small><h2>Моему человеку</h2></div><p class="intro">Мы столько уже знакомы с детства, что я уже не представляю свою жизнь без тебя. Я рада, что тогда моим другом стала ты. Мне кажется, нет больше человека, который будет так же мэтчиться с моим вайбиком и ловить общие приколы, мемасы. ЕЩЁ И КОТОРЫЙ ВЫРОС В ОДНОМ ИНФОПОЛЕ.<br><br>Не знаю, нет больше людей, с которыми мы настолько чувствовали бы шутки и у которых был бы такой же жоский вайб, поэтому думаю, что именно ты — <strong class="my-person">мой человек</strong>.<br><br>Никто тебя никогда не заменит.</p></section>
 <section class="section" id="photos"><div class="section-head"><small>02 · наша фотоплёнка</small><h2>Маленькие кусочки нас</h2></div><div class="grid">
@@ -79,9 +132,16 @@ nav a{font-size:11px;color:#a66e82;text-decoration:none;padding:8px 12px;border:
 <div class="moment"><b>Каждая пошла своей дорогой</b><p>даже если мы на расстоянии, ты все равно моя элпешечка няшко скуфик</p></div>
 <div class="moment"><b>Каждая наша встреча</b><p>обсуждаем все или молчим, или смотрим тупой видос, или снимаем их — это все равно лучшее время с тобой</p></div>
 </div></section>
-<section class="section" id="quiz"><div class="section-head"><small>04 · важнейший экзамен</small><h2>Насколько хорошо ты нас знаешь?</h2><p class="intro">проверка на деменцию</p></div><div class="quiz"><div class="quiz-progress" id="quizProgress">Вопрос 1 из 7</div><div class="quiz-bar"><span id="quizBar"></span></div><div class="quiz-q" id="question"></div><div class="quiz-answers" id="answers"></div><div class="result" id="result" aria-live="polite"></div><button class="quiz-next" id="quizNext" onclick="nextQuestion()" style="display:none">Дальше ♡</button><button class="quiz-next" id="quizRestart" onclick="restartQuiz()" style="display:none">Пройти ещё раз</button></div></section>
+<section class="section" id="quiz"><div class="section-head"><small>04 · важнейший экзамен</small><h2>Насколько хорошо ты нас знаешь?</h2><p class="intro">проверка на деменцию</p></div><div class="quiz"><div class="quiz-progress" id="quizProgress">Вопрос 1 из 8</div><div class="quiz-bar"><span id="quizBar"></span></div><div class="quiz-q" id="question"></div><div class="quiz-answers" id="answers"></div><div class="result" id="result" aria-live="polite"></div><button class="quiz-next" id="quizNext" onclick="nextQuestion()" style="display:none">Дальше ♡</button><button class="quiz-next" id="quizRestart" onclick="restartQuiz()" style="display:none">Пройти ещё раз</button></div></section>
 <section class="section" id="secret"><div class="section-head"><small>05 · засекречено</small><h2>Некоторые моменты легендарны</h2></div><p class="intro">Один случай заслуживает отдельного места в нашей истории. Но сначала убедись, что готова.</p><div style="text-align:center"><button class="secretbtn" id="secretBtn" onclick="reveal()">Открыть секретное досье ♡</button></div><div class="secret" id="secretPhoto"><img src="assets/secret-clown.jpg" alt="Секретное досье THE DK INCIDENT"><p>«ЛИЦЕМЕР». Это уже история.</p></div></section>
-<section class="section"><div class="section-head"><small>06 · самое главное</small><h2>Письмо для тебя</h2></div><div class="letter"><div class="write">Моя дорогая Насюша,</div><p>Здесь будет твоё личное поздравление. ♡</p><p>Спасибо, что ты есть. Я очень тебя люблю.</p><div class="write">Всегда твоя, я ♡</div></div></section>
+<section class="section" id="her-world"><div class="section-head"><small>06 · личный архив</small><h2>Маленькая вселенная Насюши</h2></div><p class="world-intro">Немного вещей, которые сразу напоминают мне о тебе. Тут есть секреты, любимые миры и пара интерактивных штучек — исследуй всё, не торопясь ♡</p>
+<div class="world-grid">
+ <article class="diary-card coraline-card"><div class="mini-label">секретная пуговка · по ту сторону двери</div><h3><span class="button-key">●</span>Ты нашла потайную дверцу</h3><p>У Коралины были пуговицы вместо глаз, а у нас будет одна маленькая пуговка, за которой кое-что спрятано.</p><button class="secretbtn" type="button" onclick="toggleCoraline()">Проверить пуговку ♡</button><div class="coraline-hidden" id="coralineNote">Псс... если бы у нашей дружбы была потайная дверца, за ней точно лежали бы наши мемасы, бесконечные разговоры, дурацкие песенки и ещё миллион причин сказать: «ну мы и придурки». Я бы всё равно выбрала эту дверь. ♡</div></article>
+ <article class="diary-card"><div class="mini-label">личные записи · не читать без разрешения</div><h3>Дневник №19</h3><p>Небольшое досье на именинницу. Записи собраны из того, что делает тебя тобой.</p><ul class="diary-facts"><li>умеет превращать ткань и нитки во что-то своё;</li><li>любит рисовать и придумывать детали;</li><li>может телепортироваться между мультами, сериалами и игровыми мирами;</li><li>официально моя элпешко-няшко-скуфик.</li></ul><div class="fandom-tags"><span>Коралина</span><span>Губка Боб</span><span>My Little Pony</span><span>Гравити Фолз</span><span>Очень странные дела</span><span>Minecraft</span></div></article>
+ <article class="diary-card"><div class="mini-label">minecraft · маленький крафт</div><h3>Собери пиксельное сердечко</h3><p>Нажми на все цветные пиксели и собери сердечко. Это твой маленький крафт на день рождения.</p><div class="pixel-heart" id="pixelHeart" aria-label="Собери пиксельное сердце"></div><p class="pixel-status" id="pixelStatus" aria-live="polite">0 из 13 пикселей собрано</p></article>
+ <article class="diary-card handmade-card"><div class="mini-label">handmade with love · сделано руками</div><h3>Мастерская Насюши</h3><p>Здесь живут твои идеи, рисунки, ниточки, ткань и всё, что однажды начинается с «а что, если попробовать…».</p><div class="stitch">✂ ─ ─ ─ ♡ ─ ─ ─ ✎<br>Пусть у тебя всегда будет вдохновение на новые штуки, смелость пробовать и место, где можно творить что угодно.</div><div class="fandom-tags"><span>нитки и иголки</span><span>скетчи</span><span>творческий хаос</span><span>сделано Насюшей</span></div></article>
+</div></section>
+<section class="section"><div class="section-head"><small>07 · самое главное</small><h2>Письмо для тебя</h2></div><div class="letter"><div class="write">Моя дорогая Насюша,</div><p>Здесь будет твоё личное поздравление. ♡</p><p>Спасибо, что ты есть. Я очень тебя люблю.</p><div class="write">Всегда твоя, я ♡</div></div></section>
 <audio id="birthdayMusic" preload="auto" style="display:none"><source src="%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D1%8C%20%D1%81%D0%B5%D0%B1%D0%B5%20-%20mzlff,%20pyrokinesis.mp3" type="audio/mpeg"></audio>
 <audio id="licemerMusic" preload="auto" style="display:none"><source src="doublefaced.mp3" type="audio/mpeg"></audio>
 <footer class="footer">сделано с любовью, только для тебя <span class="spark">୨୧</span></footer>
@@ -217,6 +277,21 @@ function startHeartHunt(){
  requestAnimationFrame(floatHearts);
 }
 
-document.addEventListener('DOMContentLoaded',()=>{renderQuestion();});
+
+function toggleCoraline(){document.getElementById('coralineNote').classList.toggle('show');}
+function buildPixelHeart(){
+ const root=document.getElementById('pixelHeart');
+ const pattern=[0,1,3,4,5,6,7,8,9,10,11,13,14];
+ const cells=[...Array(25)].map((_,i)=>i);
+ cells.forEach(i=>{
+  const b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Пиксель '+(i+1));
+  if(pattern.includes(i)){b.dataset.heart='1';b.addEventListener('click',()=>{if(b.classList.contains('filled'))return;b.classList.add('filled');pixelCount++;document.getElementById('pixelStatus').textContent=pixelCount+' из 13 пикселей собрано'+(pixelCount===13?' — СЕРДЕЧКО СКРАФЧЕНО! ♡':'');if(pixelCount===13)root.classList.add('complete');});}
+  else{b.disabled=true;b.tabIndex=-1;b.style.visibility='hidden';}
+  root.appendChild(b);
+ });
+}
+let pixelCount=0;
+
+document.addEventListener('DOMContentLoaded',()=>{renderQuestion();buildPixelHeart();});
 </script>
 </body></html>
