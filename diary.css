@@ -627,3 +627,103 @@ nav a:hover{transform:translateY(-2px);background:#fff}
  .mc-heart button{width:19px;height:19px}
  .open-sketchbook{left:12px;width:178px}
 }
+
+
+/* FINAL RESPONSIVE PASS — desktop, tablet and mobile */
+html{width:100%;overflow-x:hidden}
+body{width:100%;min-width:320px;overflow-x:hidden}
+.wrap{width:100%;max-width:1120px;margin-inline:auto}
+.top{width:100%;min-width:0}
+nav{width:100%;max-width:100%;padding-inline:2px;align-items:center}
+nav a{white-space:normal;text-align:center;line-height:1.35}
+.hero,.section{width:100%;min-width:0}
+.section-head,.intro,.letter,.quiz,.timeline,.grid{min-width:0}
+.grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.photo{min-width:0}
+.photo img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+#her-world{width:100%;max-width:1000px;margin-inline:auto}
+#her-world .scrapbook-book{width:calc(100% - 54px);max-width:940px;margin-inline:auto}
+.book-spread,.paper-left,.paper-right{min-width:0}
+.paper-left p,.paper-right p,.diary-hand-list{overflow-wrap:anywhere}
+.book-tab{max-width:100%}
+.mc-heart{max-width:100%}
+@media(min-width:1100px){
+ .wrap{padding:30px 34px 90px}
+ nav{gap:10px}
+ nav a{padding:10px 15px;font-size:12px}
+ .hero{padding:82px 22px 76px}
+ .section{margin:34px 0 78px}
+ .section h2{font-size:38px}
+ .grid{gap:24px}
+ .photo{padding:13px 13px 34px}
+ #her-world .scrapbook-book{max-width:960px}
+ .book-spread,.book-spread.active{min-height:500px}
+ .paper-left,.paper-right{padding:39px 34px 32px}
+ .paper-left h3,.paper-right h3{font-size:31px}
+ .paper-left p,.paper-right p{font-size:13px}
+}
+@media(min-width:761px) and (max-width:1099px){
+ .wrap{padding:24px 25px 70px}
+ nav{gap:7px}
+ nav a{font-size:10px;padding:8px 10px}
+ #her-world .scrapbook-book{width:calc(100% - 18px);padding:23px 16px 16px}
+ .book-tabs{right:-17px}
+ .book-tab{width:104px;font-size:10px}
+ .paper-left,.paper-right{padding:28px 23px 27px}
+ .coraline-scene,.bikini-scene,.equestria-scene,.mystery-scene,.alphabet-wall,.atelier-desk{max-width:100%}
+}
+@media(max-width:760px){
+ .wrap{padding:14px 14px 54px}
+ .top{justify-content:center;gap:8px;line-height:1.6}
+ nav{display:flex;justify-content:center;gap:7px;margin:15px auto 0;padding:4px 0}
+ nav a{font-size:10px;padding:9px 11px;min-height:36px;display:inline-flex;align-items:center;justify-content:center}
+ .hero{padding:48px 12px;margin:18px 0 27px}
+ .hero h1{font-size:clamp(39px,10vw,59px);line-height:1.08}
+ .section{margin:18px 0 43px;padding:12px 0}
+ .section h2{font-size:clamp(26px,7vw,32px)}
+ .intro{padding:20px 16px;font-size:13px;line-height:1.85}
+ .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+ .photo{padding:7px 7px 22px}
+ .photo p{font-size:12px;line-height:1.5}
+ .timeline{margin-left:9px;padding-left:23px}
+ .quiz{padding:22px 15px}
+ .letter{padding:25px 17px}
+ #her-world .scrapbook-book{width:100%;max-width:620px;padding:20px 12px 15px;margin:25px auto 0}
+ .book-tabs{position:relative;inset:auto;display:flex;flex-direction:row;flex-wrap:wrap;justify-content:center;gap:6px;margin:0 auto 14px;padding:0 2px}
+ .book-tab{width:auto;max-width:calc(50% - 5px);min-height:38px;padding:8px 10px;border:1px solid #d6a6b5;border-radius:8px 8px 4px 4px;transform:none!important;font-size:10px;white-space:normal;text-align:center;flex:1 1 auto}
+ .book-tab.active{box-shadow:0 3px 8px #8c667022,inset 0 0 0 1px #fff}
+ .book-pages{padding:0;min-height:0}
+ .book-pages:before{display:none}
+ .book-spread,.book-spread.active{display:grid;grid-template-columns:minmax(0,1fr);min-height:0}
+ .book-spread[hidden]{display:none!important}
+ .paper-left,.paper-right{padding:25px 21px 27px;min-width:0}
+ .paper-left{border-right:0;border-bottom:1px dashed #d9c7c3;box-shadow:none}
+ .paper-right{box-shadow:none}
+ .coraline-scene,.bikini-scene,.equestria-scene,.mystery-scene,.alphabet-wall,.atelier-desk{width:100%;max-width:390px;margin-left:auto;margin-right:auto}
+ .book-footer{flex-wrap:wrap;gap:7px;font-size:7px;letter-spacing:.08em}
+}
+@media(max-width:430px){
+ .wrap{padding-left:11px;padding-right:11px}
+ nav{gap:5px}
+ nav a{font-size:9px;padding:8px 9px}
+ .hero{padding:40px 8px}
+ .hero h1{font-size:clamp(35px,10.5vw,47px)}
+ .section h2{font-size:26px}
+ .grid{grid-template-columns:minmax(0,1fr);gap:17px}
+ .photo{width:100%;max-width:420px;margin-inline:auto;padding:9px 9px 24px}
+ .photo img{aspect-ratio:4/3}
+ .paper-left,.paper-right{padding:22px 16px 25px}
+ .paper-left h3,.paper-right h3{font-size:24px}
+ .book-tab{font-size:9px;padding:8px 7px}
+ .mc-heart{grid-template-columns:repeat(7,minmax(0,19px));gap:2px}
+ .mc-heart button{width:19px;height:19px}
+ .open-sketchbook{left:12px;width:min(195px,calc(100% - 90px))}
+ .quiz-q{font-size:18px}
+ .cover{padding:16px}
+ .envelope{width:min(320px,88vw);height:clamp(175px,55vw,220px)}
+}
+@media(max-width:350px){
+ .wrap{padding-left:8px;padding-right:8px}
+ .book-tab{max-width:100%;flex-basis:45%;font-size:8px}
+ .paper-left,.paper-right{padding-left:13px;padding-right:13px}
+}
