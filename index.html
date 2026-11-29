@@ -461,6 +461,21 @@ function startHeartHunt(){
 }
 
 
+function openDiaryPage(name,button){
+ const ids=['profile','coraline','sponge','pony','gravity','stranger','minecraft','handmade'];
+ ids.forEach(id=>{
+  const page=document.getElementById('diary-page-'+id);
+  if(!page)return;
+  const active=id===name;
+  page.hidden=!active;
+  page.classList.toggle('active',active);
+ });
+ document.querySelectorAll('.book-tab').forEach(tab=>{
+  const active=tab===button;
+  tab.classList.toggle('active',active);
+  tab.setAttribute('aria-selected',active?'true':'false');
+ });
+}
 function toggleCoraline(){document.getElementById('coralineNote').classList.toggle('show');}
 let pixelCount=0;
 function buildPixelHeart(){
