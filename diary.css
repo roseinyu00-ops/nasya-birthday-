@@ -727,3 +727,47 @@ nav a{white-space:normal;text-align:center;line-height:1.35}
  .book-tab{max-width:100%;flex-basis:45%;font-size:8px}
  .paper-left,.paper-right{padding-left:13px;padding-right:13px}
 }
+
+
+/* MOBILE CENTERING FIX — prevent the whole layout drifting left */
+html,body{width:100%;max-width:100%;min-width:0;margin:0}
+body{overflow-x:clip}
+.wrap{
+ width:100%!important;
+ max-width:1120px!important;
+ margin-left:auto!important;
+ margin-right:auto!important;
+ padding-left:clamp(12px,3.5vw,34px)!important;
+ padding-right:clamp(12px,3.5vw,34px)!important;
+}
+.top,nav,.hero,.section{width:100%;max-width:100%;margin-left:auto;margin-right:auto}
+nav{display:flex;justify-content:center;align-items:center}
+#her-world{
+ width:100%!important;
+ max-width:100%!important;
+ margin-left:auto!important;
+ margin-right:auto!important;
+}
+#her-world .section-head{width:100%;max-width:760px;margin-left:auto;margin-right:auto}
+#her-world .scrapbook-book{
+ display:block;
+ width:100%!important;
+ max-width:940px!important;
+ margin-left:auto!important;
+ margin-right:auto!important;
+}
+.book-pages{width:100%;min-width:0}
+.book-spread{width:100%;min-width:0}
+@media(max-width:760px){
+ .wrap{width:100%!important;max-width:100%!important;padding-left:12px!important;padding-right:12px!important}
+ .top{width:100%;max-width:100%;box-sizing:border-box}
+ nav{width:100%;max-width:100%;justify-content:center;flex-wrap:wrap}
+ #her-world{width:100%!important;max-width:100%!important}
+ #her-world .scrapbook-book{width:100%!important;max-width:100%!important;margin:24px auto 0!important;padding:19px 10px 14px}
+ .book-pages{width:100%;max-width:100%}
+ .book-tabs{width:100%;max-width:100%;margin-left:auto;margin-right:auto}
+}
+@media(max-width:430px){
+ .wrap{padding-left:10px!important;padding-right:10px!important}
+ #her-world .scrapbook-book{padding-left:8px;padding-right:8px}
+}
