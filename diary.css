@@ -771,3 +771,42 @@ nav{display:flex;justify-content:center;align-items:center}
  .wrap{padding-left:10px!important;padding-right:10px!important}
  #her-world .scrapbook-book{padding-left:8px;padding-right:8px}
 }
+
+
+/* Fandom spreads: use real recognizable artwork instead of placeholder vector scenes */
+.world-art-frame{
+ position:relative;width:100%;max-width:100%;margin:18px auto 14px;
+ overflow:hidden;border:7px solid #fffaf4;
+ box-shadow:0 5px 18px #34232c30,0 0 0 1px #d9c1c2;
+ background:#24212a;
+}
+.world-art{display:block;width:100%;height:auto;max-height:390px;object-fit:cover;object-position:center}
+.art-caption{
+ display:block;padding:8px 10px;background:#17151b;color:#fff0d8;
+ font:700 9px/1.4 'DM Sans',sans-serif;letter-spacing:.2em;text-align:center;
+}
+.coraline-art{border-color:#1b1924;box-shadow:0 0 0 2px #b68b9e,0 10px 25px #08060d70}
+.coraline-art .world-art{filter:saturate(.85) contrast(1.08);max-height:365px}
+.coraline-art .art-caption{background:#17131e;color:#e3b5d2}
+.art-secret{display:block;width:100%;padding:10px;border:0;background:#342637;color:#f6d7e8;font:italic 12px 'Playfair Display',serif;cursor:pointer}
+.sponge-art{border-color:#f9d65d;background:#0b9dd3;box-shadow:0 0 0 3px #fff3a0,0 9px 20px #0875a54a}
+.sponge-art .world-art{max-height:340px;object-fit:cover}
+.sponge-art .art-caption{background:#008dc5;color:#fff8a5}
+.pony-art{border-color:#fff;background:#e7b5dd;box-shadow:0 0 0 3px #bda5eb,0 8px 22px #9c6dbd35}
+.pony-art .world-art{max-height:380px;object-fit:cover}
+.pony-art .art-caption{background:#7651a0;color:#fff}
+.gravity-art{border-color:#8e1d1b;background:#261c19;box-shadow:0 0 0 3px #d6b879,0 8px 24px #1d17165c}
+.gravity-art .world-art{max-height:390px;object-fit:cover}
+.gravity-art .art-caption{background:#7b201d;color:#f7e6bb}
+.stranger-art{border-color:#15131a;background:#08080d;box-shadow:0 0 0 3px #a6383f,0 0 22px #b72b414d}
+.stranger-art .world-art{max-height:370px;object-fit:cover}
+.stranger-art .art-caption{background:#120f17;color:#f3a4a8}
+.minecraft-art{border-color:#7a573a;background:#79b9e8;box-shadow:0 0 0 3px #a2d16d,0 8px 22px #3b684d40}
+.minecraft-art .world-art{max-height:340px;object-fit:cover}
+.minecraft-art .art-caption{background:#477d3d;color:#f4edc7}
+@media(max-width:760px){
+ .world-art-frame{margin:12px auto 10px;border-width:5px}
+ .world-art{max-height:none;max-height:300px;object-fit:cover}
+ .coraline-art .world-art,.gravity-art .world-art,.pony-art .world-art{max-height:300px}
+ .art-caption{font-size:8px;letter-spacing:.13em;padding:7px 5px}
+}
