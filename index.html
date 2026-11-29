@@ -731,6 +731,85 @@ button,input{font-family:'Special Elite',serif}
  #her-world .cutout-b{left:-5px}
 }
 </style>
+
+<style id="quiet-world-paper-textures">
+/* Replace the loud repeating dot wallpapers with quiet, tactile surfaces. */
+#her-world .coraline-paper{
+ background-color:#c9bba8!important;
+ background-image:
+ repeating-linear-gradient(90deg,transparent 0 42px,#78665a12 43px 44px),
+ repeating-linear-gradient(0deg,transparent 0 42px,#78665a12 43px 44px),
+ linear-gradient(135deg,#e1d5c2 0%,#c9bba8 48%,#b9a993 100%)!important;
+ background-size:auto!important;
+}
+#her-world .coraline-paper:before{
+ content:"";inset:0;top:0;left:0;width:100%;height:100%;
+ background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cg fill='none' stroke='%23584b4c' stroke-opacity='.13' stroke-width='2'%3E%3Cpath d='M90 10c-12 17-28 17-28 36 0 13 12 19 28 9 16 10 28 4 28-9 0-19-16-19-28-36zm0 49v30m-25-15h50M90 94c-18 17-18 29 0 43 18-14 18-26 0-43zm-39 18c-12 0-18 8-18 18 12 8 24 8 36 0m72-18c12 0 18 8 18 18-12 8-24 8-36 0'/%3E%3C/g%3E%3C/svg%3E");
+ background-repeat:repeat;opacity:.65;pointer-events:none;z-index:0;
+}
+#her-world .sponge-paper{
+ background-color:#77cbd0!important;
+ background-image:
+ linear-gradient(180deg,transparent 0 67%,#d9c18a 67% 100%),
+ repeating-linear-gradient(165deg,transparent 0 48px,#eaffff26 49px 51px,transparent 52px 88px),
+ linear-gradient(110deg,#83d9d9,#51b7c8 58%,#b0e1d8)!important;
+ background-size:auto!important;
+}
+#her-world .sponge-paper:before{
+ content:"🫧";top:7%;left:8%;right:auto;font-size:30px;opacity:.55;
+ text-shadow:120px 85px #e8ffff99,310px 25px #e8ffff88,500px 145px #e8ffff88;
+}
+#her-world .pony-paper{
+ background-color:#e8dded!important;
+ background-image:
+ radial-gradient(ellipse at 18% 18%,#fff8 0 8%,transparent 8.5%),
+ radial-gradient(ellipse at 78% 72%,#d9c7e866 0 13%,transparent 13.5%),
+ repeating-linear-gradient(0deg,transparent 0 37px,#9c83a414 38px 39px),
+ linear-gradient(145deg,#f3e8f0,#d8dced)!important;
+ background-size:auto!important;
+}
+#her-world .pony-paper:before{
+ content:"☁";top:5%;left:6%;right:auto;font-size:35px;color:#fff9;
+ text-shadow:170px 100px #fff8,360px 22px #fff8,520px 190px #fff8;
+}
+#her-world .gravity-paper{
+ background-color:#d6c6a5!important;
+ background-image:
+ repeating-linear-gradient(0deg,transparent 0 27px,#9a795022 28px 29px),
+ linear-gradient(90deg,#9f4f3d 0 13px,transparent 13px),
+ radial-gradient(ellipse at 78% 25%,#8d70451c 0 2%,transparent 24%),
+ linear-gradient(135deg,#e8d9b8,#cbbb98)!important;
+ background-size:auto!important;
+}
+#her-world .stranger-paper{
+ background-color:#24181c!important;
+ background-image:
+ repeating-linear-gradient(0deg,#ffffff05 0 1px,transparent 1px 4px),
+ repeating-linear-gradient(90deg,#ffffff06 0 1px,transparent 1px 5px),
+ linear-gradient(135deg,#321d25,#1b141b 65%,#402027)!important;
+ background-size:auto!important;
+}
+#her-world .minecraft-paper{
+ background-color:#dce4c9!important;
+ background-image:
+ linear-gradient(#80956b24 1px,transparent 1px),
+ linear-gradient(90deg,#80956b24 1px,transparent 1px),
+ linear-gradient(135deg,#edf0d9,#cbd9b7)!important;
+ background-size:28px 28px,28px 28px,auto!important;
+}
+#her-world .atelier-paper{
+ background-color:#e9dfd1!important;
+ background-image:
+ repeating-linear-gradient(0deg,#927a6412 0 1px,transparent 1px 3px),
+ repeating-linear-gradient(90deg,#927a6412 0 1px,transparent 1px 3px),
+ linear-gradient(135deg,#f1e8dc,#d9cbbb)!important;
+ background-size:auto!important;
+}
+/* Keep the pages readable: texture stays behind the paper objects. */
+#her-world .scrapbook-page:before{pointer-events:none}
+#her-world .scrapbook-page p{background:transparent}
+</style>
+
 </head>
 <body>
 <div class="cover" id="cover">
