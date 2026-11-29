@@ -446,7 +446,10 @@ nav a:active{transform:scale(.97)}
 @media(max-width:760px){.book-spread{min-height:0}.coral-wall-scene img,.pineapple-window img,.pony-castle-photo img,.gravity-photo img,.minecraft-land img,.atelier-flatlay img{height:190px}.mystery-board{height:160px}.pony-card-row{grid-template-columns:1fr .85fr}.open-pattern{gap:6px}.stranger-paper{min-height:300px}}
 @media(max-width:430px){.coral-file-heading{font-size:8px}.pineapple-window img{height:165px}.pony-castle-photo img{height:165px}.gravity-photo img{height:160px}.minecraft-land img,.atelier-flatlay img{height:160px}.wall-lights{font-size:11px}.pony-card-row img{height:100px}}
 </style>
-</head>
+<style>
+/* Tiny interaction states for tucked-away notes */
+.atelier-pocket p{display:none}.atelier-pocket p.show{display:block}
+</style>\n</head>
 <body>
 <div class="cover" id="cover">
  <div class="cover-inner">
@@ -877,7 +880,7 @@ function drawPonyCard(){
 function checkGravityCode(){
  const field=document.getElementById('gravityAnswer'),out=document.getElementById('gravityFeedback');if(!field||!out)return;
  const value=field.value.trim().toLowerCase().replace(/ё/g,'е');
- out.textContent=(value==='help me'||value==='хелп ми'||value==='помоги мне')?'ШИФР РАЗГАДАН. ТЫ ДОПУЩЕНА К ДЕЛУ №067. ♡':'НЕПРАВИЛЬНО. ПОПРОБУЙ ЕЩЁ. ПОДСКАЗКА: 8-5-12-16 = HELP';
+ out.textContent=(value==='help me'||value==='help me please'||value==='хелп ми'||value==='помоги мне'||value==='помоги мне пожалуйста')?'ШИФР РАЗГАДАН. ТЫ ДОПУЩЕНА К ДЕЛУ №067. ♡':'НЕПРАВИЛЬНО. ПОПРОБУЙ ЕЩЁ. ПОДСКАЗКА: 8-5-12-16 = HELP';
 }
 function toggleUpsideDown(){const el=document.getElementById('upsideNote');if(el)el.classList.toggle('show');}
 function openMinecraftChest(){const el=document.getElementById('chestReward');if(el)el.textContent='✦ РЕДКИЙ ЛУТ: одна (1) элпешечка. Нельзя выбросить из инвентаря. ♡';}
