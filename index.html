@@ -102,6 +102,15 @@ nav a:hover{background:#f9eaf0}
 .stitch{border:1px dashed #d9b5a2;padding:12px;margin-top:12px;font:italic 13px 'Playfair Display',serif;color:#9c7a6a;position:relative;z-index:1}
 .world-intro{max-width:660px;margin:0 auto 22px;text-align:center;color:#927984;font-size:13px;line-height:1.8}
 @media(max-width:650px){.world-grid{grid-template-columns:1fr}.hero{margin:18px 0 30px;padding:53px 12px}.intro{padding:21px 17px}.diary-card{padding:21px 17px}}
+
+/* Навигация работает как переключатель отдельных страниц дневника */
+.hero,.section{display:none}
+.hero.active-view,.section.active-view{display:block;animation:pageReveal .35s ease both}
+@keyframes pageReveal{from{opacity:0;transform:translateY(9px)}to{opacity:1;transform:translateY(0)}}
+nav a{transition:background .2s ease,border-color .2s ease,transform .2s ease}
+nav a.nav-active{background:#f4dfe7;border:1px solid #d9a5b7;box-shadow:inset 0 0 0 1px #fff,0 4px 12px #a76b7d14;color:#805565}
+nav a:active{transform:scale(.97)}
+@media(max-width:600px){nav{gap:6px;margin-top:16px}nav a{padding:8px 10px;font-size:10px}}
 </style><link rel="stylesheet" href="diary.css"></head>
 <body>
 <div class="cover" id="cover">
@@ -120,8 +129,8 @@ nav a:hover{background:#f9eaf0}
 <div class="heart-hunt" id="heartHunt" aria-label="Собери секретные сердечки"></div>
 <main class="wrap" id="main">
 <header class="top"><span>альбом наших воспоминаний</span><span>21 декабря · ♡</span></header>
-<nav aria-label="Навигация"><a href="#note">письмо</a><a href="#photos">фотографии</a><a href="#timeline">наша история</a><a href="#quiz">тест</a><a href="#secret">секретик</a><a href="#her-world">её мир</a></nav>
-<section class="hero"><div class="bow">୨୧</div><div class="eyebrow">сегодня всё для тебя</div><h1>С днём <em>рождения!</em><br>Насюша ♡</h1><p class="sub">Моему любимому человеку, с которым мы растём уже столько лет.</p><div class="pill">15+ лет дружбы <span class="spark">♡</span></div></section>
+<nav aria-label="Навигация"><a href="#home" data-view="home" class="nav-active">главная</a><a href="#note" data-view="note">про нас</a><a href="#photos" data-view="photos">фотографии</a><a href="#timeline" data-view="timeline">наша история</a><a href="#her-world" data-view="her-world">её дневник</a><a href="#quiz" data-view="quiz">тест</a><a href="#secret" data-view="secret">секретик</a><a href="#letter" data-view="letter">поздравление</a></nav>
+<section class="hero active-view" id="home"><div class="bow">୨୧</div><div class="eyebrow">сегодня всё для тебя</div><h1>С днём <em>рождения!</em><br>Насюша ♡</h1><p class="sub">Моему любимому человеку, с которым мы растём уже столько лет.</p><div class="pill">15+ лет дружбы <span class="spark">♡</span></div></section>
 <section class="section" id="note"><div class="section-head"><small>01 · несколько слов</small><h2>Моему человеку</h2></div><p class="intro">Мы столько уже знакомы с детства, что я уже не представляю свою жизнь без тебя. Я рада, что тогда моим другом стала ты. Мне кажется, нет больше человека, который будет так же мэтчиться с моим вайбиком и ловить общие приколы, мемасы. ЕЩЁ И КОТОРЫЙ ВЫРОС В ОДНОМ ИНФОПОЛЕ.<br><br>Не знаю, нет больше людей, с которыми мы настолько чувствовали бы шутки и у которых был бы такой же жоский вайб, поэтому думаю, что именно ты — <strong class="my-person">мой человек</strong>.<br><br>Никто тебя никогда не заменит.</p></section>
 <section class="section" id="photos"><div class="section-head"><small>02 · наша фотоплёнка</small><h2>Маленькие кусочки нас</h2></div><div class="grid">
 <div class="photo"><img src="assets/concert-three.jpg" alt="Мы втроём после концерта DK" loading="lazy"><p>тот самый вечер</p></div><div class="photo"><img src="assets/glasses-selfie.jpg" alt="Наше селфи" loading="lazy"><p>моя красотка</p></div><div class="photo"><img src="assets/peace-selfie.jpg" alt="Ещё одно наше селфи" loading="lazy"><p>выбрались погулять ого</p></div><div class="photo"><img src="assets/school-memory.jpg" alt="Наше школьное воспоминание" loading="lazy"><p>уря выпускной</p></div>
@@ -152,12 +161,37 @@ nav a:hover{background:#f9eaf0}
 <article class="fandom-scrap handmade"><div class="scrap-tape"></div><div class="thread-spool">✂</div><div class="scrap-copy"><small>HANDMADE WITH LOVE</small><h3>Мастерская Насюши</h3><p>Нитки, ткань, карандаши, скетчи и идеи, которые хочется воплотить. Всё самое красивое начинается с твоих рук.</p><div class="sewing-line">﹏﹏﹏﹏﹏ ♡ ﹏﹏﹏﹏﹏</div></div></article>
 </div><div class="diary-bottom"><span>если найдено — вернуть владелице</span><b>୨୧</b><span>конец записи · 21.12</span></div>
 </div></section>
-<section class="section"><div class="section-head"><small>07 · самое главное</small><h2>Письмо для тебя</h2></div><div class="letter"><div class="write">Моя дорогая Насюша,</div><p>Здесь будет твоё личное поздравление. ♡</p><p>Спасибо, что ты есть. Я очень тебя люблю.</p><div class="write">Всегда твоя, я ♡</div></div></section>
+<section class="section" id="letter"><div class="section-head"><small>07 · самое главное</small><h2>Письмо для тебя</h2></div><div class="letter"><div class="write">Моя дорогая Насюша,</div><p>Здесь будет твоё личное поздравление. ♡</p><p>Спасибо, что ты есть. Я очень тебя люблю.</p><div class="write">Всегда твоя, я ♡</div></div></section>
 <audio id="birthdayMusic" preload="auto" style="display:none"><source src="%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D1%8C%20%D1%81%D0%B5%D0%B1%D0%B5%20-%20mzlff,%20pyrokinesis.mp3" type="audio/mpeg"></audio>
 <audio id="licemerMusic" preload="auto" style="display:none"><source src="doublefaced.mp3" type="audio/mpeg"></audio>
 <footer class="footer">сделано с любовью, только для тебя <span class="spark">୨୧</span></footer>
 </main>
 <script>
+
+function showView(view, updateHistory=true){
+ const allowed=['home','note','photos','timeline','her-world','quiz','secret','letter'];
+ if(!allowed.includes(view))view='home';
+ document.querySelectorAll('.active-view').forEach(el=>el.classList.remove('active-view'));
+ const target=document.getElementById(view);
+ if(target)target.classList.add('active-view');
+ document.querySelectorAll('nav a[data-view]').forEach(link=>{
+  const active=link.dataset.view===view;
+  link.classList.toggle('nav-active',active);
+  if(active)link.setAttribute('aria-current','page');else link.removeAttribute('aria-current');
+ });
+ if(updateHistory)history.pushState({view},'','#'+view);
+ window.scrollTo({top:0,behavior:'smooth'});
+ const layer=document.getElementById('heartHunt');
+ if(layer)requestAnimationFrame(()=>{layer.style.height=Math.max(document.documentElement.scrollHeight,document.body.scrollHeight)+'px';});
+}
+document.querySelectorAll('nav a[data-view]').forEach(link=>{
+ link.addEventListener('click',event=>{
+  event.preventDefault();
+  showView(link.dataset.view);
+ });
+});
+window.addEventListener('popstate',()=>showView(location.hash.slice(1)||'home',false));
+
 let envelopeOpened=false;
 const quizQuestions=[
 
@@ -183,6 +217,7 @@ function openEnvelope(){
  setTimeout(()=>{
   cover.classList.add('gone');
   document.body.classList.add('opened');
+  showView(location.hash.slice(1)||'home',false);
   startHeartHunt();
   window.scrollTo({top:0,behavior:'auto'});
  },1250);
