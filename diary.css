@@ -810,3 +810,84 @@ nav{display:flex;justify-content:center;align-items:center}
  .coraline-art .world-art,.gravity-art .world-art,.pony-art .world-art{max-height:300px}
  .art-caption{font-size:8px;letter-spacing:.13em;padding:7px 5px}
 }
+
+
+/* FINAL VIEWPORT / ZOOM / HORIZONTAL OVERFLOW FIX */
+*,*::before,*::after{box-sizing:border-box}
+html{
+ width:100%;
+ max-width:100%;
+ min-width:0;
+ overflow-x:clip;
+}
+body{
+ width:100%;
+ max-width:100%;
+ min-width:0;
+ margin:0;
+ overflow-x:clip;
+}
+img,video,iframe,svg,canvas{max-width:100%}
+.wrap{
+ width:min(1120px,calc(100% - 32px))!important;
+ max-width:1120px!important;
+ min-width:0!important;
+ margin-left:auto!important;
+ margin-right:auto!important;
+ padding-left:0!important;
+ padding-right:0!important;
+}
+.top,nav,.hero,.section{
+ width:100%;
+ max-width:100%;
+ min-width:0;
+ margin-left:auto;
+ margin-right:auto;
+}
+nav{display:flex;flex-wrap:wrap;justify-content:center;align-items:center}
+nav a{max-width:100%;white-space:normal;overflow-wrap:anywhere}
+.section-head,.intro,.letter,.quiz,.timeline,.grid,.photo,
+.scrapbook-book,.book-pages,.book-spread,.paper-left,.paper-right{
+ min-width:0;
+ max-width:100%;
+}
+.grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.photo img,.world-art{display:block;max-width:100%;height:auto}
+#heartHunt{
+ position:absolute;
+ left:0;
+ top:0;
+ width:100%;
+ max-width:100%;
+ overflow:hidden;
+ contain:paint;
+ pointer-events:none;
+}
+.floating-heart{max-width:100%;}
+
+/* Keep the scrapbook and its side tabs inside one centered footprint. */
+#her-world{width:100%;max-width:100%;margin-inline:auto}
+#her-world .scrapbook-book{
+ width:100%!important;
+ max-width:940px!important;
+ margin-left:auto!important;
+ margin-right:auto!important;
+}
+@media(min-width:761px){
+ #her-world .scrapbook-book{padding-right:128px}
+ .book-tabs{right:12px!important}
+ .book-pages{width:100%;max-width:100%;margin-right:0}
+}
+@media(max-width:760px){
+ .wrap{width:calc(100% - 24px)!important;max-width:100%!important;padding-left:0!important;padding-right:0!important}
+ #her-world .scrapbook-book{width:100%!important;max-width:100%!important;padding:19px 10px 14px!important;margin:24px auto 0!important}
+ .book-tabs{position:relative!important;inset:auto!important;width:100%;max-width:100%;margin:0 auto 14px!important}
+ .book-pages{width:100%;max-width:100%;margin:0!important}
+ .book-spread,.book-spread.active{width:100%;max-width:100%;grid-template-columns:minmax(0,1fr)}
+ .paper-left,.paper-right{width:100%;max-width:100%;padding-left:clamp(13px,4vw,22px);padding-right:clamp(13px,4vw,22px)}
+ .grid{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:360px){
+ .wrap{width:calc(100% - 20px)!important}
+ .book-tab{min-width:0;overflow-wrap:anywhere}
+}
