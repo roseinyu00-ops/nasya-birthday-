@@ -1,0 +1,93 @@
+/* COQUETTE DIARY SCRAPBOOK */
+#her-world{max-width:900px;margin-left:auto;margin-right:auto}
+#her-world .section-head:after{content:"୨୧ · lace, ribbons & little secrets · ୨୧"}
+.world-intro{max-width:620px;margin:12px auto 0;text-align:center;color:#927984;font:italic 14px/1.9 'Playfair Display',serif}
+.diary-shell{position:relative;padding:28px 20px 20px;background:#f8e9ee;border:1px solid #e8c9d3;box-shadow:0 12px 35px #a76b7d13}
+.diary-shell:before{content:"";position:absolute;inset:8px;border:1px dashed #d9aab9;pointer-events:none}
+.diary-shell:after{content:"";position:absolute;inset:-5px 13px;border-top:5px dotted #e8c5d0;border-bottom:5px dotted #e8c5d0;pointer-events:none}
+.diary-ribbon{position:relative;z-index:1;display:flex;justify-content:center;align-items:center;gap:15px;margin:-8px auto 23px;color:#a86f83;font-size:9px;letter-spacing:.18em;text-transform:uppercase}
+.diary-ribbon b{font-size:27px;line-height:1;color:#d18da5;text-shadow:0 2px #fff}
+.diary-spread{display:grid;grid-template-columns:1fr 1fr;gap:15px;position:relative;z-index:1}
+.diary-page{position:relative;min-height:440px;padding:31px 25px 24px;background:#fffdf9;border:1px solid #eadbd2;box-shadow:0 5px 15px #8f657010;overflow:hidden}
+.diary-page:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(to bottom,transparent 0,transparent 27px,#f2e7e5 28px);opacity:.52;pointer-events:none}
+.diary-page>*{position:relative;z-index:1}
+.diary-page h3{font:italic 28px 'Playfair Display',serif;color:#916578;margin:12px 0 7px}
+.page-label{font-size:8px;letter-spacing:.18em;text-transform:uppercase;color:#b58a98}
+.page-number{position:absolute!important;right:19px;top:14px;color:#d4a0b0;font:italic 28px 'Playfair Display',serif;transform:rotate(8deg)}
+.page-tape{position:absolute!important;top:-2px;left:36%;width:82px;height:20px;background:#e8c2cebb;transform:rotate(-4deg);z-index:3!important}
+.page-tape.purple{background:#d6c9e6bb}
+.handwritten{font:italic 14px 'Playfair Display',serif;color:#b27d90}
+.diary-intro{font-size:11px;line-height:1.8;color:#8f7880}
+.scribble-list{padding-left:17px;font-size:11px;line-height:2;color:#806b73}
+.scribble-list li::marker{color:#d28fa5}
+.profile-sticker{position:absolute!important;right:24px;top:95px;font-size:34px;color:#e4b2c1;transform:rotate(14deg)}
+.margin-note{margin-top:12px;padding:9px 11px;border-left:2px solid #d5a1b2;background:#fff5f7;color:#ae7a8d;font:italic 12px/1.6 'Playfair Display',serif;transform:rotate(-1deg)}
+.diary-stamp{position:absolute!important;right:17px;bottom:18px;border:2px solid #d9a1b3;color:#ca8da2;padding:7px 8px;text-align:center;font-size:8px;letter-spacing:.14em;transform:rotate(-11deg);border-radius:50%}
+.coraline-page{background:#f9f5fb}.coraline-page h3{color:#806c94}
+.tiny-door{height:185px;display:grid;place-items:center;margin:10px auto 0}
+.door-frame{position:relative;width:128px;height:174px;background:linear-gradient(90deg,#302634,#57465b 16%,#36283c 17%,#4b3b50 85%,#241d2c);border:7px solid #241d2c;box-shadow:inset 0 0 0 2px #a58cae,0 8px 18px #241d2c30;border-radius:58px 58px 0 0}
+.door-frame:before{content:"";position:absolute;inset:8px;border:1px solid #9a82a5;border-radius:48px 48px 0 0;opacity:.65}
+.door-frame:after{content:"";position:absolute;left:50%;top:0;bottom:0;border-left:1px solid #8a7592;opacity:.3}
+.door-knob{position:absolute;z-index:2;right:13px;top:83px}
+.real-button{position:relative;width:35px;height:35px;border-radius:50%;border:3px solid #08070a;background:radial-gradient(circle at 34% 28%,#55515b,#17151b 58%,#070609 100%);box-shadow:inset 0 0 0 2px #77717d,0 3px 5px #0008;cursor:pointer;padding:0}
+.real-button i{position:absolute;width:4px;height:4px;background:#d9d1da;border-radius:50%;left:7px;top:7px;box-shadow:13px 0 #d9d1da,0 13px #d9d1da,13px 13px #d9d1da}
+.real-button .thread{position:absolute;width:18px;height:2px;background:#b9a6bd;left:5px;top:15px;transform:rotate(38deg);box-shadow:0 0 2px #fff}
+.real-button:active{transform:scale(.91)}
+.door-keyhole{position:absolute;left:13px;top:89px;color:#c1a8ca;font-size:12px}
+.button-caption{text-align:center;color:#9b829f;font-size:9px;letter-spacing:.12em;text-transform:uppercase}
+.coraline-hidden{display:none;margin-top:13px;padding:12px 13px;background:#eee7f4;border:1px dashed #b6a2c6;color:#766282;font:italic 13px/1.8 'Playfair Display',serif}
+.coraline-hidden.show{display:block;animation:paperIn .35s ease}
+.coraline-foot{text-align:center;margin-top:15px;color:#a795b1;font-size:9px;font-style:italic}
+.scrapbook-label{text-align:center;margin:27px 0 17px;color:#a66f83;font-size:9px;letter-spacing:.2em;text-transform:uppercase}
+.fandom-scraps{position:relative;z-index:1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px}
+.fandom-scrap{position:relative;min-height:174px;padding:23px 17px 17px 124px;background:#fffdfd;border:1px solid #ead9df;box-shadow:0 7px 16px #956b7910;overflow:hidden;transform:rotate(-.5deg)}
+.fandom-scrap:nth-child(even){transform:rotate(.7deg)}
+.scrap-tape{position:absolute;top:-3px;left:calc(50% - 35px);width:70px;height:17px;background:#e7c4ceba;transform:rotate(-3deg);z-index:3}
+.scrap-copy{position:relative;z-index:2}
+.scrap-copy small{font-size:8px;letter-spacing:.14em;color:#a77c8c}
+.scrap-copy h3{font:italic 21px 'Playfair Display',serif;margin:4px 0 7px;color:#8d6173}
+.scrap-copy p{font-size:10px;line-height:1.65;color:#907982;margin:0}
+.scrap-star{position:absolute;right:12px;bottom:8px;color:#d6a0b0}
+.sponge{background:#fffdf2}
+.sponge-doodle{position:absolute;left:18px;top:47px;width:86px;height:91px;background:#f5d94f;border:3px solid #d4ae37;border-radius:19px 14px 17px 12px;box-shadow:inset 0 0 0 5px #f8e889,0 4px 8px #9a7a2222;transform:rotate(-5deg)}
+.sponge-doodle:before,.sponge-doodle:after{content:"";position:absolute;background:#e8c63d;border-radius:50%}
+.sponge-doodle:before{width:9px;height:7px;left:8px;top:15px;box-shadow:57px 12px #e8c63d,12px 58px #e8c63d,57px 63px #e8c63d}
+.sponge-doodle:after{height:4px;width:16px;left:33px;bottom:14px;background:#9b4b55}
+.sponge-eye{position:absolute;z-index:1;left:21px;top:28px;width:17px;height:20px;background:#fff;border:1px solid #9b8845;border-radius:50%}
+.sponge-eye:nth-child(2){left:49px}
+.sponge-eye:after{content:"";position:absolute;left:5px;top:6px;width:6px;height:7px;background:#4b6e9a;border-radius:50%}
+.sponge-smile{position:absolute;z-index:2;left:30px;top:61px;width:27px;height:9px;border-bottom:2px solid #8f4852;border-radius:50%}
+.pony{background:#fff8fc}
+.rainbow-arc{position:absolute;left:18px;top:54px;width:88px;height:75px;overflow:hidden}
+.rainbow-arc span{position:absolute;left:0;top:0;width:88px;height:88px;border:7px solid #e9a4bb;border-radius:50%}
+.rainbow-arc span:nth-child(2){left:8px;top:8px;width:72px;height:72px;border-color:#e9c27f}
+.rainbow-arc span:nth-child(3){left:16px;top:16px;width:56px;height:56px;border-color:#a9c5a5}
+.rainbow-arc span:nth-child(4){left:24px;top:24px;width:40px;height:40px;border-color:#a6b8d7}
+.rainbow-arc span:nth-child(5){left:32px;top:32px;width:24px;height:24px;border-color:#c3a4d5}
+.pony-mark{position:absolute;left:47px;bottom:12px;color:#c08eaf;font-size:24px}
+.gravity{background:#f8f2ed}
+.journal-three{position:absolute;left:23px;top:46px;width:78px;height:104px;background:#8b2f36;border:4px double #d6b7a0;box-shadow:3px 4px 0 #542b31;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#e5cdb1;transform:rotate(-4deg)}
+.journal-three span{font:italic 52px 'Playfair Display',serif;line-height:1}
+.journal-three small{font-size:8px;letter-spacing:.16em}
+.pine-mark{position:absolute;left:50px;bottom:10px;color:#9eaf8a;font-size:19px}
+.stranger{background:#211c27;border-color:#533b49;color:#f8eaf0}
+.stranger .scrap-copy small{color:#e6a3b4}
+.stranger .scrap-copy h3{color:#f3c1ce;text-shadow:0 0 8px #d94d6b}
+.stranger .scrap-copy p{color:#d4bdc8}
+.stranger-lights{position:absolute;left:14px;top:50px;width:96px;display:grid;grid-template-columns:repeat(4,1fr);gap:10px 5px}
+.stranger-lights span{font:12px 'Playfair Display',serif;color:#f3c4d2;text-shadow:0 0 4px #ff5b83,0 0 9px #ff3b70;text-align:center}
+.minecraft{background:#f3f5e9}
+.mc-grass{position:absolute;left:23px;top:61px;width:80px;height:74px;background:linear-gradient(#6f9d49 0 28%,#8d6845 28%);border:3px solid #4f643b;box-shadow:inset 0 0 0 4px #a0bc6e}
+.mc-grass span{position:absolute;top:4px;left:10px;width:9px;height:8px;background:#9bc66b;box-shadow:22px 4px #a5cb73,43px -1px #8bb65d,12px 13px #5f8c3d,51px 15px #5f8c3d}
+.minecraft .scrap-copy h3{color:#66804d}
+.mc-heart{display:grid;grid-template-columns:repeat(7,13px);gap:2px;justify-content:start;margin:11px 0 7px;image-rendering:pixelated}
+.mc-heart button{width:13px;height:13px;border:1px solid #536044;background:#b8bca9;padding:0;border-radius:0;box-shadow:inset 1px 1px #d8ddca;cursor:pointer}
+.mc-heart button.filled{background:#e53e52;border-color:#8f2438;box-shadow:inset 1px 1px #ff9a9f,inset -2px -2px #a21d34}
+.mc-heart button:disabled{visibility:hidden}
+.pixel-status{font-size:9px!important;color:#78875e!important;margin-top:5px!important}
+.handmade{background:#fff9f2}
+.thread-spool{position:absolute;left:30px;top:62px;width:65px;height:65px;border-radius:12px;background:repeating-linear-gradient(0deg,#d9a0b0 0 4px,#f0cbd4 4px 7px);border:5px solid #c38d9e;display:grid;place-items:center;color:#fff;font-size:27px;box-shadow:0 4px 8px #9f647022;transform:rotate(-7deg)}
+.sewing-line{font:16px 'Playfair Display',serif;color:#c68ea0;margin-top:12px;white-space:nowrap}
+.diary-bottom{display:flex;justify-content:center;align-items:center;gap:14px;margin:24px 0 0;color:#a87d8d;font-size:8px;letter-spacing:.15em;text-transform:uppercase}
+.diary-bottom b{font-size:24px;color:#d39caf}
+@media(max-width:680px){.diary-shell{padding:24px 13px 17px}.diary-spread{grid-template-columns:1fr}.diary-page{min-height:380px;padding:28px 22px}.fandom-scraps{grid-template-columns:1fr}.fandom-scrap{min-height:160px}.diary-ribbon{gap:7px;font-size:7px}.diary-bottom{gap:6px;font-size:7px}}
