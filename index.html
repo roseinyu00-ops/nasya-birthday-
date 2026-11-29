@@ -83,6 +83,7 @@ nav a{font-size:11px;color:#a66e82;text-decoration:none;padding:8px 12px;border:
 <section class="section" id="secret"><div class="section-head"><small>05 · засекречено</small><h2>Некоторые моменты легендарны</h2></div><p class="intro">Один случай заслуживает отдельного места в нашей истории. Но сначала убедись, что готова.</p><div style="text-align:center"><button class="secretbtn" id="secretBtn" onclick="reveal()">Открыть секретное досье ♡</button></div><div class="secret" id="secretPhoto"><img src="assets/secret-clown.jpg" alt="Секретное досье THE DK INCIDENT"><p>«ЛИЦЕМЕР». Это уже история.</p></div></section>
 <section class="section"><div class="section-head"><small>06 · самое главное</small><h2>Письмо для тебя</h2></div><div class="letter"><div class="write">Моя дорогая Насюша,</div><p>Здесь будет твоё личное поздравление. ♡</p><p>Спасибо, что ты есть. Я очень тебя люблю.</p><div class="write">Всегда твоя, я ♡</div></div></section>
 <audio id="birthdayMusic" preload="auto" style="display:none"><source src="%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D1%8C%20%D1%81%D0%B5%D0%B1%D0%B5%20-%20mzlff,%20pyrokinesis.mp3" type="audio/mpeg"></audio>
+<audio id="licemerMusic" preload="auto" style="display:none"><source src="doublefaced.mp3" type="audio/mpeg"></audio>
 <footer class="footer">сделано с любовью, только для тебя <span class="spark">୨୧</span></footer>
 </main>
 <script>
@@ -148,6 +149,9 @@ function restartQuiz(){quizIndex=0;quizScore=0;renderQuestion();}
 function reveal(){
  document.getElementById('secretPhoto').style.display='block';
  document.getElementById('secretBtn').textContent='Назад дороги нет ♡';
+ const track=document.getElementById('licemerMusic');
+ track.currentTime=0;
+ track.play().catch(()=>{});
 }
 
 const heartSets={pink:{count:0,unlocked:false,page:'secret-pink.html'},lilac:{count:0,unlocked:false,page:'secret-lilac.html'}};
