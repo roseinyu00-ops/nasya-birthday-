@@ -102,7 +102,7 @@ nav a:hover{background:#f9eaf0}
 .stitch{border:1px dashed #d9b5a2;padding:12px;margin-top:12px;font:italic 13px 'Playfair Display',serif;color:#9c7a6a;position:relative;z-index:1}
 .world-intro{max-width:660px;margin:0 auto 22px;text-align:center;color:#927984;font-size:13px;line-height:1.8}
 @media(max-width:650px){.world-grid{grid-template-columns:1fr}.hero{margin:18px 0 30px;padding:53px 12px}.intro{padding:21px 17px}.diary-card{padding:21px 17px}}
-</style></head>
+</style><link rel="stylesheet" href="diary.css"></head>
 <body>
 <div class="cover" id="cover">
  <div class="cover-inner">
@@ -134,12 +134,23 @@ nav a:hover{background:#f9eaf0}
 </div></section>
 <section class="section" id="quiz"><div class="section-head"><small>04 · важнейший экзамен</small><h2>Насколько хорошо ты нас знаешь?</h2><p class="intro">проверка на деменцию</p></div><div class="quiz"><div class="quiz-progress" id="quizProgress">Вопрос 1 из 8</div><div class="quiz-bar"><span id="quizBar"></span></div><div class="quiz-q" id="question"></div><div class="quiz-answers" id="answers"></div><div class="result" id="result" aria-live="polite"></div><button class="quiz-next" id="quizNext" onclick="nextQuestion()" style="display:none">Дальше ♡</button><button class="quiz-next" id="quizRestart" onclick="restartQuiz()" style="display:none">Пройти ещё раз</button></div></section>
 <section class="section" id="secret"><div class="section-head"><small>05 · засекречено</small><h2>Некоторые моменты легендарны</h2></div><p class="intro">Один случай заслуживает отдельного места в нашей истории. Но сначала убедись, что готова.</p><div style="text-align:center"><button class="secretbtn" id="secretBtn" onclick="reveal()">Открыть секретное досье ♡</button></div><div class="secret" id="secretPhoto"><img src="assets/secret-clown.jpg" alt="Секретное досье THE DK INCIDENT"><p>«ЛИЦЕМЕР». Это уже история.</p></div></section>
-<section class="section" id="her-world"><div class="section-head"><small>06 · личный архив</small><h2>Маленькая вселенная Насюши</h2></div><p class="world-intro">Немного вещей, которые сразу напоминают мне о тебе. Тут есть секреты, любимые миры и пара интерактивных штучек — исследуй всё, не торопясь ♡</p>
-<div class="world-grid">
- <article class="diary-card coraline-card"><div class="mini-label">секретная пуговка · по ту сторону двери</div><h3><span class="button-key">●</span>Ты нашла потайную дверцу</h3><p>У Коралины были пуговицы вместо глаз, а у нас будет одна маленькая пуговка, за которой кое-что спрятано.</p><button class="secretbtn" type="button" onclick="toggleCoraline()">Проверить пуговку ♡</button><div class="coraline-hidden" id="coralineNote">Псс... если бы у нашей дружбы была потайная дверца, за ней точно лежали бы наши мемасы, бесконечные разговоры, дурацкие песенки и ещё миллион причин сказать: «ну мы и придурки». Я бы всё равно выбрала эту дверь. ♡</div></article>
- <article class="diary-card"><div class="mini-label">личные записи · не читать без разрешения</div><h3>Дневник №19</h3><p>Небольшое досье на именинницу. Записи собраны из того, что делает тебя тобой.</p><ul class="diary-facts"><li>умеет превращать ткань и нитки во что-то своё;</li><li>любит рисовать и придумывать детали;</li><li>может телепортироваться между мультами, сериалами и игровыми мирами;</li><li>официально моя элпешко-няшко-скуфик.</li></ul><div class="fandom-tags"><span>Коралина</span><span>Губка Боб</span><span>My Little Pony</span><span>Гравити Фолз</span><span>Очень странные дела</span><span>Minecraft</span></div></article>
- <article class="diary-card"><div class="mini-label">minecraft · маленький крафт</div><h3>Собери пиксельное сердечко</h3><p>Нажми на все цветные пиксели и собери сердечко. Это твой маленький крафт на день рождения.</p><div class="pixel-heart" id="pixelHeart" aria-label="Собери пиксельное сердце"></div><p class="pixel-status" id="pixelStatus" aria-live="polite">0 из 12 пикселей собрано</p></article>
- <article class="diary-card handmade-card"><div class="mini-label">handmade with love · сделано руками</div><h3>Мастерская Насюши</h3><p>Здесь живут твои идеи, рисунки, ниточки, ткань и всё, что однажды начинается с «а что, если попробовать…».</p><div class="stitch">✂ ─ ─ ─ ♡ ─ ─ ─ ✎<br>Пусть у тебя всегда будет вдохновение на новые штуки, смелость пробовать и место, где можно творить что угодно.</div><div class="fandom-tags"><span>нитки и иголки</span><span>скетчи</span><span>творческий хаос</span><span>сделано Насюшей</span></div></article>
+<section class="section" id="her-world">
+<div class="section-head"><small>06 · личный архив · личное дело № 19</small><h2>Насюша's little diary</h2><p class="world-intro">Открытая на нужной странице тетрадка, в которой перемешались наши приколы, её любимые миры, рисунки и всякие мелочи. Не трогать без разрешения. Хотя ладно, тебе можно.</p></div>
+<div class="diary-shell">
+<div class="diary-ribbon"><span>личный дневник</span><b>୨୧</b><span>собственность Насюши</span></div>
+<div class="diary-spread">
+<article class="diary-page profile-page"><div class="page-tape"></div><div class="page-number">19</div><div class="page-label">секретные записи · не палить</div><h3>Дневник №19</h3><div class="handwritten">главная героиня этой истории — ты ♡</div><div class="profile-sticker">✿</div><p class="diary-intro">Небольшое исследование именинницы. Объект наблюдения замечен за следующими занятиями:</p><ul class="scribble-list"><li>рисует, даже когда в голове уже миллион идей;</li><li>умеет обращаться с тканью, нитками и всякими штуками для шитья;</li><li>любит истории, где за обычной дверью скрывается целый другой мир;</li><li>может одновременно быть милой, смешной и немного хаотичной.</li></ul><div class="margin-note">заметка на полях:<br>очень классная. проверено.</div><div class="diary-stamp">ЛИЧНОЕ<br>ДЕЛО</div></article>
+<article class="diary-page coraline-page"><div class="page-tape purple"></div><div class="page-label">необычная находка · Коралина</div><h3>Другая маленькая дверь</h3><p class="diary-intro">За этой дверцей спрятана записка. Но сначала придётся найти правильную пуговицу.</p><div class="tiny-door"><div class="door-frame"><div class="door-knob"><button type="button" class="real-button" onclick="toggleCoraline()" aria-label="Нажать на пуговицу"><i></i><i></i><i></i><i></i><span class="thread"></span></button></div><div class="door-keyhole">✧</div></div></div><div class="button-caption">чёрная пуговица · 4 отверстия · одна тайна</div><div class="coraline-hidden" id="coralineNote">Псс... если бы у нашей дружбы была потайная дверца, за ней точно лежали бы наши мемасы, бесконечные разговоры, дурацкие песенки и ещё миллион причин сказать: «ну мы и придурки». Я бы всё равно выбрала эту дверь. ♡</div><div class="coraline-foot">не пришивай её обратно, секрет уже раскрыт</div></article>
+</div>
+<div class="scrapbook-label">вклеенные страницы из любимых миров</div>
+<div class="fandom-scraps">
+<article class="fandom-scrap sponge"><div class="scrap-tape"></div><div class="sponge-doodle"><span class="sponge-eye"></span><span class="sponge-eye"></span><span class="sponge-smile"></span></div><div class="scrap-copy"><small>БИКИНИ БОТТОМ</small><h3>Губка Боб</h3><p>Квадратные штаны, ананасовый дом и настроение «я готова!». Маленький привет из океана.</p></div><span class="scrap-star">✦</span></article>
+<article class="fandom-scrap pony"><div class="scrap-tape"></div><div class="rainbow-arc"><span></span><span></span><span></span><span></span><span></span></div><div class="scrap-copy"><small>ДРУЖБА — ЭТО ЧУДО</small><h3>My Little Pony</h3><p>Немного магии, цветных грив и дружбы, которая выдержит вообще всё.</p></div><span class="pony-mark">♡</span></article>
+<article class="fandom-scrap gravity"><div class="scrap-tape"></div><div class="journal-three"><span>3</span><small>JOURNAL</small></div><div class="scrap-copy"><small>ГРАВИТИ ФОЛЗ · ЗАПИСЬ № 03</small><h3>Не доверяй гномам</h3><p>Если увидишь странную аномалию — записывай. Если увидишь меня — тоже записывай.</p></div><span class="pine-mark">♠</span></article>
+<article class="fandom-scrap stranger"><div class="scrap-tape"></div><div class="stranger-lights"><span>А</span><span>Б</span><span>В</span><span>Г</span><span>Д</span><span>Е</span><span>Ж</span><span>З</span><span>И</span><span>Й</span><span>К</span><span>Л</span></div><div class="scrap-copy"><small>МИР НАИЗНАНКУ</small><h3>Очень странные дела</h3><p>Если лампочки начнут мигать — надеюсь, это просто гирлянда, а не что-то из Изнанки.</p></div></article>
+<article class="fandom-scrap minecraft"><div class="scrap-tape"></div><div class="mc-grass"><span></span><span></span><span></span></div><div class="scrap-copy"><small>ИНВЕНТАРЬ · ПРЕДМЕТ 001</small><h3>Minecraft</h3><p>Собери сердце по блокам. Маленький пиксельный крафт для именинницы.</p><div class="mc-heart" id="pixelHeart" aria-label="Собери пиксельное сердце"></div><p class="pixel-status" id="pixelStatus" aria-live="polite">0 / 27 блоков сердца</p></div></article>
+<article class="fandom-scrap handmade"><div class="scrap-tape"></div><div class="thread-spool">✂</div><div class="scrap-copy"><small>HANDMADE WITH LOVE</small><h3>Мастерская Насюши</h3><p>Нитки, ткань, карандаши, скетчи и идеи, которые хочется воплотить. Всё самое красивое начинается с твоих рук.</p><div class="sewing-line">﹏﹏﹏﹏﹏ ♡ ﹏﹏﹏﹏﹏</div></div></article>
+</div><div class="diary-bottom"><span>если найдено — вернуть владелице</span><b>୨୧</b><span>конец записи · 21.12</span></div>
 </div></section>
 <section class="section"><div class="section-head"><small>07 · самое главное</small><h2>Письмо для тебя</h2></div><div class="letter"><div class="write">Моя дорогая Насюша,</div><p>Здесь будет твоё личное поздравление. ♡</p><p>Спасибо, что ты есть. Я очень тебя люблю.</p><div class="write">Всегда твоя, я ♡</div></div></section>
 <audio id="birthdayMusic" preload="auto" style="display:none"><source src="%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D1%8C%20%D1%81%D0%B5%D0%B1%D0%B5%20-%20mzlff,%20pyrokinesis.mp3" type="audio/mpeg"></audio>
@@ -279,18 +290,21 @@ function startHeartHunt(){
 
 
 function toggleCoraline(){document.getElementById('coralineNote').classList.toggle('show');}
+let pixelCount=0;
 function buildPixelHeart(){
  const root=document.getElementById('pixelHeart');
- const pattern=[1,2,3,5,6,7,8,9,11,12,13,17];
- const cells=[...Array(25)].map((_,i)=>i);
- cells.forEach(i=>{
-  const b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Пиксель '+(i+1));
-  if(pattern.includes(i)){b.dataset.heart='1';b.addEventListener('click',()=>{if(b.classList.contains('filled'))return;b.classList.add('filled');pixelCount++;document.getElementById('pixelStatus').textContent=pixelCount+' из 12 пикселей собрано'+(pixelCount===12?' — СЕРДЕЧКО СКРАФЧЕНО! ♡':'');if(pixelCount===13)root.classList.add('complete');});}
-  else{b.disabled=true;b.tabIndex=-1;b.style.visibility='hidden';}
+ const rows=['..XX.XX','.XXXXXXX','XXXXXXX','.XXXXX.','..XXX..','...X...','.......'];
+ rows.forEach(row=>[...row].forEach(ch=>{
+  if(ch!=='X')return;
+  const b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Блок сердца');
+  b.addEventListener('click',()=>{
+   if(b.classList.contains('filled'))return;
+   b.classList.add('filled');pixelCount++;
+   document.getElementById('pixelStatus').textContent=pixelCount+' / 27 блоков сердца'+(pixelCount===27?' · ДОСТИЖЕНИЕ РАЗБЛОКИРОВАНО! ♡':'');
+  });
   root.appendChild(b);
- });
+ }));
 }
-let pixelCount=0;
 
 document.addEventListener('DOMContentLoaded',()=>{renderQuestion();buildPixelHeart();});
 </script>
