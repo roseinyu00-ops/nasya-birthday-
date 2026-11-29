@@ -138,7 +138,7 @@ nav a:hover{background:#f9eaf0}
 <div class="world-grid">
  <article class="diary-card coraline-card"><div class="mini-label">секретная пуговка · по ту сторону двери</div><h3><span class="button-key">●</span>Ты нашла потайную дверцу</h3><p>У Коралины были пуговицы вместо глаз, а у нас будет одна маленькая пуговка, за которой кое-что спрятано.</p><button class="secretbtn" type="button" onclick="toggleCoraline()">Проверить пуговку ♡</button><div class="coraline-hidden" id="coralineNote">Псс... если бы у нашей дружбы была потайная дверца, за ней точно лежали бы наши мемасы, бесконечные разговоры, дурацкие песенки и ещё миллион причин сказать: «ну мы и придурки». Я бы всё равно выбрала эту дверь. ♡</div></article>
  <article class="diary-card"><div class="mini-label">личные записи · не читать без разрешения</div><h3>Дневник №19</h3><p>Небольшое досье на именинницу. Записи собраны из того, что делает тебя тобой.</p><ul class="diary-facts"><li>умеет превращать ткань и нитки во что-то своё;</li><li>любит рисовать и придумывать детали;</li><li>может телепортироваться между мультами, сериалами и игровыми мирами;</li><li>официально моя элпешко-няшко-скуфик.</li></ul><div class="fandom-tags"><span>Коралина</span><span>Губка Боб</span><span>My Little Pony</span><span>Гравити Фолз</span><span>Очень странные дела</span><span>Minecraft</span></div></article>
- <article class="diary-card"><div class="mini-label">minecraft · маленький крафт</div><h3>Собери пиксельное сердечко</h3><p>Нажми на все цветные пиксели и собери сердечко. Это твой маленький крафт на день рождения.</p><div class="pixel-heart" id="pixelHeart" aria-label="Собери пиксельное сердце"></div><p class="pixel-status" id="pixelStatus" aria-live="polite">0 из 13 пикселей собрано</p></article>
+ <article class="diary-card"><div class="mini-label">minecraft · маленький крафт</div><h3>Собери пиксельное сердечко</h3><p>Нажми на все цветные пиксели и собери сердечко. Это твой маленький крафт на день рождения.</p><div class="pixel-heart" id="pixelHeart" aria-label="Собери пиксельное сердце"></div><p class="pixel-status" id="pixelStatus" aria-live="polite">0 из 12 пикселей собрано</p></article>
  <article class="diary-card handmade-card"><div class="mini-label">handmade with love · сделано руками</div><h3>Мастерская Насюши</h3><p>Здесь живут твои идеи, рисунки, ниточки, ткань и всё, что однажды начинается с «а что, если попробовать…».</p><div class="stitch">✂ ─ ─ ─ ♡ ─ ─ ─ ✎<br>Пусть у тебя всегда будет вдохновение на новые штуки, смелость пробовать и место, где можно творить что угодно.</div><div class="fandom-tags"><span>нитки и иголки</span><span>скетчи</span><span>творческий хаос</span><span>сделано Насюшей</span></div></article>
 </div></section>
 <section class="section"><div class="section-head"><small>07 · самое главное</small><h2>Письмо для тебя</h2></div><div class="letter"><div class="write">Моя дорогая Насюша,</div><p>Здесь будет твоё личное поздравление. ♡</p><p>Спасибо, что ты есть. Я очень тебя люблю.</p><div class="write">Всегда твоя, я ♡</div></div></section>
@@ -281,11 +281,11 @@ function startHeartHunt(){
 function toggleCoraline(){document.getElementById('coralineNote').classList.toggle('show');}
 function buildPixelHeart(){
  const root=document.getElementById('pixelHeart');
- const pattern=[0,1,3,4,5,6,7,8,9,10,11,13,14];
+ const pattern=[1,2,3,5,6,7,8,9,11,12,13,17];
  const cells=[...Array(25)].map((_,i)=>i);
  cells.forEach(i=>{
   const b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Пиксель '+(i+1));
-  if(pattern.includes(i)){b.dataset.heart='1';b.addEventListener('click',()=>{if(b.classList.contains('filled'))return;b.classList.add('filled');pixelCount++;document.getElementById('pixelStatus').textContent=pixelCount+' из 13 пикселей собрано'+(pixelCount===13?' — СЕРДЕЧКО СКРАФЧЕНО! ♡':'');if(pixelCount===13)root.classList.add('complete');});}
+  if(pattern.includes(i)){b.dataset.heart='1';b.addEventListener('click',()=>{if(b.classList.contains('filled'))return;b.classList.add('filled');pixelCount++;document.getElementById('pixelStatus').textContent=pixelCount+' из 12 пикселей собрано'+(pixelCount===12?' — СЕРДЕЧКО СКРАФЧЕНО! ♡':'');if(pixelCount===13)root.classList.add('complete');});}
   else{b.disabled=true;b.tabIndex=-1;b.style.visibility='hidden';}
   root.appendChild(b);
  });
