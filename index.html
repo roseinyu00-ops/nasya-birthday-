@@ -156,6 +156,138 @@ nav a:active{transform:scale(.97)}
  .paper-left{border-right:0;border-bottom:1px dashed #d9c7c3}
 }
 @media(max-width:430px){.book-tab{font-size:9px;padding:8px 7px}.paper-left,.paper-right{padding:22px 16px 25px}.paper-left h3,.paper-right h3{font-size:24px}}
+</style><style>
+/* REAL SCRAPBOOK COLLAGE — photographic clippings, paper layers and handwritten ephemera */
+#her-world .book-pages{background:#e8d9cb;padding:10px;border:1px solid #c9aa9a;box-shadow:0 8px 0 #c5a69b,0 18px 28px #4c2d3020}
+#her-world .book-pages:before{z-index:8;pointer-events:none;opacity:.55}
+#her-world .book-spread{gap:0;background:#f6eedf}
+#her-world .scrapbook-page{min-width:0;overflow:visible;padding:25px 23px 30px;background-color:#f7f0df;background-image:radial-gradient(#b79a7c20 .7px,transparent .8px);background-size:8px 8px;color:#493d39;box-shadow:inset 0 0 22px #92745a12}
+#her-world .paper-left.scrapbook-page{border-right:1px dashed #bda99a}
+#her-world .paper-right.scrapbook-page{border-left:0}
+#her-world .scrapbook-page h3{font-family:'Playfair Display',Georgia,serif;font-size:clamp(24px,3vw,34px);line-height:1.1;color:#624b50;margin:15px 0 13px}
+#her-world .scrapbook-page p{font-size:13px;line-height:1.8;color:#685b56}
+#her-world .paper-date{font-size:8px;letter-spacing:.19em;color:#a17d7d;border-bottom:1px solid #cdb8a7;padding-bottom:8px}
+#her-world .margin-date{font-size:8px;letter-spacing:.16em;color:#a9877f;text-align:right;border-bottom:1px solid #d6c5b3;padding-bottom:7px}
+#her-world .taped-photo{position:relative;width:min(100%,360px);margin:22px auto 18px;padding:9px 9px 27px;background:#fffdf7;box-shadow:0 5px 13px #35231f2b;transform:rotate(-1.8deg)}
+#her-world .taped-photo:before{content:"";position:absolute;z-index:3;top:-10px;left:36%;width:92px;height:24px;background:#d9c2a5c9;transform:rotate(-4deg);box-shadow:0 1px 2px #806b5730}
+#her-world .taped-photo img{display:block;width:100%;height:clamp(180px,27vw,290px);object-fit:cover;filter:saturate(.94) contrast(1.02)}
+#her-world .taped-photo figcaption{position:absolute;left:8px;right:8px;bottom:7px;text-align:center;font:italic 11px 'Playfair Display',Georgia,serif;color:#76625a}
+#her-world .profile-photo{width:min(80%,290px);transform:rotate(2deg)}
+#her-world .profile-photo img{height:255px;object-position:center 35%}
+#her-world .handwritten-note{font:italic 15px 'Playfair Display',Georgia,serif;color:#936477;line-height:1.65;transform:rotate(-1deg);margin:18px 0}
+#her-world .big-note{text-align:center;font-size:19px;margin:18px 0}
+#her-world .paper-clip-note{position:relative;margin:15px 5px;padding:15px 16px;background:#e9d8c6;border:1px solid #d0bba7;box-shadow:2px 4px 8px #654c3a18;font:italic 13px/1.8 'Playfair Display',Georgia,serif;color:#68564e;transform:rotate(1.2deg)}
+#her-world .paper-clip-note:before{content:"";position:absolute;top:-9px;left:47%;width:44px;height:13px;background:#c8a9a1b8;transform:rotate(-3deg)}
+#her-world .collage-heading{display:flex;justify-content:space-between;align-items:center;margin:18px 0 4px;padding:7px 0;border-top:2px solid #8d6e68;border-bottom:2px solid #8d6e68;font-size:9px;letter-spacing:.18em;color:#795d5c}
+#her-world .collage-heading b{font:italic 21px Georgia,serif}
+#her-world .sticker-word{position:absolute;right:17px;bottom:21px;padding:9px 7px;border:2px double #b98591;border-radius:50%;color:#a56e7e;font:bold 9px/1.3 Georgia,serif;text-align:center;transform:rotate(12deg)}
+#her-world .scrap-list{margin:17px 0;display:grid;gap:0}
+#her-world .scrap-list div{display:grid;grid-template-columns:31px 1fr;gap:8px;padding:11px 0;border-bottom:1px dashed #c9b7a6;align-items:start}
+#her-world .scrap-list b{font:italic 16px Georgia,serif;color:#b27f89}
+#her-world .scrap-list span{font:13px/1.65 Georgia,serif;color:#655750}
+#her-world .torn-note{margin:20px 7px 10px;padding:17px 12px;text-align:center;background:#ead9d1;color:#895d6a;font:italic 19px Georgia,serif;clip-path:polygon(0 3%,7% 0,14% 3%,21% 0,28% 3%,35% 0,42% 3%,49% 0,56% 3%,63% 0,70% 3%,77% 0,84% 3%,91% 0,100% 3%,98% 100%,90% 97%,82% 100%,74% 97%,66% 100%,58% 97%,50% 100%,42% 97%,34% 100%,26% 97%,18% 100%,10% 97%,2% 100%)}
+#her-world .torn-note small{font-size:11px}
+#her-world .photo-caption-strip{margin:12px auto;padding:7px 9px;background:#dfd2bd;color:#75604f;text-align:center;font:9px Georgia,serif;letter-spacing:.15em;transform:rotate(1deg)}
+#her-world .button-eye-card{display:flex;justify-content:center;align-items:center;gap:9px;margin:17px auto;padding:12px;background:#29252a;color:#eee0d0;width:max-content;max-width:100%;box-shadow:3px 4px 0 #9e8c82;transform:rotate(-2deg)}
+#her-world .button-eye{width:19px;height:19px;border:2px solid #b7a8a4;border-radius:50%;background:radial-gradient(circle,#0d0c0e 0 4px,#777078 5px 6px,#191619 7px);font-size:0}
+#her-world .button-eye-card small{font:italic 10px Georgia,serif;color:#e4d4c9;margin-left:5px}
+#her-world .evidence-polaroid{width:190px;margin:22px auto;padding:15px 12px 19px;background:#fffdf6;box-shadow:0 4px 12px #2d1f202c;transform:rotate(3deg);text-align:center}
+#her-world .evidence-polaroid span,#her-world .evidence-polaroid b,#her-world .evidence-polaroid small{display:block}
+#her-world .evidence-polaroid span{font-size:8px;letter-spacing:.18em;color:#a08b83}
+#her-world .evidence-polaroid b{padding:24px 3px;font: bold 15px Georgia,serif;color:#514447}
+#her-world .evidence-polaroid small{font:italic 10px Georgia,serif;color:#9b7778}
+#her-world .scrap-interaction{display:block;margin:15px auto;padding:10px 14px;border:1px solid #a58a91;background:#f4e4e5;color:#765664;font:italic 12px Georgia,serif;box-shadow:2px 3px 0 #c8b0ac;cursor:pointer}
+#her-world .hidden-note{display:none;margin:13px 0;padding:14px;background:#f4e5e7;border:1px dashed #b98c9b;color:#765664;font:italic 13px/1.8 Georgia,serif}
+#her-world .hidden-note.show{display:block}
+#her-world .mini-photo-row{display:flex;align-items:center;gap:12px;margin:12px 0}
+#her-world .mini-photo-row figure,#her-world .pony-scrap-row figure{width:48%;margin:0;padding:6px 6px 17px;background:#fffdf7;box-shadow:0 3px 9px #392c2827;transform:rotate(2deg)}
+#her-world .mini-photo-row img,#her-world .pony-scrap-row img{display:block;width:100%;height:105px;object-fit:cover}
+#her-world .mini-photo-row figcaption,#her-world .pony-scrap-row figcaption{text-align:center;font:italic 10px Georgia,serif;color:#79615b;padding-top:6px}
+#her-world .mini-photo-row .handwritten-note{flex:1;font-size:14px}
+#her-world .undersea-sticker{position:absolute;right:18px;top:115px;padding:10px 8px;background:#f3d66a;color:#397c88;font:bold 9px/1.4 Georgia,serif;text-align:center;transform:rotate(8deg);border:2px dashed #e5a34e}
+#her-world .krusty-ticket{margin:24px auto;padding:15px 12px;max-width:260px;background:#f7d76d;border:2px dashed #b68a3e;box-shadow:3px 4px 0 #c2a06b;text-align:center;color:#78542f;transform:rotate(-2deg)}
+#her-world .krusty-ticket span,#her-world .krusty-ticket b,#her-world .krusty-ticket small,#her-world .krusty-ticket strong{display:block}
+#her-world .krusty-ticket span{font:bold 14px Georgia,serif;letter-spacing:.1em}
+#her-world .krusty-ticket b{margin:9px 0;padding:7px;border-top:1px dashed #a37b3c;border-bottom:1px dashed #a37b3c;font-size:10px}
+#her-world .krusty-ticket small{font:italic 11px Georgia,serif}
+#her-world .krusty-ticket strong{margin-top:9px;font:italic 13px Georgia,serif}
+#her-world .pony-paper{background-color:#fbf0f4;background-image:radial-gradient(#c69ebd35 .8px,transparent 1px);background-size:10px 10px}
+#her-world .pony-paper h3{color:#805c91}
+#her-world .pony-photo{transform:rotate(1.4deg)}
+#her-world .pony-photo:before{background:#d9b3d7}
+#her-world .pony-sticker{display:inline-block;margin:8px 0;padding:7px 12px;border:2px solid #b38bbd;border-radius:50%;color:#9166a1;font:bold 12px Georgia,serif;transform:rotate(-8deg)}
+#her-world .pony-scrap-row{display:flex;gap:13px;align-items:center;margin:17px 0}
+#her-world .pony-scrap-row figure{width:53%}
+#her-world .pony-scrap-row img{height:125px}
+#her-world .friendship-card{flex:1;padding:15px 7px;background:#e9d9f0;border:2px dashed #b99ac8;text-align:center;color:#775b91;transform:rotate(3deg)}
+#her-world .friendship-card b,#her-world .friendship-card span,#her-world .friendship-card small{display:block}
+#her-world .friendship-card b{font: bold 13px Georgia,serif}
+#her-world .friendship-card span{font:italic 19px Georgia,serif;margin:5px 0}
+#her-world .friendship-card small{font:italic 9px Georgia,serif}
+#her-world .gravity-paper{background-color:#e9e0cb;background-image:linear-gradient(#8f77551a 1px,transparent 1px);background-size:100% 24px}
+#her-world .gravity-paper h3{color:#7c342e}
+#her-world .gravity-photo{transform:rotate(-1deg);border:1px solid #9b7b59}
+#her-world .classified-stamp{position:absolute;right:19px;top:102px;border:3px double #a33c32;padding:8px 6px;color:#a33c32;font:bold 10px Georgia,serif;text-align:center;transform:rotate(13deg)}
+#her-world .cipher-paper{display:inline-block;margin:10px 0;padding:9px 14px;background:#e4d8bd;border:1px solid #b6a184;color:#554a3c;font: bold 13px/1.5 monospace;letter-spacing:.1em;transform:rotate(2deg)}
+#her-world .evidence-board{position:relative;margin:24px 5px;padding:19px 12px;background:#e4d6b9;border:1px solid #b49a73;box-shadow:3px 4px 0 #c5b18d;transform:rotate(-1deg);text-align:center;color:#684f3f}
+#her-world .evidence-board span{font:bold 10px Georgia,serif;letter-spacing:.12em}
+#her-world .evidence-board i{display:block;margin:13px;color:#a63b32;font-size:24px}
+#her-world .evidence-board b{display:block;font-size:26px;color:#a63b32}
+#her-world .evidence-board em{display:block;font-size:22px;color:#a63b32}
+#her-world .evidence-board small{font:italic 10px Georgia,serif}
+#her-world .stranger-paper{background-color:#e7ded3;background-image:linear-gradient(#9d8a811c 1px,transparent 1px);background-size:100% 25px}
+#her-world .stranger-paper h3{color:#7c3439}
+#her-world .stranger-photo{filter:grayscale(.22);transform:rotate(1deg)}
+#her-world .stranger-photo:before{background:#b7a4a1}
+#her-world .stranger-label{display:inline-block;margin:8px 0;padding:7px 11px;background:#2b2225;color:#f0d9d4;font:bold 9px Georgia,serif;letter-spacing:.2em;transform:rotate(-2deg)}
+#her-world .red-evidence{background:#eee6dc;border:1px solid #a77b77}
+#her-world .red-evidence b{color:#8c3438}
+#her-world .minecraft-paper{background-color:#e8e2d1;background-image:linear-gradient(#9c8d6c1c 1px,transparent 1px);background-size:100% 24px}
+#her-world .minecraft-paper h3{color:#496e3d}
+#her-world .minecraft-photo{transform:rotate(-1deg)}
+#her-world .mc-mini-shot{position:relative;width:65%;margin:-2px 5px 15px auto;padding:6px 6px 20px;background:#fffdf7;box-shadow:0 3px 9px #30291f30;transform:rotate(3deg)}
+#her-world .mc-mini-shot img{display:block;width:100%;height:90px;object-fit:cover}
+#her-world .mc-mini-shot span{position:absolute;bottom:4px;left:0;right:0;text-align:center;font:8px monospace;color:#4d5b3d}
+#her-world .inventory-frame{max-width:260px;margin:17px auto;padding:13px;background:#b7a98b;border:5px solid #81765d;box-shadow:inset 0 0 0 2px #e3d9c3}
+#her-world .inventory-title{margin-bottom:8px;color:#423e34;font:bold 10px monospace;letter-spacing:.15em}
+#her-world .mc-heart{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px;justify-content:center;margin:0 auto;width:max-content;max-width:100%}
+#her-world .mc-heart button{width:25px;height:25px;border:2px solid #554b3a;background:#8e8a7b;box-shadow:inset 2px 2px #c5bda8;cursor:pointer}
+#her-world .mc-heart button.filled{background:#bd414b;border-color:#792d36;box-shadow:inset 2px 2px #ed8c8d}
+#her-world .inventory-slots{display:flex;gap:5px;margin-top:10px}
+#her-world .inventory-slots i{flex:1;padding:6px 0;border:2px solid #6e6552;background:#d5c9ae;text-align:center;font-style:normal;color:#596e46}
+#her-world .pixel-status{text-align:center;font:11px monospace!important;color:#526447!important}
+#her-world .atelier-paper{background-color:#f0e8d8;background-image:radial-gradient(#927d6030 .7px,transparent .8px);background-size:9px 9px}
+#her-world .atelier-paper h3{color:#765a47}
+#her-world .atelier-photo{transform:rotate(-1.5deg)}
+#her-world .atelier-photo img{height:250px;object-position:center}
+#her-world .material-tags{display:flex;flex-wrap:wrap;gap:6px;margin:15px 0}
+#her-world .material-tags span{padding:5px 9px;border:1px dashed #a88f78;background:#e4d7c3;color:#78644f;font:italic 10px Georgia,serif}
+#her-world .atelier-ticket{margin:24px 4px;padding:18px 12px;border:1px dashed #9f8269;background:#e5d7c5;text-align:center;color:#765e4b;transform:rotate(1deg)}
+#her-world .atelier-ticket b,#her-world .atelier-ticket span,#her-world .atelier-ticket small{display:block}
+#her-world .atelier-ticket b{font:bold 12px Georgia,serif;letter-spacing:.16em}
+#her-world .atelier-ticket span{margin:8px;font:italic 14px Georgia,serif}
+#her-world .atelier-ticket small{font:10px Georgia,serif}
+#her-world .page-corner{z-index:5}
+@media(max-width:760px){
+ #her-world .book-spread,#her-world .book-spread.active{grid-template-columns:minmax(0,1fr)}
+ #her-world .paper-left.scrapbook-page{border-right:0;border-bottom:1px dashed #bda99a}
+ #her-world .paper-right.scrapbook-page{border-left:0}
+ #her-world .scrapbook-page{padding:23px 18px 27px}
+ #her-world .taped-photo{width:min(100%,420px)}
+ #her-world .taped-photo img{height:clamp(190px,58vw,300px)}
+ #her-world .profile-photo img{height:260px}
+ #her-world .undersea-sticker{top:105px;right:12px}
+ #her-world .mc-mini-shot{width:68%}
+ #her-world .mc-heart button{width:23px;height:23px}
+}
+@media(max-width:390px){
+ #her-world .scrapbook-page{padding:20px 14px 25px}
+ #her-world .mini-photo-row{gap:7px}
+ #her-world .mini-photo-row img{height:85px}
+ #her-world .pony-scrap-row{gap:8px}
+ #her-world .pony-scrap-row img{height:100px}
+ #her-world .undersea-sticker{font-size:7px}
+}
 </style></head>
 <body>
 <div class="cover" id="cover">
