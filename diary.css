@@ -188,3 +188,171 @@ nav a{white-space:nowrap}
  .letter-peek strong{font-size:24px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+
+/* TRUE COQUETTE LAYER — lace trims, satin bows, pearls and stationery */
+:root{
+ --milk:#fffaf8;--blush:#f6e4e9;--rosewood:#b8758d;--ribbon:#d99caf;
+ --lace:#fffdfc;--dusty:#c58da0;--ink:#74515e;
+}
+body{
+ background-color:#fff9f8;
+ background-image:
+  radial-gradient(ellipse at 12% 8%,#f8e8ed 0,transparent 32%),
+  radial-gradient(ellipse at 90% 48%,#f9edf0 0,transparent 34%),
+  linear-gradient(135deg,#fffaf8 0%,#fff5f7 48%,#fffaf8 100%);
+}
+body:before{
+ opacity:.2;
+ background-image:radial-gradient(#d7a4b4 .7px,transparent .8px);
+ background-size:15px 15px;
+}
+.cover{
+ background:
+  radial-gradient(ellipse at center,#fffdfd 0%,#f9eaf0 67%,#f0d9e2 100%);
+}
+.cover:before,.cover:after{content:"୨୧";font-size:44px;color:#c9879e;opacity:.72}
+.cover-inner{position:relative}
+.cover-inner:before,.cover-inner:after{
+ content:"";position:absolute;pointer-events:none;width:74px;height:74px;
+ border:1px solid #d9a9b8;border-radius:50%;opacity:.55;
+ background:repeating-conic-gradient(from 0deg,#fff9fb 0deg 7deg,#e8c4cf 7deg 9deg);
+ mask:radial-gradient(circle,transparent 0 43%,#000 45% 48%,transparent 50%);
+}
+.cover-inner:before{left:-66px;top:95px}
+.cover-inner:after{right:-66px;top:95px}
+.kicker{letter-spacing:.25em}
+.envelope{filter:drop-shadow(0 15px 18px #a76b7d26)}
+.env-back{background:#f4dce4;border:1px solid #dfb6c4;box-shadow:inset 0 0 0 7px #f9edf1,inset 0 0 0 8px #dfb6c4}
+.env-front{background:linear-gradient(145deg,#fbeaf0,#eecbd7)}
+.env-flap{background:linear-gradient(145deg,#fbeaf0,#e8bfce)}
+.seal{width:55px;height:55px;background:#bd7e94;border:3px double #f9e7ed;box-shadow:0 0 0 4px #e9c5d1,0 4px 12px #9f647044}
+.seal:after{content:"୨୧";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);font-size:25px;color:#fff}
+.seal{font-size:0}
+.letter-peek{border:1px solid #e8ccd5;box-shadow:inset 0 0 0 5px #fff,inset 0 0 0 6px #f0dce2}
+.letter-peek:after{content:"♡  ♡  ♡";position:absolute;bottom:13px;color:#d5a0b1;font-size:10px;letter-spacing:.5em}
+.open-btn,.action{border:1px solid #d5a0b1;background:linear-gradient(#fffdfd,#fbedf1);box-shadow:0 4px 0 #e7c4cf,0 8px 18px #a76b7d18}
+.open-btn:before{content:"୨୧  ";color:#c9859c}
+.open-btn:after{content:"  ୨୧";color:#c9859c}
+.wrap{position:relative}
+.top{
+ border-top:1px solid #e5c2cd;border-bottom:1px solid #e5c2cd;
+ background:linear-gradient(90deg,#fff8fa,#fffdfd,#fff8fa);
+ box-shadow:0 4px 12px #a76b7d0b;
+}
+.top:after{content:"♡  ♡  ♡";color:#d4a0b0;letter-spacing:.45em;font-size:10px}
+nav{padding:8px 10px;margin-top:18px;gap:10px}
+nav a{
+ position:relative;border:1px solid #e7c4ce;border-radius:4px 4px 12px 12px;
+ background:linear-gradient(#fffdfd,#fbedf1);box-shadow:0 3px 0 #e8cbd3;
+ padding:9px 14px 11px;
+}
+nav a:before{content:"";position:absolute;top:-7px;left:calc(50% - 7px);width:14px;height:14px;background:#d99caf;transform:rotate(45deg);border-radius:2px;opacity:.8}
+nav a:hover{transform:translateY(-2px);background:#fff}
+.hero{
+ border:1px solid #e8c8d2;
+ outline:1px solid #f2dfe5;outline-offset:5px;
+ background:
+  radial-gradient(circle at 50% 0,#fff 0 22%,transparent 23%),
+  linear-gradient(180deg,#fffdfd,#fff4f7);
+ box-shadow:0 12px 32px #a76b7d12;
+}
+.hero:before,.hero:after{
+ height:13px;left:16px;right:16px;opacity:.9;
+ background:
+  radial-gradient(circle at 6px 6px,#fffdfd 0 3px,transparent 3.4px) repeat-x;
+ background-size:12px 13px;
+ border-bottom:1px dotted #dfb4c2;
+}
+.hero .bow{font-size:54px;color:#cb879e;text-shadow:0 3px 0 #f6dfe7,0 7px 13px #b8788c30}
+.hero .bow:after{content:" ♡";font-size:18px;vertical-align:middle}
+.hero h1{text-shadow:0 2px 0 #fff}
+.pill{background:#fffafb;border:1px solid #e8c6d1;box-shadow:inset 0 0 0 3px #fff,0 3px 10px #a76b7d0d}
+.section-head{position:relative}
+.section-head:before{
+ content:"୨୧";display:block;color:#d294a8;font-size:24px;line-height:1;margin-bottom:5px;
+}
+.section-head:after{content:"♡  ·  ·  ·  ୨୧  ·  ·  ·  ♡";color:#d6a3b2;letter-spacing:.22em}
+.intro{
+ background:
+  linear-gradient(#fffdfd,#fffdfd) padding-box,
+  repeating-linear-gradient(90deg,#e8c6d1 0 4px,transparent 4px 8px) border-box;
+ border:1px solid transparent;
+ box-shadow:0 8px 22px #a76b7d0b,inset 0 0 0 5px #fff;
+}
+.photo{
+ padding:12px 12px 31px;background:#fffdfd;
+ border:1px solid #ead5dc;
+ box-shadow:0 8px 20px #9f64701a,inset 0 0 0 4px #fff;
+}
+.photo:before{
+ content:"୨୧";position:absolute;z-index:2;top:-15px;left:calc(50% - 17px);
+ color:#c77f98;font-size:30px;text-shadow:0 2px 0 #fff;
+}
+.photo:after{
+ content:"";height:13px;top:-5px;left:calc(50% - 35px);width:70px;
+ background:repeating-linear-gradient(90deg,#e8c4cfaa 0 5px,#f7e8edaa 5px 10px);
+ border:1px solid #e5c2cd;transform:rotate(-2deg);
+}
+.timeline{border-left:2px dotted #dcaebe}
+.moment:before{content:"♡";font-size:18px}
+.quiz,.letter{
+ border:1px solid #e7c5cf;
+ outline:1px dashed #e7c5cf;outline-offset:5px;
+ box-shadow:0 10px 26px #a76b7d10,inset 0 0 0 5px #fff;
+}
+.quiz:after,.letter:after{
+ content:"୨୧";position:absolute;left:15px;bottom:10px;color:#d59caf;font-size:22px;
+}
+.footer{border-top:1px dashed #e5c1cc;position:relative}
+.footer:before{content:"୨୧  ♡  ୨୧";display:block;color:#d49caf;font-size:24px;margin-bottom:8px;letter-spacing:.2em}
+/* diary paper should feel sewn into a fabric cover */
+#her-world .diary-shell{
+ background:
+  radial-gradient(circle at 7px 7px,#e9c5d0 1.2px,transparent 1.5px) 0 0/14px 14px,
+  linear-gradient(135deg,#f7e7ec,#f2dfe6);
+ border:1px solid #dfb8c5;
+ box-shadow:0 14px 35px #986b791a,inset 0 0 0 8px #fff8fa,inset 0 0 0 9px #e7c4ce;
+ padding:35px 25px 25px;
+}
+#her-world .diary-shell:before{
+ inset:13px;border:1px dashed #d5a0b2;
+}
+#her-world .diary-shell:after{
+ content:"୨୧";inset:auto auto auto 50%;top:-23px;transform:translateX(-50%);
+ width:92px;height:46px;border:0;background:none;color:#c77f98;
+ font-size:54px;line-height:1;z-index:4;
+}
+.diary-ribbon{
+ background:linear-gradient(90deg,transparent,#fff9fb 18%,#fff9fb 82%,transparent);
+ padding:10px 15px;border-top:1px dashed #dfb9c6;border-bottom:1px dashed #dfb9c6;
+}
+.diary-ribbon b{font-size:32px}
+.diary-page{
+ border:1px solid #e7d9d5;
+ box-shadow:3px 5px 0 #ead8d8,0 8px 18px #87636c12;
+}
+.diary-page:after{
+ content:"";position:absolute;left:0;top:0;bottom:0;width:15px;
+ background:linear-gradient(90deg,#ead8d8aa,transparent);pointer-events:none;
+}
+.page-tape{height:24px;opacity:.9}
+.fandom-scrap{
+ border:1px solid #e8d2da;
+ box-shadow:0 6px 0 #f0e1e5,0 10px 22px #956b7910;
+}
+.fandom-scrap:after{
+ content:"";position:absolute;inset:6px;border:1px dashed #e7cbd4;pointer-events:none;
+}
+.scrap-tape{height:21px;background:repeating-linear-gradient(90deg,#e8c4cecc 0 7px,#f7e8edcc 7px 14px);border:1px solid #e5c2cd}
+.diary-bottom{padding:12px 8px;border-top:1px dashed #dcaebe;border-bottom:1px dashed #dcaebe}
+@media(max-width:680px){
+ .cover-inner:before{left:-25px;top:80px;width:45px;height:45px}
+ .cover-inner:after{right:-25px;top:80px;width:45px;height:45px}
+ nav{padding:5px 0}
+ nav a{padding:8px 10px 10px}
+ #her-world .diary-shell{padding:30px 14px 20px}
+ .diary-ribbon{padding:8px 4px;font-size:7px}
+ .hero{outline-offset:3px}
+ .photo{padding:9px 9px 25px}
+}
