@@ -293,7 +293,7 @@ function toggleCoraline(){document.getElementById('coralineNote').classList.togg
 let pixelCount=0;
 function buildPixelHeart(){
  const root=document.getElementById('pixelHeart');
- const rows=['..XX.XX','.XXXXXXX','XXXXXXX','.XXXXX.','..XXX..','...X...','.......'];
+ const rows=['.XX.XX.','XXXXXXX','XXXXXXX','.XXXXX.','..XXX..','...X...','.......'];
  rows.forEach(row=>[...row].forEach(ch=>{
   if(ch!=='X')return;
   const b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Блок сердца');
