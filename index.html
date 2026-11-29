@@ -144,23 +144,160 @@ nav a:active{transform:scale(.97)}
 <section class="section" id="quiz"><div class="section-head"><small>04 · важнейший экзамен</small><h2>Насколько хорошо ты нас знаешь?</h2><p class="intro">проверка на деменцию</p></div><div class="quiz"><div class="quiz-progress" id="quizProgress">Вопрос 1 из 8</div><div class="quiz-bar"><span id="quizBar"></span></div><div class="quiz-q" id="question"></div><div class="quiz-answers" id="answers"></div><div class="result" id="result" aria-live="polite"></div><button class="quiz-next" id="quizNext" onclick="nextQuestion()" style="display:none">Дальше ♡</button><button class="quiz-next" id="quizRestart" onclick="restartQuiz()" style="display:none">Пройти ещё раз</button></div></section>
 <section class="section" id="secret"><div class="section-head"><small>05 · засекречено</small><h2>Некоторые моменты легендарны</h2></div><p class="intro">Один случай заслуживает отдельного места в нашей истории. Но сначала убедись, что готова.</p><div style="text-align:center"><button class="secretbtn" id="secretBtn" onclick="reveal()">Открыть секретное досье ♡</button></div><div class="secret" id="secretPhoto"><img src="assets/secret-clown.jpg" alt="Секретное досье THE DK INCIDENT"><p>«ЛИЦЕМЕР». Это уже история.</p></div></section>
 <section class="section" id="her-world">
-<div class="section-head"><small>06 · личный архив · личное дело № 19</small><h2>Насюша's little diary</h2><p class="world-intro">Открытая на нужной странице тетрадка, в которой перемешались наши приколы, её любимые миры, рисунки и всякие мелочи. Не трогать без разрешения. Хотя ладно, тебе можно.</p></div>
-<div class="diary-shell">
-<div class="diary-ribbon"><span>личный дневник</span><b>୨୧</b><span>собственность Насюши</span></div>
-<div class="diary-spread">
-<article class="diary-page profile-page"><div class="page-tape"></div><div class="page-number">19</div><div class="page-label">секретные записи · не палить</div><h3>Дневник №19</h3><div class="handwritten">главная героиня этой истории — ты ♡</div><div class="profile-sticker">✿</div><p class="diary-intro">Небольшое исследование именинницы. Объект наблюдения замечен за следующими занятиями:</p><ul class="scribble-list"><li>рисует, даже когда в голове уже миллион идей;</li><li>умеет обращаться с тканью, нитками и всякими штуками для шитья;</li><li>любит истории, где за обычной дверью скрывается целый другой мир;</li><li>может одновременно быть милой, смешной и немного хаотичной.</li></ul><div class="margin-note">заметка на полях:<br>очень классная. проверено.</div><div class="diary-stamp">ЛИЧНОЕ<br>ДЕЛО</div></article>
-<article class="diary-page coraline-page"><div class="page-tape purple"></div><div class="page-label">необычная находка · Коралина</div><h3>Другая маленькая дверь</h3><p class="diary-intro">За этой дверцей спрятана записка. Но сначала придётся найти правильную пуговицу.</p><div class="tiny-door"><div class="door-frame"><div class="door-knob"><button type="button" class="real-button" onclick="toggleCoraline()" aria-label="Нажать на пуговицу"><i></i><i></i><i></i><i></i><span class="thread"></span></button></div><div class="door-keyhole">✧</div></div></div><div class="button-caption">чёрная пуговица · 4 отверстия · одна тайна</div><div class="coraline-hidden" id="coralineNote">Псс... если бы у нашей дружбы была потайная дверца, за ней точно лежали бы наши мемасы, бесконечные разговоры, дурацкие песенки и ещё миллион причин сказать: «ну мы и придурки». Я бы всё равно выбрала эту дверь. ♡</div><div class="coraline-foot">не пришивай её обратно, секрет уже раскрыт</div></article>
+<div class="section-head"><small>06 · личный архив · личное дело № 19</small><h2>Насюша's little diary</h2><p class="world-intro">Это не просто список любимых вещей. Это целая тетрадка, собранная из её маленьких миров. Выбирай закладку сбоку — и листай дальше. ♡</p></div>
+<div class="scrapbook-book">
+  <div class="book-ribbon">N's private scrapbook <span>୨୧</span> vol. 19</div>
+  <div class="book-tabs" role="tablist" aria-label="Страницы дневника">
+    <button class="book-tab active" type="button" onclick="openDiaryPage('profile',this)">личное дело</button>
+    <button class="book-tab coral-tab" type="button" onclick="openDiaryPage('coraline',this)">Coraline</button>
+    <button class="book-tab sponge-tab" type="button" onclick="openDiaryPage('sponge',this)">Bikini Bottom</button>
+    <button class="book-tab pony-tab" type="button" onclick="openDiaryPage('pony',this)">Equestria</button>
+    <button class="book-tab gravity-tab" type="button" onclick="openDiaryPage('gravity',this)">Gravity Falls</button>
+    <button class="book-tab stranger-tab" type="button" onclick="openDiaryPage('stranger',this)">Upside Down</button>
+    <button class="book-tab minecraft-tab" type="button" onclick="openDiaryPage('minecraft',this)">Minecraft</button>
+    <button class="book-tab handmade-tab" type="button" onclick="openDiaryPage('handmade',this)">мастерская</button>
+  </div>
+  <div class="book-pages">
+    <article class="book-spread active" id="diary-page-profile" role="tabpanel">
+      <div class="paper-left">
+        <span class="paper-date">21 / 12 · личное дело №19</span>
+        <div class="profile-polaroid"><div class="polaroid-art">୨୧</div><small>the birthday girl</small></div>
+        <div class="hand-note">главная героиня этой истории — ты ♡</div>
+        <div class="paper-sticker">✿</div>
+      </div>
+      <div class="paper-right">
+        <div class="paper-kicker">секретные записи · не палить</div>
+        <h3>Дневник №19</h3>
+        <p>Небольшое исследование именинницы. Объект наблюдения замечен за следующими занятиями:</p>
+        <ul class="diary-hand-list"><li>рисует, даже когда в голове уже миллион идей;</li><li>умеет обращаться с тканью, нитками и всякими штуками для шитья;</li><li>любит истории, где за обычной дверью скрывается целый другой мир;</li><li>может одновременно быть милой, смешной и немного хаотичной.</li></ul>
+        <div class="note-pocket"><span>записка из кармашка</span><b>очень классная. проверено.</b></div>
+        <span class="page-corner">01</span>
+      </div>
+    </article>
+    <article class="book-spread coral-spread" id="diary-page-coraline" role="tabpanel" hidden>
+      <div class="paper-left dark-paper">
+        <span class="paper-date">CASE 002 · THE OTHER WORLD</span>
+        <h3>Другая маленькая дверь</h3>
+        <p>За ней всё выглядит почти как дома. Почти.</p>
+        <div class="coraline-scene">
+          <div class="coraline-door"><div class="door-arch"></div><div class="door-panel"></div><button type="button" class="button-eyes" onclick="toggleCoraline()" aria-label="Нажать на чёрную пуговицу"><i></i><i></i><i></i><i></i></button><span class="door-key">✧</span></div>
+          <div class="door-caption">THE LITTLE DOOR · DO NOT OPEN</div>
+        </div>
+        <div class="button-trail"><span>●</span><span>●</span><span>●</span><span>●</span><small>4 holes · one secret</small></div>
+      </div>
+      <div class="paper-right dark-paper">
+        <div class="paper-kicker">заметка из потустороннего мира</div>
+        <h3>Пуговицы вместо глаз?</h3>
+        <p>У этой истории странная атмосфера: маленькая дверца, тихий коридор, слишком приветливый другой мир и пуговицы, от которых немного не по себе.</p>
+        <div class="hidden-note" id="coralineNote">Псс... если бы у нашей дружбы была потайная дверца, за ней точно лежали бы наши мемасы, бесконечные разговоры, дурацкие песенки и ещё миллион причин сказать: «ну мы и придурки». Я бы всё равно выбрала эту дверь. ♡</div>
+        <p class="margin-scribble">если записка появилась — ты нашла проход.</p>
+        <span class="page-corner">02</span>
+      </div>
+    </article>
+    <article class="book-spread sponge-spread" id="diary-page-sponge" role="tabpanel" hidden>
+      <div class="paper-left sea-paper">
+        <span class="paper-date">BIKINI BOTTOM · UNDER THE SEA</span>
+        <h3>Привет из океана!</h3>
+        <div class="bikini-scene">
+          <div class="sea-sun"></div><div class="bubble b1"></div><div class="bubble b2"></div><div class="bubble b3"></div>
+          <div class="pineapple-house"><div class="pine-leaves"></div><div class="pine-door"></div><div class="pine-window"></div></div>
+          <div class="sea-floor"></div><div class="sea-flower flower-one">✿</div><div class="sea-flower flower-two">✿</div><div class="sea-rock">▰</div>
+          <div class="sea-sign">WELCOME<br>TO BIKINI BOTTOM</div>
+        </div>
+      </div>
+      <div class="paper-right sea-paper">
+        <div class="paper-kicker">место действия · Тихий океан</div><h3>Губка Боб</h3>
+        <p>Ананас под водой, странные соседи, крабсбургеры и вечное «я готова!». В этой части дневника официально разрешается немного пошуметь.</p>
+        <div class="sea-ticket"><b>ADMIT ONE</b><span>to the best day ever</span><strong>♡ NASYA ♡</strong></div>
+        <p class="margin-scribble">P.S. не забудь заглянуть к Патрику.</p><span class="page-corner">03</span>
+      </div>
+    </article>
+    <article class="book-spread pony-spread" id="diary-page-pony" role="tabpanel" hidden>
+      <div class="paper-left pony-paper">
+        <span class="paper-date">EQUESTRIA · FRIENDSHIP IS MAGIC</span><h3>Немного волшебства</h3>
+        <div class="equestria-scene">
+          <div class="pony-cloud cloud-a"></div><div class="pony-cloud cloud-b"></div>
+          <div class="pony-rainbow"><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="pony-castle"><span></span><i></i><b></b></div>
+          <div class="pony-hill"></div><div class="pony-star star-a">✦</div><div class="pony-star star-b">✧</div><div class="pony-star star-c">♡</div>
+        </div>
+      </div>
+      <div class="paper-right pony-paper">
+        <div class="paper-kicker">элементы гармонии · запись 04</div><h3>My Little Pony</h3>
+        <p>В Эквестрии у каждой пони свой характер, своя магия и своё место в компании. А дружба — это не одинаковость, а умение быть рядом, даже если вы совершенно разные.</p>
+        <div class="harmony-stamp">FRIENDSHIP<br><b>IS MAGIC</b><span>✧ ✦ ✧</span></div>
+        <p class="margin-scribble">самая важная магия — наши общие приколы.</p><span class="page-corner">04</span>
+      </div>
+    </article>
+    <article class="book-spread gravity-spread" id="diary-page-gravity" role="tabpanel" hidden>
+      <div class="paper-left mystery-paper">
+        <span class="paper-date">GRAVITY FALLS · FIELD NOTES</span><h3>Журнал №3</h3>
+        <div class="mystery-scene">
+          <div class="journal-cover"><small>JOURNAL</small><b>3</b><span>KEEP OUT</span><i>✋</i></div>
+          <div class="red-string string-one"></div><div class="red-string string-two"></div>
+          <div class="cipher-note">8-5-12-16<br>13-5<br>16-12-5-1-19-5</div>
+          <div class="mystery-stamp">CLASSIFIED</div>
+        </div>
+      </div>
+      <div class="paper-right mystery-paper">
+        <div class="paper-kicker">аномалия · заметка на полях</div><h3>Не доверяй гномам</h3>
+        <p>Шифры, странные символы, лесные тайны и дневник, в котором явно записано больше, чем должно быть известно обычному человеку.</p>
+        <div class="cipher-strip">ᗡ △ ⊙ ᗡ △ ⊙ ᗡ △</div>
+        <div class="evidence-note"><b>ГИПОТЕЗА:</b><br>если что-то выглядит подозрительно — скорее всего, так и есть.</div>
+        <p class="margin-scribble">секретный код: 19 · 12 · 21 · 19</p><span class="page-corner">05</span>
+      </div>
+    </article>
+    <article class="book-spread stranger-spread" id="diary-page-stranger" role="tabpanel" hidden>
+      <div class="paper-left upside-paper">
+        <span class="paper-date">HAWKINS · 1983</span><h3>Не выключай свет</h3>
+        <div class="alphabet-wall">
+          <div class="wall-lights"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="alphabet-row">A B C D E F G</div><div class="alphabet-row">H I J K L M N</div><div class="alphabet-row">O P Q R S T U</div><div class="alphabet-row">V W X Y Z</div>
+          <div class="wall-shadow"></div>
+        </div>
+      </div>
+      <div class="paper-right upside-paper">
+        <div class="paper-kicker">объект наблюдения · изнанка</div><h3>Очень странные дела</h3>
+        <p>Тёмная комната, гирлянда, буквы на стене и ощущение, что по ту сторону кто-то пытается ответить. Только пусть это будет не демогоргон.</p>
+        <div class="portal-mark"><span></span><b>THE UPSIDE DOWN</b></div>
+        <p class="margin-scribble">если лампочки мигают — зови меня. или беги.</p><span class="page-corner">06</span>
+      </div>
+    </article>
+    <article class="book-spread minecraft-spread" id="diary-page-minecraft" role="tabpanel" hidden>
+      <div class="paper-left craft-paper">
+        <span class="paper-date">INVENTORY · SURVIVAL MODE</span><h3>Собери сердечко</h3>
+        <div class="mc-landscape"><div class="mc-sun"></div><div class="mc-cloud"></div><div class="mc-block-tree"></div><div class="mc-ground"></div></div>
+        <div class="craft-label">CRAFTING TABLE</div>
+        <div class="craft-grid"><span>▧</span><span>▧</span><span>▧</span><span>▧</span><span>+</span><span>▧</span><span>▧</span><span>▧</span><span>▧</span><b>➜</b><strong>♥</strong></div>
+      </div>
+      <div class="paper-right craft-paper">
+        <div class="paper-kicker">предмет редкости · legendary</div><h3>Minecraft</h3>
+        <p>Собери пиксельное сердце по клеточкам. Каждый блок — маленькая часть большого подарка.</p>
+        <div class="inventory-frame"><div class="inventory-title">INVENTORY</div><div class="mc-heart" id="pixelHeart" aria-label="Собери пиксельное сердце"></div><div class="inventory-slots"><i>✦</i><i>▧</i><i>♥</i><i>▧</i><i>✧</i></div></div>
+        <p class="pixel-status" id="pixelStatus" aria-live="polite">0 / 27 блоков сердца</p><p class="margin-scribble">achievement unlocked: best friend.</p><span class="page-corner">07</span>
+      </div>
+    </article>
+    <article class="book-spread handmade-spread" id="diary-page-handmade" role="tabpanel" hidden>
+      <div class="paper-left atelier-paper">
+        <span class="paper-date">ATELIER · MADE BY NASYA</span><h3>Рабочий беспорядок</h3>
+        <div class="atelier-desk">
+          <div class="open-sketchbook"><div class="sketch-left"><span>ideas</span><div class="pencil-sketch"></div></div><div class="sketch-right"><div class="dress-sketch"></div><small>work in progress</small></div></div>
+          <div class="fabric fabric-one"></div><div class="fabric fabric-two"></div><div class="thread-spool spool-one"></div><div class="thread-spool spool-two"></div>
+          <div class="atelier-pencil"></div><div class="atelier-needle"></div>
+        </div>
+      </div>
+      <div class="paper-right atelier-paper">
+        <div class="paper-kicker">маленькая мастерская · handmade</div><h3>Шитьё и рисование</h3>
+        <p>Раскрытый скетчбук, карандаши, образцы ткани, нитки и идеи, которые ещё только ждут своего часа. Здесь всегда можно начать что-то с чистого листа.</p>
+        <div class="swatch-row"><span></span><span></span><span></span><span></span></div>
+        <div class="atelier-note">неидеально — значит, сделано руками.<br>и в этом вся красота.</div>
+        <p class="margin-scribble">оставить место для следующего шедевра ♡</p><span class="page-corner">08</span>
+      </div>
+    </article>
+  </div>
+  <div class="book-footer"><span>если найдено — вернуть владелице</span><b>୨୧</b><span>конец записи · 21.12</span></div>
 </div>
-<div class="scrapbook-label">вклеенные страницы из любимых миров</div>
-<div class="fandom-scraps">
-<article class="fandom-scrap sponge"><div class="scrap-tape"></div><div class="sponge-doodle"><span class="sponge-eye"></span><span class="sponge-eye"></span><span class="sponge-smile"></span></div><div class="scrap-copy"><small>БИКИНИ БОТТОМ</small><h3>Губка Боб</h3><p>Квадратные штаны, ананасовый дом и настроение «я готова!». Маленький привет из океана.</p></div><span class="scrap-star">✦</span></article>
-<article class="fandom-scrap pony"><div class="scrap-tape"></div><div class="rainbow-arc"><span></span><span></span><span></span><span></span><span></span></div><div class="scrap-copy"><small>ДРУЖБА — ЭТО ЧУДО</small><h3>My Little Pony</h3><p>Немного магии, цветных грив и дружбы, которая выдержит вообще всё.</p></div><span class="pony-mark">♡</span></article>
-<article class="fandom-scrap gravity"><div class="scrap-tape"></div><div class="journal-three"><span>3</span><small>JOURNAL</small></div><div class="scrap-copy"><small>ГРАВИТИ ФОЛЗ · ЗАПИСЬ № 03</small><h3>Не доверяй гномам</h3><p>Если увидишь странную аномалию — записывай. Если увидишь меня — тоже записывай.</p></div><span class="pine-mark">♠</span></article>
-<article class="fandom-scrap stranger"><div class="scrap-tape"></div><div class="stranger-lights"><span>А</span><span>Б</span><span>В</span><span>Г</span><span>Д</span><span>Е</span><span>Ж</span><span>З</span><span>И</span><span>Й</span><span>К</span><span>Л</span></div><div class="scrap-copy"><small>МИР НАИЗНАНКУ</small><h3>Очень странные дела</h3><p>Если лампочки начнут мигать — надеюсь, это просто гирлянда, а не что-то из Изнанки.</p></div></article>
-<article class="fandom-scrap minecraft"><div class="scrap-tape"></div><div class="mc-grass"><span></span><span></span><span></span></div><div class="scrap-copy"><small>ИНВЕНТАРЬ · ПРЕДМЕТ 001</small><h3>Minecraft</h3><p>Собери сердце по блокам. Маленький пиксельный крафт для именинницы.</p><div class="mc-heart" id="pixelHeart" aria-label="Собери пиксельное сердце"></div><p class="pixel-status" id="pixelStatus" aria-live="polite">0 / 27 блоков сердца</p></div></article>
-<article class="fandom-scrap handmade"><div class="scrap-tape"></div><div class="thread-spool">✂</div><div class="scrap-copy"><small>HANDMADE WITH LOVE</small><h3>Мастерская Насюши</h3><p>Нитки, ткань, карандаши, скетчи и идеи, которые хочется воплотить. Всё самое красивое начинается с твоих рук.</p><div class="sewing-line">﹏﹏﹏﹏﹏ ♡ ﹏﹏﹏﹏﹏</div></div></article>
-</div><div class="diary-bottom"><span>если найдено — вернуть владелице</span><b>୨୧</b><span>конец записи · 21.12</span></div>
-</div></section>
+</section>
 <section class="section" id="letter"><div class="section-head"><small>07 · самое главное</small><h2>Письмо для тебя</h2></div><div class="letter"><div class="write">Моя дорогая Насюша,</div><p>Здесь будет твоё личное поздравление. ♡</p><p>Спасибо, что ты есть. Я очень тебя люблю.</p><div class="write">Всегда твоя, я ♡</div></div></section>
 <audio id="birthdayMusic" preload="auto" style="display:none"><source src="%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D1%8C%20%D1%81%D0%B5%D0%B1%D0%B5%20-%20mzlff,%20pyrokinesis.mp3" type="audio/mpeg"></audio>
 <audio id="licemerMusic" preload="auto" style="display:none"><source src="doublefaced.mp3" type="audio/mpeg"></audio>
