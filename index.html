@@ -111,7 +111,52 @@ nav a{transition:background .2s ease,border-color .2s ease,transform .2s ease}
 nav a.nav-active{background:#f4dfe7;border:1px solid #d9a5b7;box-shadow:inset 0 0 0 1px #fff,0 4px 12px #a76b7d14;color:#805565}
 nav a:active{transform:scale(.97)}
 @media(max-width:600px){nav{gap:6px;margin-top:16px}nav a{padding:8px 10px;font-size:10px}}
-</style><link rel="stylesheet" href="diary.css"></head>
+</style>
+<link rel="stylesheet" href="diary.css?v=20261130-2">
+<style>
+/* Inline scrapbook safety layer: the diary remains styled even if the external CSS is cached. */
+#her-world .scrapbook-book{position:relative;width:100%;max-width:940px;margin:34px auto 0;padding:27px 27px 18px;background:linear-gradient(135deg,#e8c4ce,#f5dfe6 42%,#e9c7d2);border:1px solid #d9a9b8;border-radius:5px 12px 12px 5px;box-shadow:0 18px 42px #825b6b24,inset 0 0 0 7px #fff8fa,inset 0 0 0 8px #dfb5c3}
+#her-world .scrapbook-book:before{content:"";position:absolute;inset:13px;border:1px dashed #c98da2;pointer-events:none;z-index:0}
+.book-ribbon{position:relative;z-index:2;text-align:center;margin:0 auto 17px;padding:8px 12px;max-width:420px;color:#a56c80;background:linear-gradient(90deg,transparent,#fff9fb 15%,#fff9fb 85%,transparent);border-top:1px dashed #d7a6b6;border-bottom:1px dashed #d7a6b6;font-size:9px;letter-spacing:.2em;text-transform:uppercase}
+.book-ribbon span{font-size:20px;padding:0 12px;color:#c7839a;vertical-align:middle}
+.book-pages{position:relative;z-index:1;min-height:455px;padding:0 16px 0 0;background:#fffaf4;border:1px solid #ddc9c4;border-radius:3px 7px 7px 3px;box-shadow:0 7px 0 #d8b9c0,0 13px 25px #805b681c}
+.book-pages:before{content:"";position:absolute;z-index:3;left:50%;top:0;bottom:0;width:22px;transform:translateX(-50%);background:linear-gradient(90deg,#d7c2bd,#fffaf4 38%,#d8c4bf 52%,#fffaf4 100%);pointer-events:none}
+.book-spread{display:grid;grid-template-columns:1fr 1fr;min-height:455px;position:relative}
+.book-spread[hidden]{display:none!important}
+.book-spread.active{display:grid;animation:spreadOpen .28s ease both}
+.paper-left,.paper-right{position:relative;min-width:0;padding:32px 30px 28px;background-color:#fffdf8;background-image:repeating-linear-gradient(180deg,transparent 0 27px,#e9dfe0 28px,#fffdf8 29px);color:#6f5960;overflow:hidden}
+.paper-left{border-right:1px solid #e5d8d1}
+.paper-right{border-left:0}
+.paper-date,.paper-kicker{display:block;font-size:8px;letter-spacing:.16em;text-transform:uppercase;color:#b27e90;line-height:1.7}
+.paper-left h3,.paper-right h3{font:italic 27px 'Playfair Display',serif;color:#815969;margin:13px 0 12px;line-height:1.15}
+.paper-left p,.paper-right p{font-size:12px;line-height:1.85;color:#846f75;position:relative;z-index:1}
+.profile-polaroid{width:150px;margin:16px auto 10px;padding:8px 8px 13px;background:#fff;box-shadow:0 4px 13px #8b64701c;transform:rotate(-3deg);text-align:center}
+.polaroid-art{height:115px;display:grid;place-items:center;background:linear-gradient(145deg,#f4dce5,#ead8ef);color:#bd8198;font-size:42px}
+.profile-polaroid small{display:block;margin-top:8px;font:italic 13px 'Playfair Display',serif;color:#98717f}
+.hand-note{margin:14px 0;text-align:center;font:italic 16px 'Playfair Display',serif;color:#a56e82}
+.paper-sticker{position:absolute;right:22px;top:80px;color:#e0aabd;font-size:31px;transform:rotate(13deg)}
+.diary-hand-list{padding-left:19px;margin:13px 0;color:#806b73;font-size:12px;line-height:1.8}
+.diary-hand-list li::marker{color:#d28fa5}
+.note-pocket{margin-top:17px;padding:12px 13px;background:#f8eaf0;border:1px dashed #d8a8b8;color:#9c6e80;font:italic 12px/1.6 'Playfair Display',serif;transform:rotate(-1deg)}
+.note-pocket span,.note-pocket b{display:block}
+.page-corner{position:absolute;right:13px;bottom:12px;color:#bd91a0;font:italic 13px 'Playfair Display',serif}
+.book-tabs{position:absolute;z-index:5;right:-42px;top:74px;display:flex;flex-direction:column;gap:5px;align-items:flex-start}
+.book-tab{width:112px;min-height:34px;padding:6px 8px 6px 12px;text-align:left;border:1px solid #d6a6b5;border-left:0;border-radius:0 7px 7px 0;background:linear-gradient(90deg,#f4dfe6,#fff8fa);color:#916477;box-shadow:3px 2px 5px #8c66701a;cursor:pointer;font:italic 11px 'Playfair Display',serif;transform:translateX(-3px);transition:transform .2s,filter .2s}
+.book-tab:hover{transform:translateX(2px)}
+.book-tab.active{transform:translateX(7px);filter:brightness(.98);font-weight:700}
+@media(max-width:760px){
+ #her-world .scrapbook-book{width:100%;max-width:100%;padding:19px 10px 14px;margin:24px auto 0}
+ .book-tabs{position:relative;inset:auto;display:flex;flex-direction:row;flex-wrap:wrap;justify-content:center;align-items:stretch;gap:6px;margin:0 auto 14px;width:100%}
+ .book-tab{width:auto;max-width:calc(50% - 4px);min-height:38px;flex:1 1 42%;padding:8px 9px;border:1px solid #d6a6b5;border-radius:8px 8px 4px 4px;text-align:center;transform:none;font-size:10px;white-space:normal}
+ .book-tab.active{transform:translateY(2px)}
+ .book-pages{width:100%;min-height:0;padding:0}
+ .book-pages:before{display:none}
+ .book-spread,.book-spread.active{grid-template-columns:minmax(0,1fr);min-height:0}
+ .paper-left,.paper-right{padding:25px 19px 27px}
+ .paper-left{border-right:0;border-bottom:1px dashed #d9c7c3}
+}
+@media(max-width:430px){.book-tab{font-size:9px;padding:8px 7px}.paper-left,.paper-right{padding:22px 16px 25px}.paper-left h3,.paper-right h3{font-size:24px}}
+</style></head>
 <body>
 <div class="cover" id="cover">
  <div class="cover-inner">
