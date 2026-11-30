@@ -912,7 +912,68 @@ body.world-handmade #her-world .paper-left h3,body.world-handmade #her-world .pa
  body.world-mode #her-world .section-head{margin-bottom:8px}
 }
 </style>
-</head>
+<style>
+/* HAND-BUILT WORLD PROPS — tactile scene objects, not generic cards */
+body.world-mode #her-world .paper-left,body.world-mode #her-world .paper-right{position:relative}
+body.world-mode #her-world .paper-left:after,body.world-mode #her-world .paper-right:after{content:"";position:absolute;inset:10px;pointer-events:none;border:1px dashed #7b6754;opacity:.24}
+.world-prop{position:relative;display:block;margin:18px auto;filter:drop-shadow(4px 7px 4px #24171255)}
+/* Coraline's tiny door: a real little door in the wallpaper */
+.coral-door-prop{width:126px;height:176px;margin:18px 4px 18px auto;position:relative;transform:rotate(-4deg);background:repeating-linear-gradient(90deg,#756078 0 7px,#806b83 8px 13px);padding:10px 12px 0;box-shadow:5px 8px 9px #24151d66}
+.coral-door-prop:before{content:"";position:absolute;inset:7px;border:2px solid #d5bdc8;background:linear-gradient(90deg,#302333,#574357 48%,#261c2c);box-shadow:inset 0 0 18px #09060d}
+.coral-door-prop:after{content:"";position:absolute;left:25px;right:25px;top:24px;bottom:15px;border:1px solid #a68b9a;box-shadow:inset 0 0 0 5px #33283a,inset 0 0 0 7px #9a8292}
+.coral-door-knob{position:absolute;z-index:2;right:22px;top:91px;width:10px;height:10px;border-radius:50%;background:#c9a75e;box-shadow:0 1px 3px #000}
+.coral-door-label{position:absolute;z-index:3;bottom:4px;left:0;right:0;text-align:center;color:#e4d1dc;font:13px 'Caveat';}
+.coral-button-cluster{display:flex;gap:12px;align-items:center;margin:14px 0;transform:rotate(2deg)}
+.coral-button-cluster i{display:block;width:27px;height:27px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#e6d9d4,#887078 55%,#332b37 75%);box-shadow:2px 4px 5px #20172288;position:relative}
+.coral-button-cluster i:after{content:"";position:absolute;width:3px;height:3px;background:#30242c;border-radius:50%;left:8px;top:8px;box-shadow:7px 0 #30242c,0 7px #30242c,7px 7px #30242c}
+.coral-stitch-line{height:12px;margin:10px 0;border-top:2px dashed #9a5363;transform:rotate(-2deg)}
+/* Bikini Bottom: sand, coral, shells, jellyfish and the Krusty Krab */
+.sponge-sea-floor{height:92px;margin:16px -8px 8px;position:relative;background:linear-gradient(180deg,#8bd5d0 0 22%,#e3c18a 23% 100%);clip-path:polygon(0 18%,12% 9%,23% 19%,35% 8%,49% 18%,62% 7%,78% 19%,91% 10%,100% 17%,100% 100%,0 100%);box-shadow:inset 0 7px 9px #fff8}
+.sponge-coral{position:absolute;bottom:7px;width:18px;height:47px;border-radius:15px 15px 3px 3px;background:#ef806e;box-shadow:12px -10px 0 -3px #e9a1a0,-10px -17px 0 -5px #ef806e}
+.sponge-coral.c2{left:74%;transform:scale(.8);background:#d36f84}
+.sponge-shell{position:absolute;bottom:12px;left:28%;font-size:35px;filter:drop-shadow(2px 3px 1px #80623e)}
+.sponge-jelly{position:absolute;top:4px;left:53%;font-size:34px;color:#dc83d6;text-shadow:0 2px #fff;animation:floatJelly 3s ease-in-out infinite}
+@keyframes floatJelly{50%{transform:translateY(-8px) rotate(7deg)}}
+.krusty-sign-prop{margin:12px auto;width:90%;padding:10px 12px;text-align:center;background:#e8c67b;border:5px double #a85b35;box-shadow:4px 6px 0 #785137;transform:rotate(2deg);font:700 22px 'Caveat';color:#6e382b}
+.krusty-sign-prop small{display:block;font:10px 'Special Elite';letter-spacing:.13em}
+/* Equestria: cloud garland, ribbon rosettes, friendship charm chain */
+.pony-garland{margin:16px -4px;padding:12px 4px;display:flex;justify-content:space-around;align-items:center;position:relative;background:radial-gradient(ellipse at 50% 0,#fff9,transparent 70%)}
+.pony-garland:before{content:"";position:absolute;left:0;right:0;top:27px;border-top:2px dotted #b68acb;transform:rotate(-3deg)}
+.pony-garland span{position:relative;background:#fff2fb;border:2px solid #d9b4e8;border-radius:50% 50% 45% 45%;padding:9px 10px;color:#a27bbd;box-shadow:2px 4px 5px #86628a33;font-size:20px}
+.pony-rosette{width:82px;height:82px;margin:12px auto;display:grid;place-items:center;border-radius:50%;background:repeating-conic-gradient(#f7c8e5 0 12deg,#fff1f9 12deg 24deg);box-shadow:0 3px 8px #88618c55;position:relative}
+.pony-rosette:before{content:"♡";display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:#fff5fb;color:#b276bf;font-size:27px;box-shadow:0 2px 5px #88618c44}
+.pony-charm-string{display:flex;justify-content:center;gap:14px;margin:12px 0;color:#9a73b5;font-size:22px;text-shadow:1px 2px #fff}
+/* Gravity Falls: actual locked field chest and pinned evidence */
+.gravity-chest{width:190px;height:126px;margin:20px auto 16px;position:relative;transform:rotate(-3deg);filter:drop-shadow(6px 9px 4px #17170f77)}
+.gravity-chest .g-lid{position:absolute;left:0;top:0;width:100%;height:43px;border:4px solid #4a2d1d;border-radius:12px 12px 2px 2px;background:repeating-linear-gradient(90deg,#85552c 0 13px,#704321 14px 18px);box-shadow:inset 0 6px #b17a43}
+.gravity-chest .g-base{position:absolute;left:0;right:0;top:38px;height:83px;border:4px solid #4a2d1d;background:repeating-linear-gradient(90deg,#986438 0 16px,#815128 17px 21px);box-shadow:inset 0 0 0 5px #b57d43}
+.gravity-chest .g-band{position:absolute;z-index:2;left:77px;top:0;width:35px;height:121px;background:#c49b4f;border:2px solid #79562c}
+.gravity-chest .g-lock{position:absolute;z-index:3;left:78px;top:58px;width:32px;height:39px;border-radius:8px;background:#d7b86d;border:3px solid #694723;display:grid;place-items:center;color:#684626;font-size:22px}
+.gravity-chest .g-label{position:absolute;z-index:4;bottom:-19px;left:0;right:0;text-align:center;font:14px 'Caveat';color:#4d351e}
+.gravity-evidence-pins{display:flex;gap:12px;align-items:center;justify-content:center;margin:12px auto}
+.gravity-evidence-pins span{background:#e8d7b2;padding:8px 11px;box-shadow:2px 4px 6px #31241c55;transform:rotate(-4deg);font:13px 'Special Elite'}
+.gravity-evidence-pins span:nth-child(2){transform:rotate(3deg);background:#d5c7a4}
+.gravity-evidence-pins span:nth-child(3){transform:rotate(-1deg);background:#e6c6b3}
+/* Stranger Things: the Byers wall becomes a lit physical prop */
+.byers-bulbs{display:flex;justify-content:space-around;gap:6px;margin:-4px 0 12px;position:relative;z-index:3}
+.byers-bulbs i{width:13px;height:18px;border-radius:50% 50% 45% 45%;background:#f4d36e;box-shadow:0 0 8px 4px #f4d36e99;display:block}
+.byers-bulbs i:nth-child(3n){background:#e66a55;box-shadow:0 0 8px 4px #e66a5588}
+.byers-bulbs i:nth-child(3n + 1){background:#75c8a4;box-shadow:0 0 8px 4px #75c8a488}
+.stranger-vines{height:52px;margin:12px -5px;background:repeating-linear-gradient(72deg,transparent 0 17px,#263b2b 18px 21px,transparent 22px 31px);border-bottom:2px solid #263b2b;position:relative}
+.stranger-vines:after{content:"✦  ✧  ✦  ✧";position:absolute;right:10px;top:4px;color:#b74b4b;font-size:24px}
+/* Minecraft: crafted treasure chest, block heart silhouette */
+.mc-treasure{width:170px;height:120px;position:relative;margin:20px auto 12px;filter:drop-shadow(5px 8px 4px #17211588);transform:rotate(-2deg)}
+.mc-treasure .mc-lid{position:absolute;left:0;top:0;width:170px;height:42px;background:linear-gradient(#b9874c 0 18%,#8d5b31 19% 100%);border:5px solid #55391f;box-shadow:inset 0 5px #d5a367}
+.mc-treasure .mc-body{position:absolute;left:0;top:37px;width:170px;height:79px;background:repeating-linear-gradient(90deg,#9b6636 0 24px,#80512b 25px 28px);border:5px solid #55391f;box-shadow:inset 0 0 0 5px #bd8950}
+.mc-treasure .mc-lock{position:absolute;z-index:3;left:68px;top:48px;width:35px;height:39px;background:#d6b54d;border:4px solid #6a4b24;display:grid;place-items:center;color:#513a1c;font-size:21px}
+.mc-treasure .mc-treasure-label{position:absolute;top:123px;left:0;right:0;text-align:center;font:13px 'Special Elite';color:#4d4a2e}
+.mc-heart{display:grid!important;grid-template-columns:repeat(7,22px)!important;grid-template-rows:repeat(6,22px)!important;gap:3px!important;justify-content:center;padding:12px!important;background:#9c947b!important;border:5px solid #675c4b!important;box-shadow:inset 0 0 0 4px #c5b99c,5px 7px 0 #574a39!important}
+.mc-heart button,.mc-heart .heart-block{width:22px!important;height:22px!important;min-width:22px!important;min-height:22px!important;border:2px solid #613b32!important;border-radius:0!important;background:#9b393e!important;box-shadow:inset 3px 3px #d97b71,inset -3px -3px #68262d!important}
+.mc-heart button[disabled],.mc-heart .heart-block.done{background:#d95a64!important}
+/* remove generic fake circles and oversized pills from these pages */
+body.world-mode #her-world .ephemera .cutout{border-radius:0!important;clip-path:polygon(2% 0,98% 3%,100% 95%,4% 100%,0 7%);box-shadow:3px 5px 7px #31251d55}
+body.world-mode #her-world .gravity-decoder,body.world-mode #her-world .harmony-card,body.world-mode #her-world .stranger-evidence{border-radius:0!important;clip-path:polygon(1% 0,99% 3%,97% 100%,0 96%);box-shadow:3px 5px 8px #31251d44}
+</style></head>
 <body>
 <div class="cover" id="cover">
  <div class="cover-inner">
@@ -989,11 +1050,11 @@ body.world-handmade #her-world .paper-left h3,body.world-handmade #her-world .pa
     <div class="coral-file-heading"><span>THE OTHER WORLD</span><b>DO NOT OPEN</b></div>
     <div class="coral-wall-scene">
       <img src="https://img.welt.de/img/kultur/mobile101180225/0867935467-ci3x2l-w1800/Coraline-film-kueche-DW-Vermischtes-Universal-City-jpg.jpg" alt="Дом и коридор из Коралины" loading="lazy">
-      <div class="tiny-door"><span>✦</span><small>little door</small></div>
+      <div class="tiny-door"><span>✦</span><small>little door</small></div><div class="coral-door-prop" role="button" tabindex="0" onclick="this.classList.toggle('opened')" aria-label="Открыть маленькую дверцу"><i class="coral-door-knob"></i><span class="coral-door-label">OPEN?</span></div>
       <i class="coral-thread"></i><b class="coral-button-pin">●</b>
     </div>
     <div class="coral-caption">A LITTLE DOOR · A VERY BIG MISTAKE</div>
-    <div class="coral-bottom-row"><span class="coral-eye">●</span><span class="coral-eye">●</span><span class="handwritten-note">не соглашайся на пуговицы вместо глаз.</span></div>
+    <div class="coral-bottom-row"><span class="coral-eye">●</span><span class="coral-eye">●</span><span class="handwritten-note">не соглашайся на пуговицы вместо глаз.</span></div><div class="coral-button-cluster" aria-label="Пуговицы"><i></i><i></i><i></i><i></i></div><div class="coral-stitch-line"></div>
     <div class="ephemera ephemera-left"><span class="cutout cutout-a">🗝 THE OTHER MOTHER</span><span class="cutout cutout-b">✦ BUTTON EYES ✦</span><span class="tiny-stamp">⟡ pink palace · 00:03</span></div>
   </div>
   <div class="paper-right scrapbook-page coraline-paper">
@@ -1019,7 +1080,7 @@ body.world-handmade #her-world .paper-left h3,body.world-handmade #her-world .pa
       <img src="https://el.kz/storage/userfiles/photos/55/2025/10/13/Vx6AEjN3ZLsKV1HqkXKRnOXvmnMJqhxzPf4xtVeS.png.jpg" alt="Ананасовый домик Губки Боба" loading="lazy">
       <span>124 CONCH STREET</span>
     </div>
-    <div class="sea-sticker-row"><span>✦</span><span>морская звезда</span><span>✦</span></div>
+    <div class="sea-sticker-row"><span>✦</span><span>морская звезда</span><span>✦</span></div><div class="sponge-sea-floor"><span class="sponge-coral"></span><span class="sponge-coral c2"></span><span class="sponge-shell">🐚</span><span class="sponge-jelly">♆</span></div>
     <div class="sponge-mini-note">«Я готова!!!»<br>— «и я тоже»</div>
     <div class="bubble b1">POP!</div><div class="bubble b2">♡</div>
     <div class="ephemera ephemera-left"><span class="cutout cutout-a">🐚 BIKINI BOTTOM</span><span class="cutout cutout-b">JELLYFISHING CLUB</span><span class="tiny-stamp">✿ KRUSTY KRAB · 124</span></div>
@@ -1029,7 +1090,7 @@ body.world-handmade #her-world .paper-left h3,body.world-handmade #her-world .pa
     <h3>Подводная жизнь</h3>
     <p>Ананас под водой, Сквидвард за стенкой, Патрик где-то рядом, а в «Красти Краб» опять очередь. В общем, обычный спокойный вторник.</p>
     <div class="sponge-photo-strip"><img src="https://www.nick.com/kids-assets/nick/legacy/nick-apps-page/app/images/cover_spongebob.jpg" alt="Губка Боб и Патрик" loading="lazy"><span>best day ever · bikini bottom</span></div>
-    <div class="krusty-ticket"><span>THE KRUSTY KRAB</span><b>ADMIT ONE</b><small>one jellyfishing day</small><strong>♡ NASYA ♡</strong></div>
+    <div class="krusty-sign-prop">THE KRUSTY KRAB<small>FRESH · HOT · UNDER THE SEA</small></div><div class="krusty-ticket"><span>THE KRUSTY KRAB</span><b>ADMIT ONE</b><small>one jellyfishing day</small><strong>♡ NASYA ♡</strong></div>
     <div class="jellyfish-stamp">MEDUSE<br>POST</div>
     <p class="handwritten-note">P.S. загляни к Патрику. он забыл, зачем звал.</p>
     <span class="page-corner">03</span>
@@ -1043,7 +1104,7 @@ body.world-handmade #her-world .paper-left h3,body.world-handmade #her-world .pa
     <div class="pony-ribbon">A FRIENDSHIP SCRAPBOOK</div>
     <h3>Dear Princess Celestia...</h3>
     <figure class="pony-castle-photo"><img src="https://cdn.iview.abc.net.au/thumbs/720/mp/MP2528H123C00GN1_6875945858844_3600.jpg" alt="Пони в Эквестрии" loading="lazy"><figcaption>the magic of friendship · Equestria</figcaption></figure>
-    <div class="pony-clouds">☁　✦　☁　✦　☁</div>
+    <div class="pony-clouds">☁　✦　☁　✦　☁</div><div class="pony-garland"><span>☁</span><span>✦</span><span>☁</span><span>✧</span><span>☁</span></div><div class="pony-rosette"></div>
     <div class="pony-note">somewhere over the rainbow...</div>
     <div class="pony-cutie">♡ 友情 ♡</div>
     <div class="ephemera ephemera-left"><span class="cutout cutout-a">🌈 FRIENDSHIP IS MAGIC</span><span class="cutout cutout-b">♡ ELEMENT OF LAUGHTER</span><span class="tiny-stamp">✧ EQUESTRIA POST</span></div>
@@ -1052,7 +1113,7 @@ body.world-handmade #her-world .paper-left h3,body.world-handmade #her-world .pa
     <div class="margin-date">FRIENDSHIP REPORT · №04</div>
     <h3>Элементы гармонии</h3>
     <p>Шесть совершенно разных пони, у каждой свой характер, цвет, талант и маленькая странность. А вместе они — целая Эквестрия.</p>
-    <div class="pony-card-row">
+    <div class="pony-charm-string">✧ ♡ ✦ ♡ ✧</div><div class="pony-card-row">
       <figure><img src="https://m.media-amazon.com/images/S/pv-target-images/025c0dbb9f7cb4e9940cb306679f6362d7f27cf9143c3c8398f59ccfb6ce2b87.jpg" alt="Персонажи My Little Pony" loading="lazy"><figcaption>the mane six</figcaption></figure>
       <div class="harmony-card"><b>FRIENDSHIP</b><span>IS MAGIC</span><small>always, obviously</small></div>
     </div>
@@ -1078,7 +1139,7 @@ body.world-handmade #her-world .paper-left h3,body.world-handmade #her-world .pa
     <div class="margin-date">FIELD NOTES · DO NOT TRUST THE GNOMES</div>
     <h3>Секретные материалы</h3>
     <p>Странный городок, лес, Хижина чудес, близнецы Пайнс и дневник, в котором явно записано больше, чем должно быть известно обычному человеку.</p>
-    <div class="mystery-board">
+    <div class="gravity-chest" aria-label="Старинный сундук"><div class="g-lid"></div><div class="g-base"></div><div class="g-band"></div><div class="g-lock">✦</div><span class="g-label">PINES FAMILY PROPERTY</span></div><div class="gravity-evidence-pins"><span>♣ GNOME HAIR</span><span>✦ SUSPECT?</span><span>№ 03</span></div><div class="mystery-board">
       <div class="mystery-photo">THE<br>MYSTERY<br>SHACK</div><div class="red-string"></div><div class="mystery-pin">?</div><div class="mystery-clue">✦  ▲  ◉</div>
       <span>something is definitely wrong here</span>
     </div>
@@ -1095,10 +1156,10 @@ body.world-handmade #her-world .paper-left h3,body.world-handmade #her-world .pa
     <h3>THE UPSIDE DOWN</h3>
     <div class="alphabet-wall">
       <img src="https://i0.wp.com/blog.son-video.com/wp-content/uploads/2022/07/Stranger-Things-maison-Byers.jpg?ssl=1&w=1280" alt="Алфавитная стена с гирляндой из Очень странных дел" loading="lazy">
-      <div class="wall-lights">A B C D E F G<br>H I J K L M N<br>O P Q R S T U<br>V W X Y Z</div>
+      <div class="byers-bulbs"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="wall-lights">A B C D E F G<br>H I J K L M N<br>O P Q R S T U<br>V W X Y Z</div>
       <span>IF YOU CAN HEAR ME, BLINK TWICE</span>
     </div>
-    <div class="stranger-filmstrip"><i>HAWKINS</i><i>1983</i><i>RUN</i><i>DON'T LOOK BACK</i></div>
+    <div class="stranger-vines"></div><div class="stranger-filmstrip"><i>HAWKINS</i><i>1983</i><i>RUN</i><i>DON'T LOOK BACK</i></div>
     <div class="handwritten-note">right side up? not for long.</div>
     <div class="ephemera ephemera-left"><span class="cutout cutout-a">☢ HAWKINS LAB</span><span class="cutout cutout-b">✦ FRIENDS DON'T LIE</span><span class="tiny-stamp">SIDE A · 1983</span></div>
   </div>
@@ -1135,7 +1196,7 @@ body.world-handmade #her-world .paper-left h3,body.world-handmade #her-world .pa
     <p>Инвентарь открыт. Собери пиксельное сердце по клеточкам — это редкий предмет, который нельзя скрафтить второй раз.</p>
     <div class="inventory-frame"><div class="inventory-title">INVENTORY</div><div class="mc-heart" id="pixelHeart" aria-label="Собери пиксельное сердце"></div><div class="inventory-slots"><i>✦</i><i>▧</i><i>♥</i><i>▧</i><i>✧</i></div></div>
     <p class="pixel-status" id="pixelStatus" aria-live="polite">0 / 27 блоков сердца</p>
-    <div class="minecraft-chest"><div class="chest-lid"></div><button type="button" onclick="openMinecraftChest()">ОТКРЫТЬ СУНДУК</button><div id="chestReward">внутри что-то редкое...</div></div>
+    <div class="mc-treasure" aria-label="Деревянный сундук Minecraft"><div class="mc-lid"></div><div class="mc-body"></div><div class="mc-lock">✦</div><span class="mc-treasure-label">RARE LOOT CHEST</span></div><div class="minecraft-chest"><button type="button" onclick="openMinecraftChest()">ОТКРЫТЬ СУНДУК</button><div id="chestReward">внутри что-то редкое...</div></div>
     <span class="page-corner">07</span>
     <div class="ephemera ephemera-right"><span class="cutout cutout-c">RESPAWN POINT</span><span class="washi-scrap">✂ · · · · · · · ·</span><span class="mini-doodle">♡ ✦ ⟡</span></div>
   </div>
