@@ -1,0 +1,219 @@
+/* Seven distinct, image-led scrapbook spreads. This stylesheet replaces the old fixed-height collage layout. */
+#her-world .scrapbook-book{
+  max-width:980px!important;margin:32px auto 0!important;padding:24px 22px 18px!important;
+  background:linear-gradient(135deg,#6e4b49,#9c7169 42%,#68494b)!important;
+  border:1px solid #61413f!important;border-radius:5px 12px 12px 5px!important;
+  box-shadow:0 22px 48px #38212638,inset 0 0 0 7px #ead9c9,inset 0 0 0 9px #a77c70!important;
+}
+#her-world .scrapbook-book:before{inset:13px!important;border:1px dashed #e7cfc0!important}
+#her-world .book-ribbon{max-width:390px;margin:0 auto 16px;padding:7px 14px;background:#f8eee2;color:#70534d;border-color:#d8b9a8}
+#her-world .book-tabs{z-index:3}
+#her-world .book-pages{
+  position:relative;z-index:1;padding:11px!important;overflow:visible!important;
+  background:#d9c5ae!important;border:1px solid #a58a74!important;
+  box-shadow:0 7px 0 #76594e,0 16px 28px #392a2638!important;
+}
+#her-world .book-pages:before{z-index:8!important;opacity:.42;pointer-events:none}
+#her-world .book-spread,#her-world .book-spread.active{
+  display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;
+  align-items:start;min-height:0!important;background:transparent!important;
+}
+#her-world .book-spread[hidden]{display:none!important}
+#her-world .scrapbook-page,#her-world .paper-left,#her-world .paper-right{
+  position:relative;min-width:0;min-height:0!important;height:auto!important;
+  overflow:visible!important;padding:25px clamp(15px,2.2vw,27px) 31px!important;
+  box-shadow:0 5px 13px #382a2428,inset 0 0 22px #6e584016!important;
+  color:#493c37;
+}
+#her-world .scrapbook-page:before{content:"";position:absolute;inset:0;pointer-events:none;z-index:0;opacity:.5;background:repeating-linear-gradient(0deg,transparent 0 31px,#77604a12 32px,transparent 33px)}
+#her-world .scrapbook-page>*{position:relative;z-index:1}
+#her-world .scrapbook-page h3{font-size:clamp(22px,2.5vw,31px)!important;line-height:1.12!important;margin:13px 0 10px!important}
+#her-world .scrapbook-page p{font-size:12px;line-height:1.7;max-width:100%;overflow-wrap:break-word}
+#her-world .paper-date,#her-world .margin-date{font-size:8px;line-height:1.5;letter-spacing:.13em}
+#her-world .page-corner{z-index:4}
+
+/* Actual film/game photographs become the collage, with their full frame preserved. */
+#her-world .junk-collage{
+  position:relative!important;display:grid!important;
+  grid-template-columns:repeat(12,minmax(0,1fr))!important;
+  grid-auto-rows:minmax(22px,auto)!important;gap:0!important;
+  height:auto!important;min-height:0!important;overflow:visible!important;
+  margin:25px 0 27px!important;padding:8px 3px 12px!important;
+  isolation:isolate;
+}
+#her-world .junk-photo{
+  position:relative!important;left:auto!important;right:auto!important;top:auto!important;bottom:auto!important;
+  width:auto!important;height:auto!important;min-width:0!important;margin:0!important;
+  padding:7px 7px 23px!important;background:#fffdf6!important;border:1px solid #e7ddcf!important;
+  box-shadow:2px 5px 12px #2d211e48,0 1px 2px #2d211e22!important;
+  align-self:start;z-index:2;
+}
+#her-world .junk-photo img{
+  display:block!important;width:100%!important;height:auto!important;max-height:none!important;
+  aspect-ratio:auto!important;object-fit:contain!important;object-position:center!important;
+  filter:none!important;
+}
+#her-world .junk-photo figcaption{
+  position:static!important;display:block!important;white-space:normal!important;
+  overflow:visible!important;text-overflow:clip!important;height:auto!important;
+  margin:6px 1px 0!important;font:8px/1.25 'Special Elite',serif!important;
+  letter-spacing:.04em!important;text-align:center!important;
+}
+#her-world .junk-photo.jp-a{grid-column:1/9!important;grid-row:1/7!important;transform:rotate(-3deg)!important;z-index:2}
+#her-world .junk-photo.jp-b{grid-column:6/13!important;grid-row:3/9!important;transform:rotate(4deg)!important;z-index:3}
+#her-world .junk-note{
+  position:relative!important;left:auto!important;right:auto!important;top:auto!important;bottom:auto!important;
+  grid-column:1/7!important;grid-row:7/10!important;width:auto!important;min-height:0!important;
+  align-self:center;margin:-14px 0 0 7px!important;padding:10px 12px!important;
+  font-size:clamp(13px,1.6vw,17px)!important;line-height:1.15!important;
+  box-shadow:2px 4px 10px #2d211e36!important;z-index:5!important;
+}
+#her-world .junk-ticket,#her-world .junk-document,#her-world .junk-clipping,#her-world .junk-map,#her-world .junk-envelope,#her-world .junk-recipe,#her-world .fabric-note{
+  position:relative!important;left:auto!important;right:auto!important;top:auto!important;bottom:auto!important;
+  grid-column:7/13!important;grid-row:7/10!important;width:auto!important;min-height:0!important;
+  align-self:center;margin:-7px 4px 0 0!important;z-index:4!important;
+}
+#her-world .junk-ticket,#her-world .junk-document,#her-world .junk-clipping,#her-world .junk-map,#her-world .junk-envelope{transform:rotate(3deg)!important}
+#her-world .junk-postmark,#her-world .pony-stamp{z-index:6}
+#her-world .junk-tape,#her-world .junk-red-string,#her-world .junk-thread,#her-world .junk-clip{z-index:7;pointer-events:none}
+
+/* No photograph is cropped by a fixed-height picture window. */
+#her-world .coral-wall-scene,#her-world .pineapple-window,#her-world .pony-castle-photo,
+#her-world .gravity-photo,#her-world .alphabet-wall,#her-world .minecraft-land,
+#her-world .atelier-flatlay,#her-world .sponge-photo-strip,#her-world .pony-card-row figure{
+  position:relative!important;height:auto!important;min-height:0!important;max-height:none!important;
+  overflow:visible!important;
+}
+#her-world .coral-wall-scene>img,#her-world .pineapple-window>img,#her-world .pony-castle-photo img,
+#her-world .gravity-photo img,#her-world .alphabet-wall>img,#her-world .minecraft-land>img,
+#her-world .atelier-flatlay>img,#her-world .sponge-photo-strip>img,#her-world .pony-card-row img{
+  display:block!important;width:100%!important;height:auto!important;max-height:none!important;
+  object-fit:contain!important;object-position:center!important;
+}
+#her-world .coral-wall-scene>img{border:7px solid #332638;box-shadow:0 7px 15px #1c142333}
+#her-world .pineapple-window>img,#her-world .pony-castle-photo img,#her-world .gravity-photo img,
+#her-world .alphabet-wall>img,#her-world .minecraft-land>img,#her-world .atelier-flatlay>img,
+#her-world .sponge-photo-strip>img{border:7px solid #fffdf6;box-shadow:2px 6px 14px #30251e36}
+#her-world .pony-card-row img{border:5px solid #fffdf8;box-shadow:2px 4px 10px #5b426326}
+#her-world .coral-wall-scene{padding:0 5px 8px}
+#her-world .pineapple-window,#her-world .pony-castle-photo,#her-world .gravity-photo,
+#her-world .alphabet-wall,#her-world .minecraft-land,#her-world .atelier-flatlay,#her-world .sponge-photo-strip{margin:15px auto 20px}
+
+/* Each spread has its own paper stock, print palette and physical mood. */
+#her-world .coraline-paper{
+  background-color:#e9dfeb!important;
+  background-image:radial-gradient(#76627e20 .7px,transparent .9px),repeating-linear-gradient(90deg,#b49db51a 0 1px,transparent 1px 34px),linear-gradient(135deg,#f1e9f0,#dcd0df)!important;
+  border:1px solid #a995aa!important;
+}
+#her-world .coraline-paper:before{background:repeating-linear-gradient(0deg,transparent 0 26px,#6d587214 27px,transparent 28px),radial-gradient(ellipse at 90% 10%,#fff8,transparent 45%)!important}
+#her-world .coraline-paper h3{color:#5d4868!important}
+#her-world .coraline-paper .junk-photo{background:#f7f0f3!important;border-color:#b9a6ba!important}
+#her-world .sponge-paper{
+  background-color:#dceef0!important;
+  background-image:radial-gradient(#4c9ca522 .8px,transparent 1px),linear-gradient(180deg,#e7f3e8,#c9e5e7 65%,#f3e5c9)!important;
+  border:1px solid #83aeb0!important;
+}
+#her-world .sponge-paper:before{background:repeating-linear-gradient(0deg,transparent 0 35px,#5c9e9e18 36px,transparent 37px)!important}
+#her-world .sponge-paper h3{color:#39777b!important}
+#her-world .sponge-paper .junk-photo{background:#fffef0!important;border-color:#c5b98b!important}
+#her-world .pony-paper{
+  background-color:#f3e9f4!important;
+  background-image:radial-gradient(#b69bc51c .8px,transparent 1px),linear-gradient(145deg,#fff7fc,#eee4f5 58%,#f8e9ef)!important;
+  border:1px solid #c6a9ce!important;
+}
+#her-world .pony-paper:before{background:repeating-linear-gradient(0deg,transparent 0 30px,#a98ab91a 31px,transparent 32px)!important}
+#her-world .pony-paper h3{color:#76548a!important}
+#her-world .pony-paper .junk-photo{background:#fffaff!important;border-color:#d5bfdc!important}
+#her-world .gravity-paper{
+  background-color:#e7d7b9!important;
+  background-image:radial-gradient(#70533822 .7px,transparent .9px),linear-gradient(135deg,#f0e4c8,#d9c49e 70%,#eadbbd)!important;
+  border:1px solid #b39a70!important;
+}
+#her-world .gravity-paper:before{background:repeating-linear-gradient(0deg,transparent 0 29px,#7e623018 30px,transparent 31px)!important}
+#her-world .gravity-paper h3{color:#69442e!important}
+#her-world .gravity-paper .junk-photo{background:#f6ecd7!important;border-color:#bba57f!important}
+#her-world .stranger-paper{
+  background-color:#28232b!important;
+  background-image:radial-gradient(#d28b9220 .8px,transparent 1px),linear-gradient(145deg,#322a34,#211e27 65%,#3a252d)!important;
+  border:1px solid #76505a!important;color:#f0d9d7!important;
+}
+#her-world .stranger-paper:before{background:repeating-linear-gradient(0deg,transparent 0 30px,#d48c8c18 31px,transparent 32px)!important}
+#her-world .stranger-paper h3{color:#f1c0bc!important}
+#her-world .stranger-paper p,#her-world .stranger-paper .margin-date{color:#e0c7c5!important}
+#her-world .stranger-paper .junk-photo{background:#f0e6dc!important;border-color:#a87a79!important}
+#her-world .minecraft-paper{
+  background-color:#e8dfc5!important;
+  background-image:radial-gradient(#776b4a22 .7px,transparent .9px),linear-gradient(135deg,#f1e9d3,#d8d0b4 70%,#eee4cb)!important;
+  border:1px solid #a99a73!important;
+}
+#her-world .minecraft-paper:before{background:repeating-linear-gradient(0deg,transparent 0 31px,#71805a19 32px,transparent 33px)!important}
+#her-world .minecraft-paper h3{color:#586c42!important}
+#her-world .minecraft-paper .junk-photo{background:#f4efdf!important;border-color:#a7a17e!important}
+#her-world .atelier-paper{
+  background-color:#efe4d5!important;
+  background-image:radial-gradient(#8c725a20 .7px,transparent .9px),linear-gradient(135deg,#f8efe2,#e8d8c6 70%,#f3e8d9)!important;
+  border:1px solid #bda58d!important;
+}
+#her-world .atelier-paper:before{background:repeating-linear-gradient(0deg,transparent 0 28px,#9e7c6419 29px,transparent 30px)!important}
+#her-world .atelier-paper h3{color:#80604b!important}
+#her-world .atelier-paper .junk-photo{background:#fff9ef!important;border-color:#c7ad94!important}
+
+/* Recompose the overlapping pieces differently on every themed page. */
+#her-world .jc-coraline .junk-photo.jp-a{grid-column:1/9!important;grid-row:1/7!important}
+#her-world .jc-coraline .junk-photo.jp-b{grid-column:6/13!important;grid-row:3/9!important}
+#her-world .jc-coraline .junk-note{grid-column:1/7!important;grid-row:7/10!important}
+#her-world .jc-sponge .junk-photo.jp-a{grid-column:1/8!important;grid-row:1/7!important;transform:rotate(3deg)!important}
+#her-world .jc-sponge .junk-photo.jp-b{grid-column:7/13!important;grid-row:2/8!important;transform:rotate(-4deg)!important}
+#her-world .jc-sponge .junk-ticket{grid-column:1/7!important;grid-row:7/10!important}
+#her-world .jc-sponge .junk-note{grid-column:7/13!important;grid-row:7/10!important}
+#her-world .jc-pony .junk-photo.jp-a{grid-column:2/9!important;grid-row:1/7!important;transform:rotate(-5deg)!important}
+#her-world .jc-pony .junk-photo.jp-b{grid-column:6/13!important;grid-row:3/9!important;transform:rotate(3deg)!important}
+#her-world .jc-pony .junk-note{grid-column:1/7!important;grid-row:7/10!important}
+#her-world .jc-gravity .junk-photo.jp-a{grid-column:1/8!important;grid-row:1/7!important;transform:rotate(-2deg)!important}
+#her-world .jc-gravity .junk-photo.jp-b{grid-column:6/13!important;grid-row:3/9!important;transform:rotate(5deg)!important}
+#her-world .jc-gravity .junk-clipping{grid-column:7/13!important;grid-row:7/10!important}
+#her-world .jc-gravity .junk-note{grid-column:1/7!important;grid-row:7/10!important}
+#her-world .jc-stranger .junk-photo.jp-a{grid-column:1/9!important;grid-row:1/7!important;transform:rotate(2deg)!important}
+#her-world .jc-stranger .junk-photo.jp-b{grid-column:6/13!important;grid-row:3/9!important;transform:rotate(-4deg)!important}
+#her-world .jc-stranger .junk-document{grid-column:7/13!important;grid-row:7/10!important}
+#her-world .jc-stranger .junk-note{grid-column:1/7!important;grid-row:7/10!important}
+#her-world .jc-minecraft .junk-photo.jp-a{grid-column:1/8!important;grid-row:1/7!important;transform:rotate(-3deg)!important}
+#her-world .jc-minecraft .junk-photo.jp-b{grid-column:6/13!important;grid-row:3/9!important;transform:rotate(4deg)!important}
+#her-world .jc-minecraft .junk-map{grid-column:7/13!important;grid-row:7/10!important}
+#her-world .jc-minecraft .junk-note{grid-column:1/7!important;grid-row:7/10!important}
+#her-world .jc-atelier .junk-photo.jp-a{grid-column:1/8!important;grid-row:1/7!important;transform:rotate(-4deg)!important}
+#her-world .jc-atelier .fabric-note{grid-column:7/13!important;grid-row:3/7!important}
+#her-world .jc-atelier .junk-note{grid-column:1/7!important;grid-row:7/10!important}
+#her-world .jc-atelier .junk-ticket{grid-column:7/13!important;grid-row:7/10!important}
+
+/* Let text and image edges breathe instead of clipping them into cards. */
+#her-world .junk-photo figcaption,#her-world .scrapbook-page p,#her-world .scrapbook-page small,
+#her-world .scrapbook-page span,#her-world .scrapbook-page b{overflow-wrap:anywhere}
+#her-world .ephemera{display:flex;flex-wrap:wrap;gap:7px;margin:17px 0 0;justify-content:flex-start}
+#her-world .ephemera .cutout{font-size:8px;line-height:1.25;padding:5px 7px;transform:rotate(-2deg)}
+#her-world .ephemera .cutout:nth-child(2){transform:rotate(3deg)}
+#her-world .book-footer{margin-top:16px;color:#e9d3c9}
+@media(max-width:760px){
+  #her-world .scrapbook-book{padding:18px 10px 13px!important;margin-top:22px!important}
+  #her-world .book-tabs{position:relative!important;inset:auto!important;width:100%!important;display:flex!important;flex-direction:row!important;flex-wrap:wrap!important;gap:6px!important;margin:0 auto 13px!important}
+  #her-world .book-tab{flex:1 1 calc(50% - 6px)!important;max-width:none!important;min-height:40px!important;padding:8px 7px!important;white-space:normal!important}
+  #her-world .book-pages{padding:7px!important}
+  #her-world .book-pages:before{display:none!important}
+  #her-world .book-spread,#her-world .book-spread.active{grid-template-columns:minmax(0,1fr)!important;gap:8px!important}
+  #her-world .scrapbook-page,#her-world .paper-left,#her-world .paper-right{padding:22px 16px 28px!important}
+  #her-world .paper-left{border-right:0!important}
+  #her-world .junk-collage{margin:20px 0 24px!important;grid-auto-rows:minmax(18px,auto)!important}
+  #her-world .junk-photo.jp-a{grid-column:1/9!important;grid-row:1/7!important}
+  #her-world .junk-photo.jp-b{grid-column:6/13!important;grid-row:3/9!important}
+  #her-world .junk-note{grid-column:1/7!important;grid-row:7/10!important;font-size:13px!important}
+  #her-world .junk-ticket,#her-world .junk-document,#her-world .junk-clipping,#her-world .junk-map,#her-world .junk-envelope,#her-world .junk-recipe,#her-world .fabric-note{grid-column:7/13!important;grid-row:7/10!important}
+  #her-world .jc-sponge .junk-ticket{grid-column:1/7!important;grid-row:7/10!important}
+  #her-world .jc-sponge .junk-note{grid-column:7/13!important;grid-row:7/10!important}
+  #her-world .jc-atelier .fabric-note{grid-column:7/13!important;grid-row:3/7!important}
+  #her-world .scrapbook-page p{font-size:12px;line-height:1.7}
+}
+@media(max-width:380px){
+  #her-world .book-tab{font-size:9px!important}
+  #her-world .junk-photo{padding:5px 5px 19px!important}
+  #her-world .junk-photo figcaption{font-size:7px!important}
+}
