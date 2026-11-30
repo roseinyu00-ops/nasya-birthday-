@@ -1217,6 +1217,62 @@ body.world-minecraft:after{background-image:linear-gradient(180deg,#182c1b33,#18
 }
 @media(prefers-reduced-motion:reduce){#diary-page-sponge .bb-jelly,#diary-page-sponge .bb-bubble{animation:none!important}}
 </style>
+
+<style id="bikini-bottom-finishing-touches">
+/* Ticket: move the washi from the lettering to the two outer edges. */
+#diary-page-sponge .krusty-ticket{position:relative;isolation:isolate;padding-top:17px!important}
+#diary-page-sponge .krusty-ticket:before,
+#diary-page-sponge .krusty-ticket:after{content:"";display:block!important;position:absolute;z-index:3;top:-6px;width:30px;height:11px;background:linear-gradient(180deg,#f8d9d2,#eebbb7);border:1px solid #d99f98;box-shadow:0 2px 3px #68463835;clip-path:polygon(3% 0,100% 8%,95% 100%,0 92%)}
+#diary-page-sponge .krusty-ticket:before{left:9%;transform:rotate(-13deg)}
+#diary-page-sponge .krusty-ticket:after{right:9%;transform:rotate(11deg)}
+/* Typewriter for the actual paragraph; handwritten bits remain handwritten. */
+#diary-page-sponge .paper-right>p:not(.handwritten-note){font-family:'Special Elite',serif!important;font-style:normal!important;font-size:13px!important;line-height:1.85!important;color:#245b69!important}
+/* A small separate die-cut title sticker, no longer baked into the character image. */
+#diary-page-sponge .sponge-logo-sticker{display:table;position:relative;z-index:6;margin:-4px 5px 14px auto;padding:7px 11px 6px;background:#ffe15a;color:#146e9a;border:2px solid #fff7d0;outline:1px solid #d5a93d;box-shadow:3px 4px 7px #4a382b55;font:900 13px/1 'Trebuchet MS',sans-serif;letter-spacing:-.04em;text-align:center;transform:rotate(7deg);clip-path:polygon(5% 0,95% 2%,100% 90%,88% 100%,0 94%)}
+#diary-page-sponge .sponge-logo-sticker small{display:block;margin-top:3px;font:800 7px/1 'Trebuchet MS',sans-serif;letter-spacing:.15em;color:#b84d2e}
+/* Make the P.S. note look like a torn scrap rather than a clean label. */
+#diary-page-sponge .sponge-torn-note{display:block!important;width:fit-content;max-width:92%;margin:20px 4px 17px!important;padding:13px 15px 15px!important;background:#fff3c9!important;border:0!important;box-shadow:3px 5px 8px #57412d40!important;clip-path:polygon(0 4%,7% 0,14% 3%,22% 0,30% 3%,38% 0,46% 3%,54% 0,62% 3%,70% 0,78% 3%,86% 0,94% 3%,100% 0,98% 95%,91% 100%,83% 97%,75% 100%,67% 97%,59% 100%,51% 97%,43% 100%,35% 97%,27% 100%,19% 97%,11% 100%,3% 96%)!important;transform:rotate(-2.2deg)!important}
+#diary-page-sponge .sponge-torn-note:before{display:none!important}
+/* Scattered little physical keepsakes, pencil notes and shell cut-outs. */
+#diary-page-sponge .sponge-margin-doodles{position:absolute;inset:0;z-index:4;pointer-events:none;overflow:visible}
+#diary-page-sponge .bb-shell-cutout{position:absolute;display:grid;place-items:center;width:43px;height:39px;background:#fff0d2;border:1px solid #d4ad75;clip-path:polygon(50% 0,62% 15%,80% 10%,84% 30%,100% 42%,89% 59%,84% 91%,50% 100%,16% 91%,11% 59%,0 42%,16% 30%,20% 10%,38% 15%);font-size:25px;filter:drop-shadow(2px 4px 2px #31596755);transform:rotate(-13deg)}
+#diary-page-sponge .left-doodles .bb-shell-cutout{left:7px;top:39%;transform:rotate(-17deg)}
+#diary-page-sponge .right-doodles .shell-right{right:5px;bottom:22%;transform:rotate(12deg) scale(.88)}
+#diary-page-sponge .bb-pencil-note{position:absolute;display:block;padding:3px 6px;color:#26798a;font:19px/1 'Caveat',cursive;text-shadow:0 1px #fff9;white-space:nowrap;filter:drop-shadow(1px 2px 1px #4c7e8240)}
+#diary-page-sponge .note-best{left:8px;top:14%;transform:rotate(-8deg)}
+#diary-page-sponge .note-look{right:8px;bottom:9%;transform:rotate(6deg)}
+#diary-page-sponge .note-jelly{right:7px;top:28%;transform:rotate(8deg)}
+#diary-page-sponge .bb-mini-star{position:absolute;color:#f4a83c;font-size:25px;text-shadow:1px 2px #fff8;filter:drop-shadow(2px 3px 2px #31596755)}
+#diary-page-sponge .star-left{right:8px;top:55%;transform:rotate(16deg)}
+#diary-page-sponge .star-right{left:8px;top:17%;transform:rotate(-13deg)}
+#diary-page-sponge .star-low{right:12px;bottom:12%;transform:rotate(12deg) scale(.8)}
+#diary-page-sponge .bb-mini-bubble{position:absolute;width:23px;height:23px;border:2px solid #f3ffffd9;border-radius:50%;background:radial-gradient(circle at 30% 25%,#fff 0 10%,#b9f4f7aa 35%,#7bd2df66 75%);box-shadow:inset 2px 2px 4px #fff9,2px 3px 5px #245b6b33;color:transparent}
+#diary-page-sponge .bubble-left{left:9px;bottom:20%;transform:rotate(9deg)}
+#diary-page-sponge .bubble-right{right:12px;top:8%;width:16px;height:16px}
+#diary-page-sponge .sponge-photo-strip{background:#f8f0d7!important;border-color:#d6bd8d!important;box-shadow:inset 0 0 0 2px #e6d8b7,3px 6px 10px #3d4b3d55!important}
+#diary-page-sponge .sponge-photo-strip img{filter:sepia(.08) saturate(.92) contrast(1.03)}
+/* On a phone, give the two lower snapshots their own breathing room. */
+@media(max-width:760px){
+ #diary-page-sponge .junk-collage{height:510px!important;min-height:510px!important;margin:22px 0!important}
+ #diary-page-sponge .junk-photo.jp-a{left:4%!important;right:auto!important;top:13px!important;width:78%!important;height:166px!important;transform:rotate(-3deg)!important}
+ #diary-page-sponge .junk-photo.jp-b{left:auto!important;right:4%!important;top:203px!important;width:78%!important;height:166px!important;transform:rotate(3.5deg)!important}
+ #diary-page-sponge .junk-note.jn-a{left:3%!important;bottom:7px!important;width:42%!important}
+ #diary-page-sponge .junk-ticket{right:2%!important;bottom:8px!important;width:47%!important}
+ #diary-page-sponge .paper-left,#diary-page-sponge .paper-right{margin:13px 7px 16px!important}
+ #diary-page-sponge .sponge-logo-sticker{margin-right:2px}
+ #diary-page-sponge .sponge-margin-doodles .note-best{left:3px;top:11%}
+ #diary-page-sponge .sponge-margin-doodles .note-jelly{right:2px;top:25%}
+}
+@media(max-width:390px){
+ #diary-page-sponge .junk-collage{height:490px!important;min-height:490px!important}
+ #diary-page-sponge .junk-photo.jp-a{width:82%!important;height:151px!important}
+ #diary-page-sponge .junk-photo.jp-b{top:184px!important;width:82%!important;height:151px!important}
+ #diary-page-sponge .junk-note.jn-a{width:40%!important;font-size:13px!important}
+ #diary-page-sponge .junk-ticket{width:48%!important}
+ #diary-page-sponge .bb-pencil-note{font-size:16px}
+}
+</style>
+
 </head>
 <body>
 <div class="cover" id="cover">
@@ -1331,7 +1387,7 @@ body.world-minecraft:after{background-image:linear-gradient(180deg,#182c1b33,#18
     <span class="bb-flower flower-one"></span><span class="bb-flower flower-two"></span><span class="bb-flower flower-three"></span>
     <span class="bb-seaweed seaweed-one"></span><span class="bb-seaweed seaweed-two"></span>
   </div>
-  <div class="paper-left scrapbook-page sponge-paper">
+  <div class="paper-left scrapbook-page sponge-paper"><div class="sponge-margin-doodles left-doodles" aria-hidden="true"><span class="bb-shell-cutout">🐚</span><span class="bb-pencil-note note-best">наши лучшие дни ↗</span><span class="bb-mini-star star-left">✦</span><span class="bb-mini-bubble bubble-left">◦</span><span class="bb-pencil-note note-look">сюда смотреть!</span></div>
     <span class="paper-date">BIKINI BOTTOM · POSTCARD NO. 124</span>
     <div class="sponge-postmark">OCEAN<br>MAIL<br>♡</div>
     <h3>Wish you were here!</h3>
@@ -1351,14 +1407,14 @@ body.world-minecraft:after{background-image:linear-gradient(180deg,#182c1b33,#18
 </div>
     <div class="ephemera ephemera-left"><span class="cutout cutout-a">🐚 BIKINI BOTTOM</span><span class="cutout cutout-b">JELLYFISHING CLUB</span><span class="tiny-stamp">✿ KRUSTY KRAB · 124</span></div>
   </div>
-  <div class="paper-right scrapbook-page sponge-paper">
+  <div class="paper-right scrapbook-page sponge-paper"><div class="sponge-margin-doodles right-doodles" aria-hidden="true"><span class="bb-mini-star star-right">✧</span><span class="bb-mini-bubble bubble-right">◦</span><span class="bb-shell-cutout shell-right">🐚</span><span class="bb-pencil-note note-jelly">медузкиии!</span><span class="bb-mini-star star-low">✦</span></div>
     <div class="margin-date">A DAY UNDER THE SEA · 01</div>
     <h3>Подводная жизнь</h3>
     <p>Ананас под водой, Сквидвард за стенкой, Патрик где-то рядом, а в «Красти Краб» опять очередь. В общем, обычный спокойный вторник.</p>
-    <div class="sponge-photo-strip"><img src="https://www.nick.com/kids-assets/nick/legacy/nick-apps-page/app/images/cover_spongebob.jpg" alt="Губка Боб и Патрик" loading="lazy"><span>best day ever · bikini bottom</span></div>
+    <div class="sponge-photo-strip"><img src="https://thumbnails.cbsig.net/CBS_Production_Entertainment_VMS/2020/05/21/1740658755942/NICKELODEON_SPONGEBOBSQUAREPANTS_196_RAW_199200_1920x1080.jpg" alt="Губка Боб, Патрик и Сэнди в Бикини Боттом" loading="lazy"><span>best day ever · bikini bottom</span></div><span class="sponge-logo-sticker" aria-label="Наклейка с логотипом Спанч Боба">SPONGEBOB<br><small>SQUAREPANTS</small></span>
     <div class="krusty-sign-prop">THE KRUSTY KRAB<small>FRESH · HOT · UNDER THE SEA</small></div><div class="krusty-ticket"><span>THE KRUSTY KRAB</span><b>ADMIT ONE</b><small>one jellyfishing day</small><strong>♡ NASYA ♡</strong></div>
     <div class="jellyfish-stamp">MEDUSE<br>POST</div>
-    <p class="handwritten-note">P.S. загляни к Патрику. он забыл, зачем звал.</p>
+    <p class="handwritten-note sponge-torn-note">P.S. загляни к Патрику. он забыл, зачем звал.</p>
     <span class="page-corner">03</span>
     <div class="ephemera ephemera-right"><span class="cutout cutout-c">PATRICK WAS HERE</span><span class="washi-scrap">✂ · · · · · · · ·</span><span class="mini-doodle">♡ ✦ ⟡</span></div>
   </div>
