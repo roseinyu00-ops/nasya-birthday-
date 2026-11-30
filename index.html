@@ -1145,6 +1145,78 @@ body.world-minecraft:after{background-image:linear-gradient(180deg,#182c1b33,#18
 .mc-heart button{cursor:pointer;image-rendering:pixelated}
 .mc-heart button.filled{background:#e8a24d!important;border-color:#80502b!important;box-shadow:inset 3px 3px #ffd17a,inset -3px -3px #9c542b!important}
 </style><style>.mc-treasure.opened .mc-lid{transform:translateY(-16px) rotate(-13deg);transform-origin:left bottom;transition:transform .35s}.mc-treasure .mc-lid{transition:transform .35s}.minecraft-chest{margin:8px auto 16px;text-align:center;font:14px 'Special Elite';color:#59472e}.mc-heart{grid-template-columns:repeat(7,22px)!important;grid-template-rows:repeat(7,22px)!important}</style><link rel="stylesheet" href="scrapbook.css?v=8f443535">
+<style id="bikini-bottom-world">
+/* BIKINI BOTTOM: a full underwater scene, not a recoloured scrapbook card */
+#diary-page-sponge{position:relative;isolation:isolate;overflow:hidden!important;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0;background:#159bc2 url("https://commons.wikimedia.org/wiki/Special:FilePath/Bikini_Bottom.png") center 43%/cover no-repeat!important;box-shadow:inset 0 0 90px #073e6877}
+#diary-page-sponge:before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background:linear-gradient(180deg,#53c8e7a6 0%,#37b9d6a8 45%,#d6c37c88 100%),radial-gradient(ellipse at 18% 12%,#fff5 0 2%,transparent 30%)}
+#diary-page-sponge .bikini-world-scene{position:absolute;inset:0;z-index:4;pointer-events:none;overflow:hidden}
+#diary-page-sponge .paper-left,#diary-page-sponge .paper-right{position:relative;z-index:2;min-width:0;margin:18px 12px 22px;padding:25px 22px 30px!important;overflow:visible!important;background:linear-gradient(145deg,#e9fbf0ed,#c9edf0e8 54%,#f7edcde8)!important;border:2px solid #fff4cf!important;border-radius:3px 12px 4px 10px;box-shadow:0 12px 24px #064a6a55,inset 0 0 0 5px #fff7e2aa!important}
+#diary-page-sponge .paper-left{transform:rotate(-.7deg);border-right:1px dashed #7aaeb0!important}
+#diary-page-sponge .paper-right{transform:rotate(.6deg)}
+#diary-page-sponge .paper-left:before,#diary-page-sponge .paper-right:before{content:"";position:absolute;inset:8px;z-index:0;pointer-events:none;border:1px dashed #76aeb0aa;border-radius:2px}
+#diary-page-sponge .paper-left>* ,#diary-page-sponge .paper-right>*{position:relative;z-index:1}
+#diary-page-sponge .paper-date,#diary-page-sponge .margin-date{color:#247c91;border-color:#70b8c0}
+#diary-page-sponge h3{font-family:'Trebuchet MS',sans-serif!important;font-weight:900!important;letter-spacing:-.04em;color:#087e9c!important;text-shadow:1px 2px #fff8,2px 3px #f7d55a!important}
+#diary-page-sponge p{color:#286c7b!important}
+#diary-page-sponge .pineapple-window{margin:20px auto 12px;max-width:340px;transform:rotate(-2deg);padding:9px 9px 26px;background:#fff8dc;border:2px solid #d6a84c;box-shadow:4px 7px 0 #8c6a37,0 12px 18px #155c6c44}
+#diary-page-sponge .pineapple-window img{display:block;width:100%;height:auto;max-height:none;object-fit:contain}
+#diary-page-sponge .pineapple-window span{display:block;margin-top:7px;text-align:center;color:#8c5c2d;font:10px 'Special Elite',serif;letter-spacing:.15em}
+#diary-page-sponge .sponge-postmark{background:#fff1a9;color:#a65c36;border:3px double #d78a43;border-radius:50%;box-shadow:2px 4px 0 #a56a3d;transform:rotate(9deg)}
+#diary-page-sponge .sea-sticker-row{display:flex;align-items:center;justify-content:space-around;margin:12px -4px;color:#ee9c3e;font:italic 15px 'Caveat',cursive}
+#diary-page-sponge .sea-sticker-row span:nth-child(2){padding:8px 14px;background:#f8d978;border:2px dashed #e5a74c;border-radius:48% 52% 44% 56%;color:#a75e37;transform:rotate(-4deg)}
+#diary-page-sponge .sponge-sea-floor{display:none}
+#diary-page-sponge .sponge-mini-note{margin:12px auto;padding:9px 15px;width:max-content;max-width:90%;background:#fff0a8;border:1px solid #dca54d;box-shadow:2px 4px 0 #a66e3b;color:#8b5b32;font:italic 16px/1.15 'Caveat',cursive;transform:rotate(3deg)}
+#diary-page-sponge .bubble{display:none}
+#diary-page-sponge .junk-collage{margin:20px 0 18px!important;padding:12px 8px 17px!important;min-height:355px!important;background:linear-gradient(180deg,#a9e7e7cc 0%,#d8f1d8dd 76%,#d6bd77ee 77%,#e8d18c 100%)!important;border:2px solid #fff4d1;border-radius:48% 42% 3px 5px/9% 8% 2px 2px;box-shadow:inset 0 0 0 5px #ffffff55,0 8px 16px #155d7040}
+#diary-page-sponge .junk-collage:before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 14% 82%,#f0a64e99 0 7%,transparent 8%),radial-gradient(ellipse at 88% 78%,#e98669aa 0 9%,transparent 10%),radial-gradient(ellipse at 50% 92%,#7dbb76aa 0 10%,transparent 11%)}
+#diary-page-sponge .junk-photo{border:5px solid #fff7d9!important;background:#fffdf1!important;box-shadow:3px 6px 0 #8d7954,0 10px 18px #164e5c66!important}
+#diary-page-sponge .junk-photo.jp-a{transform:rotate(-3deg)!important}
+#diary-page-sponge .junk-photo.jp-b{transform:rotate(4deg)!important}
+#diary-page-sponge .junk-ticket{background:repeating-linear-gradient(90deg,#ffe58c 0 8px,#f9d36b 8px 16px)!important;border:2px dashed #ad7939!important;color:#82532e!important;box-shadow:3px 5px 0 #916b3f!important}
+#diary-page-sponge .junk-note{background:#fff0a8!important;color:#80552f!important;border:1px solid #d9a64e!important;box-shadow:3px 5px 0 #987447!important}
+#diary-page-sponge .ephemera .cutout{background:#fff1b7;border:2px dashed #e3a84b;color:#8d5a32;border-radius:3px 12px 4px 9px;box-shadow:2px 3px 0 #ad8651}
+#diary-page-sponge .sponge-photo-strip{margin:17px auto 12px;padding:9px 9px 27px;max-width:310px;background:#fffdf1;border:2px solid #e5c96e;box-shadow:3px 6px 0 #a77c45;transform:rotate(2deg)}
+#diary-page-sponge .sponge-photo-strip img{display:block;width:100%;height:auto;object-fit:contain}
+#diary-page-sponge .sponge-photo-strip span{display:block;text-align:center;margin-top:7px;color:#98703a;font:italic 13px 'Caveat',cursive}
+#diary-page-sponge .krusty-sign-prop{margin:17px auto 8px;max-width:270px;padding:13px 10px;background:#d94c32;border:5px solid #f2c45c;outline:2px solid #8b3f2c;box-shadow:4px 6px 0 #75472f;color:#fff3bf;text-align:center;font:900 19px 'Trebuchet MS',sans-serif;letter-spacing:.08em;transform:rotate(-2deg)}
+#diary-page-sponge .krusty-sign-prop small{display:block;margin-top:5px;font:9px 'Special Elite',serif;letter-spacing:.12em}
+#diary-page-sponge .krusty-ticket{background:#ffdf79;border:2px dashed #a86d32;box-shadow:3px 5px 0 #9d7544;color:#87542c;transform:rotate(2deg)}
+#diary-page-sponge .jellyfish-stamp{background:#f4a8c3;color:#8b476b;border:3px double #fff1d7;border-radius:48% 52% 46% 54%;box-shadow:2px 4px 0 #975b79;transform:rotate(-8deg)}
+#diary-page-sponge .handwritten-note{color:#237c8b!important;font:italic 17px 'Caveat',cursive!important}
+#diary-page-sponge .bb-jelly{position:absolute;display:block;width:clamp(64px,10vw,116px);height:auto;object-fit:contain;filter:drop-shadow(0 8px 6px #07516b55);animation:jelly-drift 10s ease-in-out infinite}
+#diary-page-sponge .jelly-one{left:4%;top:9%;transform:rotate(-12deg);animation-delay:-2s}
+#diary-page-sponge .jelly-two{right:5%;top:31%;width:clamp(55px,8vw,94px);transform:rotate(13deg);animation-delay:-6s}
+#diary-page-sponge .jelly-three{left:47%;bottom:4%;width:clamp(50px,7vw,82px);transform:rotate(-7deg);animation-delay:-4s}
+@keyframes jelly-drift{0%,100%{translate:0 0;rotate:-5deg}50%{translate:12px -25px;rotate:7deg}}
+#diary-page-sponge .bb-bubble{position:absolute;bottom:-40px;border:2px solid #e9ffffb8;border-radius:50%;background:radial-gradient(circle at 32% 25%,#fff9 0 8%,#bff7ff44 24%,#5ed2ec22 68%,transparent 72%);box-shadow:inset 2px 2px 7px #fff9,0 0 10px #baf7ff55;animation:bb-rise 13s linear infinite}
+#diary-page-sponge .bubble-one{left:11%;width:22px;height:22px;animation-delay:-3s}
+#diary-page-sponge .bubble-two{left:29%;width:12px;height:12px;animation-delay:-9s}
+#diary-page-sponge .bubble-three{left:55%;width:30px;height:30px;animation-delay:-5s}
+#diary-page-sponge .bubble-four{left:72%;width:17px;height:17px;animation-delay:-11s}
+#diary-page-sponge .bubble-five{left:88%;width:25px;height:25px;animation-delay:-7s}
+#diary-page-sponge .bubble-six{left:43%;width:9px;height:9px;animation-delay:-1s}
+@keyframes bb-rise{from{translate:0 30px;opacity:0}12%{opacity:.85}88%{opacity:.65}to{translate:22px -110vh;opacity:0}}
+#diary-page-sponge .bb-flower{position:absolute;width:clamp(42px,6vw,76px);aspect-ratio:1;border-radius:50%;opacity:.38;background:radial-gradient(ellipse at 50% 8%,#f6e9a5 0 18%,transparent 20%),radial-gradient(ellipse at 50% 92%,#f6e9a5 0 18%,transparent 20%),radial-gradient(ellipse at 8% 50%,#f6e9a5 0 18%,transparent 20%),radial-gradient(ellipse at 92% 50%,#f6e9a5 0 18%,transparent 20%),radial-gradient(circle,#f6e9a5 0 10%,transparent 12%);filter:drop-shadow(0 3px 4px #064c6655)}
+#diary-page-sponge .flower-one{top:6%;left:35%}
+#diary-page-sponge .flower-two{top:48%;right:2%;width:48px}
+#diary-page-sponge .flower-three{bottom:7%;left:5%;width:54px}
+#diary-page-sponge .bb-seaweed{position:absolute;bottom:-10px;width:70px;height:140px;opacity:.7;background:radial-gradient(ellipse at 50% 8%,#368c63 0 20%,transparent 22%),radial-gradient(ellipse at 25% 28%,#429d70 0 18%,transparent 20%),radial-gradient(ellipse at 70% 47%,#287c60 0 20%,transparent 22%),radial-gradient(ellipse at 34% 67%,#4aa46e 0 18%,transparent 20%);filter:drop-shadow(2px 3px 2px #174c4b66)}
+#diary-page-sponge .seaweed-one{left:-10px;transform:rotate(-10deg)}
+#diary-page-sponge .seaweed-two{right:-12px;transform:rotate(13deg) scale(1.2)}
+#diary-page-sponge .book-tab.sponge-tab{position:relative;background:linear-gradient(135deg,#f7d86c,#f3a94e 55%,#e7cb72)!important;color:#784b2c!important;border:2px solid #fff1b7!important;border-radius:4px 12px 4px 12px!important;box-shadow:3px 4px 0 #9b7044,0 0 0 2px #d79a48!important;font:bold 10px 'Trebuchet MS',sans-serif!important;text-shadow:0 1px #fff7;transform:rotate(-2deg)}
+#diary-page-sponge .book-tab.sponge-tab:before{content:"";position:absolute;left:7px;top:-5px;width:22px;height:9px;background:#8cae58;border:1px solid #557c49;border-radius:70% 10% 70% 10%;transform:rotate(-23deg)}
+#diary-page-sponge .book-tab.sponge-tab.active{transform:translateX(5px) rotate(1deg)!important;background:linear-gradient(135deg,#fff0a6,#f7c44c)!important}
+@media(max-width:760px){
+ #diary-page-sponge{grid-template-columns:minmax(0,1fr);background-position:center top!important}
+ #diary-page-sponge .paper-left,#diary-page-sponge .paper-right{margin:12px 7px;padding:22px 16px 27px!important}
+ #diary-page-sponge .bb-jelly{width:66px;opacity:.86}
+ #diary-page-sponge .jelly-one{left:0;top:4%}
+ #diary-page-sponge .jelly-two{right:0;top:44%}
+ #diary-page-sponge .jelly-three{left:75%;bottom:3%}
+ #diary-page-sponge .junk-collage{min-height:330px!important}
+}
+@media(prefers-reduced-motion:reduce){#diary-page-sponge .bb-jelly,#diary-page-sponge .bb-bubble{animation:none!important}}
+</style>
 </head>
 <body>
 <div class="cover" id="cover">
@@ -1251,6 +1323,14 @@ body.world-minecraft:after{background-image:linear-gradient(180deg,#182c1b33,#18
 </article>
 
 <article class="book-spread sponge-spread" id="diary-page-sponge" role="tabpanel" hidden>
+  <div class="bikini-world-scene" aria-hidden="true">
+    <img class="bb-jelly jelly-one" src="https://www.kindpng.com/picc/m/84-846788_transparent-jellyfish-png-spongebob-jellyfish-png-png-download.png" alt="">
+    <img class="bb-jelly jelly-two" src="https://www.kindpng.com/picc/m/84-846782_clip-art-spongebob-jellyfish-png-transparent-png.png" alt="">
+    <img class="bb-jelly jelly-three" src="https://www.kindpng.com/picc/m/84-847279_jellyfish-spongebob-png-download-spongebob-moneypants-transparent-png.png" alt="">
+    <span class="bb-bubble bubble-one"></span><span class="bb-bubble bubble-two"></span><span class="bb-bubble bubble-three"></span><span class="bb-bubble bubble-four"></span><span class="bb-bubble bubble-five"></span><span class="bb-bubble bubble-six"></span>
+    <span class="bb-flower flower-one"></span><span class="bb-flower flower-two"></span><span class="bb-flower flower-three"></span>
+    <span class="bb-seaweed seaweed-one"></span><span class="bb-seaweed seaweed-two"></span>
+  </div>
   <div class="paper-left scrapbook-page sponge-paper">
     <span class="paper-date">BIKINI BOTTOM · POSTCARD NO. 124</span>
     <div class="sponge-postmark">OCEAN<br>MAIL<br>♡</div>
