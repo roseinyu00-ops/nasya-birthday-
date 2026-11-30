@@ -2440,4 +2440,61 @@ document.addEventListener('DOMContentLoaded',()=>{renderQuestion();buildPixelHea
 @media(prefers-reduced-motion:reduce){#diary-page-sponge .jelly-game-jelly{animation:none!important;transition:none!important}}
 </style>
 
+
+<style id="urgent-sponge-collage-width-fix">
+/* Emergency repair: notes and tickets must remain readable horizontal blocks. */
+#diary-page-sponge .junk-collage.jc-sponge{
+  display:flex!important;flex-direction:column!important;align-items:center!important;
+  justify-content:flex-start!important;gap:14px!important;
+  width:100%!important;max-width:100%!important;min-width:0!important;
+  height:auto!important;min-height:0!important;max-height:none!important;
+  box-sizing:border-box!important;overflow:visible!important;
+  padding:14px 12px 18px!important;
+}
+#diary-page-sponge .junk-collage.jc-sponge .junk-photo{
+  position:relative!important;inset:auto!important;display:block!important;
+  width:min(100%,400px)!important;max-width:400px!important;min-width:0!important;
+  height:auto!important;max-height:none!important;box-sizing:border-box!important;
+}
+#diary-page-sponge .junk-collage.jc-sponge .junk-photo img{
+  display:block!important;width:100%!important;max-width:100%!important;
+  height:155px!important;object-fit:cover!important;
+}
+#diary-page-sponge .junk-collage.jc-sponge .junk-note.jn-a,
+#diary-page-sponge .junk-collage.jc-sponge .junk-ticket{
+  position:relative!important;inset:auto!important;float:none!important;
+  display:block!important;flex:0 1 auto!important;
+  width:80%!important;max-width:400px!important;min-width:0!important;
+  height:auto!important;min-height:0!important;max-height:none!important;
+  box-sizing:border-box!important;margin:5px auto!important;
+  padding:14px 16px!important;
+  white-space:normal!important;overflow:visible!important;
+  overflow-wrap:break-word!important;word-wrap:break-word!important;
+  word-break:normal!important;hyphens:auto!important;
+  writing-mode:horizontal-tb!important;text-orientation:mixed!important;
+  line-height:1.45!important;text-align:center!important;
+  transform:none!important;
+}
+#diary-page-sponge .junk-collage.jc-sponge .junk-ticket b,
+#diary-page-sponge .junk-collage.jc-sponge .junk-ticket strong,
+#diary-page-sponge .junk-collage.jc-sponge .junk-ticket span{
+  display:block!important;max-width:100%!important;
+  white-space:normal!important;overflow-wrap:break-word!important;
+  word-break:normal!important;writing-mode:horizontal-tb!important;
+}
+#diary-page-sponge .junk-collage.jc-sponge .junk-note *,
+#diary-page-sponge .junk-collage.jc-sponge .junk-ticket *{
+  writing-mode:horizontal-tb!important;text-orientation:mixed!important;
+  word-wrap:break-word!important;overflow-wrap:break-word!important;
+}
+@media(max-width:600px){
+ #diary-page-sponge .junk-collage.jc-sponge .junk-note.jn-a,
+ #diary-page-sponge .junk-collage.jc-sponge .junk-ticket{
+   width:92%!important;max-width:400px!important;
+   min-width:0!important;padding:13px 14px!important;
+   height:auto!important;white-space:normal!important;
+ }
+}
+</style>
+
 </body></html>
