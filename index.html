@@ -1316,6 +1316,34 @@ body.world-minecraft:after{background-image:linear-gradient(180deg,#182c1b33,#18
 @media(prefers-reduced-motion:reduce){#diary-page-sponge .cartoon-starfish{animation:none!important}}
 </style>
 
+<style id="bikini-bottom-gentle-jellyfish">
+/* Three little jellyfish drifting through the water, independently of the paper collage. */
+#diary-page-sponge .bb-jelly{display:none!important}
+#diary-page-sponge .bb-jellyfish{position:absolute;z-index:1;width:clamp(45px,6vw,76px);height:auto;overflow:visible;filter:drop-shadow(0 5px 5px #074c7655);opacity:.94;animation:jellyfish-glide 19s ease-in-out infinite;transform-origin:50% 45%}
+#diary-page-sponge .jellyfish-a{left:17%;top:17%;animation-delay:-4s}
+#diary-page-sponge .jellyfish-b{right:13%;top:49%;width:clamp(36px,4.8vw,62px);animation-delay:-12s;animation-duration:23s}
+#diary-page-sponge .jellyfish-c{left:61%;top:7%;width:clamp(31px,4.2vw,54px);animation-delay:-17s;animation-duration:26s;opacity:.76}
+#diary-page-sponge .jelly-bell{fill:#f49bcf;fill-opacity:.86;stroke:#bd65b1;stroke-width:3;stroke-linejoin:round}
+#diary-page-sponge .jellyfish-b .jelly-bell{fill:#b9a2f3;stroke:#8871ce}
+#diary-page-sponge .jellyfish-c .jelly-bell{fill:#ffb6a6;stroke:#e58a9c}
+#diary-page-sponge .jelly-tentacle{fill:none;stroke:#f6a4d5;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;transform-box:fill-box;transform-origin:50% 0;animation:jelly-tentacle-sway 2.8s ease-in-out infinite alternate}
+#diary-page-sponge .jellyfish-b .jelly-tentacle{stroke:#c1a9f4}
+#diary-page-sponge .jellyfish-c .jelly-tentacle{stroke:#ffb5a8}
+#diary-page-sponge .jelly-tentacle.t2{animation-delay:-.8s}
+#diary-page-sponge .jelly-tentacle.t3{animation-delay:-1.4s}
+#diary-page-sponge .jelly-tentacle.t4{animation-delay:-.4s}
+#diary-page-sponge .jelly-shine{fill:none;stroke:#fff4ff;stroke-width:5;stroke-linecap:round;opacity:.9}
+#diary-page-sponge .jelly-eye{fill:#513b75}
+#diary-page-sponge .jelly-smile{fill:none;stroke:#513b75;stroke-width:2.5;stroke-linecap:round}
+@keyframes jellyfish-glide{0%,100%{translate:0 0;rotate:-4deg}25%{translate:9px -15px;rotate:2deg}55%{translate:-5px -29px;rotate:5deg}78%{translate:-12px -12px;rotate:-2deg}}
+@keyframes jelly-tentacle-sway{from{rotate:-7deg}to{rotate:8deg}}
+@media(max-width:760px){
+ #diary-page-sponge .jellyfish-a{left:2%;top:20%;width:44px}
+ #diary-page-sponge .jellyfish-b{right:2%;top:52%;width:39px}
+ #diary-page-sponge .jellyfish-c{left:78%;top:7%;width:32px}
+}
+@media(prefers-reduced-motion:reduce){#diary-page-sponge .bb-jellyfish,#diary-page-sponge .jelly-tentacle{animation:none!important}}
+</style>
 </head>
 <body>
 <div class="cover" id="cover">
@@ -1426,6 +1454,36 @@ body.world-minecraft:after{background-image:linear-gradient(180deg,#182c1b33,#18
     <img class="bb-jelly jelly-one" src="https://www.kindpng.com/picc/m/84-846788_transparent-jellyfish-png-spongebob-jellyfish-png-png-download.png" alt="">
     <img class="bb-jelly jelly-two" src="https://www.kindpng.com/picc/m/84-846782_clip-art-spongebob-jellyfish-png-transparent-png.png" alt="">
     <img class="bb-jelly jelly-three" src="https://www.kindpng.com/picc/m/84-847279_jellyfish-spongebob-png-download-spongebob-moneypants-transparent-png.png" alt="">
+    <svg class="bb-jellyfish jellyfish-a" viewBox="0 0 100 116" aria-hidden="true">
+      <path class="jelly-tentacle t1" d="M27 64 Q17 78 25 91 T22 111" />
+      <path class="jelly-tentacle t2" d="M43 67 Q36 82 45 94 T41 113" />
+      <path class="jelly-tentacle t3" d="M59 65 Q69 79 60 92 T66 111" />
+      <path class="jelly-tentacle t4" d="M73 61 Q83 76 74 89 T81 106" />
+      <path class="jelly-bell" d="M9 59 C9 22 27 5 50 5 C73 5 91 22 91 59 Q83 72 75 61 Q67 73 59 62 Q50 75 41 63 Q31 73 24 62 Q16 71 9 59Z"/>
+      <path class="jelly-shine" d="M24 39 Q31 16 49 15" />
+      <circle cx="39" cy="49" r="2.6" class="jelly-eye"/><circle cx="62" cy="49" r="2.6" class="jelly-eye"/>
+      <path class="jelly-smile" d="M43 56 Q50 63 58 56"/>
+    </svg>
+    <svg class="bb-jellyfish jellyfish-b" viewBox="0 0 100 116" aria-hidden="true">
+      <path class="jelly-tentacle t1" d="M27 64 Q17 78 25 91 T22 111" />
+      <path class="jelly-tentacle t2" d="M43 67 Q36 82 45 94 T41 113" />
+      <path class="jelly-tentacle t3" d="M59 65 Q69 79 60 92 T66 111" />
+      <path class="jelly-tentacle t4" d="M73 61 Q83 76 74 89 T81 106" />
+      <path class="jelly-bell" d="M9 59 C9 22 27 5 50 5 C73 5 91 22 91 59 Q83 72 75 61 Q67 73 59 62 Q50 75 41 63 Q31 73 24 62 Q16 71 9 59Z"/>
+      <path class="jelly-shine" d="M24 39 Q31 16 49 15" />
+      <circle cx="39" cy="49" r="2.6" class="jelly-eye"/><circle cx="62" cy="49" r="2.6" class="jelly-eye"/>
+      <path class="jelly-smile" d="M43 56 Q50 63 58 56"/>
+    </svg>
+    <svg class="bb-jellyfish jellyfish-c" viewBox="0 0 100 116" aria-hidden="true">
+      <path class="jelly-tentacle t1" d="M27 64 Q17 78 25 91 T22 111" />
+      <path class="jelly-tentacle t2" d="M43 67 Q36 82 45 94 T41 113" />
+      <path class="jelly-tentacle t3" d="M59 65 Q69 79 60 92 T66 111" />
+      <path class="jelly-tentacle t4" d="M73 61 Q83 76 74 89 T81 106" />
+      <path class="jelly-bell" d="M9 59 C9 22 27 5 50 5 C73 5 91 22 91 59 Q83 72 75 61 Q67 73 59 62 Q50 75 41 63 Q31 73 24 62 Q16 71 9 59Z"/>
+      <path class="jelly-shine" d="M24 39 Q31 16 49 15" />
+      <circle cx="39" cy="49" r="2.6" class="jelly-eye"/><circle cx="62" cy="49" r="2.6" class="jelly-eye"/>
+      <path class="jelly-smile" d="M43 56 Q50 63 58 56"/>
+    </svg>
     <span class="bb-bubble bubble-one"></span><span class="bb-bubble bubble-two"></span><span class="bb-bubble bubble-three"></span><span class="bb-bubble bubble-four"></span><span class="bb-bubble bubble-five"></span><span class="bb-bubble bubble-six"></span>
     <span class="bb-flower flower-one"></span><span class="bb-flower flower-two"></span><span class="bb-flower flower-three"></span>
     <span class="bb-seaweed seaweed-one"></span><span class="bb-seaweed seaweed-two"></span>
