@@ -111,6 +111,85 @@ nav a{transition:background .2s ease,border-color .2s ease,transform .2s ease}
 nav a.nav-active{background:#f4dfe7;border:1px solid #d9a5b7;box-shadow:inset 0 0 0 1px #fff,0 4px 12px #a76b7d14;color:#805565}
 nav a:active{transform:scale(.97)}
 @media(max-width:600px){nav{gap:6px;margin-top:16px}nav a{padding:8px 10px;font-size:10px}}
+
+/* ===== PHYSICAL JUNK JOURNAL REBUILD ===== */
+#her-world .book-spread{align-items:stretch;gap:0}
+#her-world .scrapbook-page{isolation:isolate;overflow:visible;min-height:720px;padding:27px clamp(18px,3vw,34px) 42px}
+#her-world .paper-left,#her-world .paper-right{position:relative}
+#her-world .scrapbook-page:before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:.56;background:linear-gradient(115deg,#fff8 0%,transparent 19%,#6b4d3410 48%,transparent 73%),repeating-linear-gradient(0deg,transparent 0 43px,#8b75600b 44px,#fff0 45px)}
+#her-world .scrapbook-page:after{content:"";position:absolute;inset:7px;z-index:-1;pointer-events:none;border:1px solid #8a73501c;clip-path:polygon(0 1%,98% 0,100% 99%,2% 100%)}
+#her-world .junk-collage{position:relative;height:350px;margin:28px -7px 28px;isolation:isolate;overflow:visible}
+#her-world .junk-photo{position:absolute;margin:0;padding:7px 7px 22px;background:#fffdf6;border:1px solid #e6ded0;box-shadow:2px 5px 10px #30251e38,0 1px 2px #30251e22;z-index:2}
+#her-world .junk-photo img{display:block;width:100%;height:100%;object-fit:cover;filter:saturate(.92) contrast(1.02)}
+#her-world .junk-photo figcaption{position:absolute;left:5px;right:5px;bottom:5px;text-align:center;font:8px/1.1 'Special Elite',serif;letter-spacing:.08em;color:#66594c;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#her-world .junk-photo.jp-a{left:2%;top:10px;width:58%;height:205px;transform:rotate(-4deg)}
+#her-world .junk-photo.jp-b{right:1%;top:115px;width:48%;height:174px;transform:rotate(5deg);z-index:3}
+#her-world .junk-note{position:absolute;z-index:5;padding:12px 13px 14px;width:42%;min-height:78px;font:italic 15px/1.18 'Caveat',cursive;box-shadow:2px 4px 9px #30251e30;transform:rotate(-5deg)}
+#her-world .junk-note.jn-a{left:4%;bottom:5px}
+#her-world .junk-tape{position:absolute;z-index:6;width:76px;height:21px;top:2px;left:29%;transform:rotate(-9deg);background:repeating-linear-gradient(135deg,#e7c8a9b8 0 5px,#f8e6c8b8 5px 10px);box-shadow:0 1px 3px #3c2c1f22;clip-path:polygon(3% 0,100% 5%,97% 100%,0 92%)}
+#her-world .junk-envelope{position:absolute;right:2%;bottom:3px;width:47%;padding:13px 12px 17px;background:linear-gradient(145deg,#eee3d1,#d8c7ae);border:1px solid #b6a58f;box-shadow:2px 4px 8px #2a1e1c30;transform:rotate(4deg);z-index:4}
+#her-world .junk-envelope:before{content:"";position:absolute;left:0;right:0;top:0;height:30px;background:linear-gradient(150deg,transparent 49%,#bca98e 50%,transparent 52%),linear-gradient(210deg,transparent 49%,#bca98e 50%,transparent 52%)}
+#her-world .junk-envelope b,#her-world .junk-envelope span{position:relative;display:block;font:9px 'Special Elite',serif;letter-spacing:.08em}
+#her-world .junk-envelope span{margin-top:18px;font:italic 13px 'Caveat',cursive}
+#her-world .junk-envelope i{display:block;margin-top:8px;font-style:normal;letter-spacing:8px}
+#her-world .junk-ticket{position:absolute;right:2%;bottom:4px;width:48%;padding:11px 8px;background:repeating-linear-gradient(90deg,#f9e7a9 0 5px,#f6dfa0 5px 10px);border:1px dashed #9a7842;box-shadow:2px 4px 8px #45331f30;transform:rotate(4deg);z-index:4;text-align:center;color:#76552c}
+#her-world .junk-ticket b,#her-world .junk-ticket strong,#her-world .junk-ticket span{display:block}
+#her-world .junk-ticket b{font:9px 'Special Elite',serif;letter-spacing:.1em}
+#her-world .junk-ticket strong{font: bold 17px Georgia,serif;margin:5px}
+#her-world .junk-ticket span{font:8px 'Special Elite',serif}
+#her-world .junk-postmark{position:absolute;right:4%;top:8px;width:68px;height:68px;border:3px double #247f9b;border-radius:50%;display:grid;place-content:center;text-align:center;font:9px 'Special Elite',serif;color:#247f9b;transform:rotate(13deg);z-index:5}
+#her-world .junk-document,#her-world .junk-clipping{position:absolute;right:1%;bottom:2px;width:53%;padding:13px 11px 17px;background:#eee8dd;border:1px solid #bcb1a3;box-shadow:2px 4px 8px #1b131333;transform:rotate(3deg);z-index:4;color:#39312d}
+#her-world .junk-document b,#her-world .junk-document strong,#her-world .junk-document span,#her-world .junk-clipping b,#her-world .junk-clipping strong,#her-world .junk-clipping span{display:block}
+#her-world .junk-document b,#her-world .junk-clipping b{font:8px 'Special Elite',serif;border-bottom:1px solid #998d82;padding-bottom:5px}
+#her-world .junk-document strong,#her-world .junk-clipping strong{font:bold 13px Georgia,serif;margin:7px 0}
+#her-world .junk-document span,#her-world .junk-clipping span{font:9px/1.4 'Special Elite',serif}
+#her-world .junk-red-string{position:absolute;z-index:6;left:22%;top:35%;width:68%;height:2px;background:#a52e2e;transform:rotate(17deg);box-shadow:0 1px 1px #4b171755;pointer-events:none}
+#her-world .junk-clip{position:absolute;z-index:8;left:20%;top:-4px;width:18px;height:42px;border:2px solid #a4a4a0;border-bottom:0;border-radius:12px 12px 0 0;transform:rotate(8deg);filter:drop-shadow(1px 2px 1px #3335)}
+#her-world .junk-map{position:absolute;right:2%;bottom:2px;width:49%;height:112px;padding:10px;background:repeating-linear-gradient(0deg,#e2d6b5 0 15px,#cbbd9d 16px),repeating-linear-gradient(90deg,transparent 0 15px,#b6a887 16px);border:1px solid #9f906f;box-shadow:2px 4px 7px #342a1e35;transform:rotate(4deg);z-index:4;font:9px monospace;color:#4d4a39}
+#her-world .junk-map b,#her-world .junk-map span,#her-world .junk-map i,#her-world .junk-map small{display:block;position:relative}
+#her-world .junk-map i{font-style:normal;font-size:18px;letter-spacing:3px;margin:7px 0}
+#her-world .junk-recipe{position:absolute;left:53%;bottom:1px;width:43%;padding:10px;background:#e5dcc9;border:1px dashed #8b806b;box-shadow:2px 3px 6px #3333;transform:rotate(-4deg);z-index:5;text-align:center;font:9px monospace}
+#her-world .junk-recipe b,#her-world .junk-recipe span,#her-world .junk-recipe small{display:block}
+#her-world .junk-recipe span{font-size:20px;margin:8px}
+#her-world .fabric-note{position:absolute;right:2%;top:20px;width:48%;padding:12px;background:#eee4d4;border:1px solid #c6b49e;box-shadow:2px 4px 8px #33251d30;transform:rotate(3deg);z-index:4}
+#her-world .fabric-note b,#her-world .fabric-note span{display:block;font:9px 'Special Elite',serif}
+#her-world .fabric-note i{display:inline-block;width:25px;height:38px;margin:12px 3px 8px;background:repeating-linear-gradient(45deg,#b7a1a1 0 3px,#e7d7d1 3px 6px);border:1px solid #9c8a7c}
+#her-world .pony-stamp{position:absolute;right:4%;top:12px;width:72px;height:72px;border:3px double #a17bb3;border-radius:50%;display:grid;place-content:center;text-align:center;font:9px Georgia,serif;color:#8e6a9c;transform:rotate(12deg);z-index:6}
+#her-world .jc-coraline .junk-photo.jp-a{width:55%;height:200px;left:1%;top:8px}
+#her-world .jc-coraline .junk-photo.jp-b{width:45%;height:170px;right:0;top:130px}
+#her-world .jc-coraline .junk-note{background:#e7d8d8;color:#55424b;border-left:3px solid #8e6679}
+#her-world .jc-coraline .junk-envelope{background:linear-gradient(145deg,#e7d9d0,#c8b9b5);color:#51424a}
+#her-world .jc-sponge .junk-photo.jp-a{width:62%;height:190px}
+#her-world .jc-sponge .junk-photo.jp-b{width:47%;height:160px;top:150px}
+#her-world .jc-sponge .junk-note{background:#fff0b9;color:#805c2c}
+#her-world .jc-pony .junk-photo.jp-a{width:55%;height:185px;left:1%;top:12px}
+#her-world .jc-pony .junk-photo.jp-b{width:49%;height:160px;top:150px}
+#her-world .jc-pony .junk-note{background:#f4e5f4;color:#765b8b}
+#her-world .jc-pony .junk-ticket{background:repeating-linear-gradient(90deg,#eee0fa 0 5px,#f7eaf7 5px 10px);color:#775c8e}
+#her-world .jc-stranger .junk-photo.jp-a{width:57%;height:190px;filter:grayscale(.25)}
+#her-world .jc-stranger .junk-photo.jp-b{width:45%;height:155px;top:145px;filter:grayscale(.4)}
+#her-world .jc-stranger .junk-note{background:#e7dfd4;color:#803638;border-left:2px solid #9a3135}
+#her-world .jc-minecraft .junk-photo.jp-a{width:59%;height:190px}
+#her-world .jc-minecraft .junk-photo.jp-b{width:45%;height:158px;top:145px}
+#her-world .jc-minecraft .junk-note{background:#e3dfc8;color:#4c653e}
+#her-world .jc-gravity .junk-photo.jp-a{width:58%;height:185px}
+#her-world .jc-gravity .junk-photo.jp-b{width:45%;height:160px;top:145px}
+#her-world .jc-gravity .junk-note{background:#e8dfc8;color:#704a38;border-left:2px solid #a23b31}
+#her-world .jc-atelier .junk-photo.jp-a{width:56%;height:190px;left:0;top:5px}
+#her-world .jc-atelier .junk-note{background:#e9ddcc;color:#765d4b}
+@media(max-width:760px){
+ #her-world .book-spread{grid-template-columns:minmax(0,1fr);gap:0}
+ #her-world .scrapbook-page{min-height:0;padding:23px 19px 34px}
+ #her-world .paper-left{border-right:0;border-bottom:1px dashed #bda99a}
+ #her-world .junk-collage{height:330px;margin:22px -2px 24px}
+ #her-world .junk-photo.jp-a{width:61%;height:178px}
+ #her-world .junk-photo.jp-b{width:48%;height:148px;top:128px}
+ #her-world .junk-note{font-size:14px;width:43%;min-height:68px;padding:10px}
+ #her-world .junk-ticket,#her-world .junk-document,#her-world .junk-clipping,#her-world .junk-map{width:48%}
+ #her-world .junk-postmark{width:58px;height:58px;font-size:8px}
+ #her-world .junk-red-string{left:14%;width:80%}
+}
+
 </style>
 <link rel="stylesheet" href="diary.css?v=20261130-2">
 <style>
@@ -1074,6 +1153,13 @@ body.world-minecraft:after{background-image:linear-gradient(180deg,#182c1b33,#18
     </div>
     <div class="coral-caption">A LITTLE DOOR · A VERY BIG MISTAKE</div>
     <div class="coral-bottom-row"><span class="coral-eye">●</span><span class="coral-eye">●</span><span class="handwritten-note">не соглашайся на пуговицы вместо глаз.</span></div><div class="coral-button-cluster" aria-label="Пуговицы"><i></i><i></i><i></i><i></i></div><div class="coral-stitch-line"></div>
+    <div class="junk-collage jc-coraline" aria-label="Коллаж улик из Другого мира">
+  <figure class="junk-photo jp-a"><img src="https://assets.st-note.com/production/uploads/images/159313595/rectangle_large_type_2_20dfb0e233389a2556f340bd777f1ac4.jpeg?width=1280" alt="Коралина открывает потайную дверцу"><figcaption>FOUND BEHIND THE WALL · 02:13</figcaption></figure>
+  <figure class="junk-photo jp-b"><img src="https://img.quizur.com/f/img5defb4f29c4791.49350196.jpg?lastEdited=1575990519" alt="Розовый дворец ночью"><figcaption>PINK PALACE / RAINY NIGHT</figcaption></figure>
+  <div class="junk-note jn-a">НЕ ОТКРЫВАЙ<br>если услышишь<br>как тебя зовут.</div>
+  <div class="junk-envelope"><b>✉ TO CORALINE</b><span>записка была зашита в подкладку</span><i>● ● ●</i></div>
+  <div class="junk-tape jt-a"></div><div class="junk-thread"></div>
+</div>
     <div class="ephemera ephemera-left"><span class="cutout cutout-a">🗝 THE OTHER MOTHER</span><span class="cutout cutout-b">✦ BUTTON EYES ✦</span><span class="tiny-stamp">⟡ pink palace · 00:03</span></div>
   </div>
   <div class="paper-right scrapbook-page coraline-paper">
@@ -1102,6 +1188,13 @@ body.world-minecraft:after{background-image:linear-gradient(180deg,#182c1b33,#18
     <div class="sea-sticker-row"><span>✦</span><span>морская звезда</span><span>✦</span></div><div class="sponge-sea-floor"><span class="sponge-coral"></span><span class="sponge-coral c2"></span><span class="sponge-shell">🐚</span><span class="sponge-jelly">♆</span></div>
     <div class="sponge-mini-note">«Я готова!!!»<br>— «и я тоже»</div>
     <div class="bubble b1">POP!</div><div class="bubble b2">♡</div>
+    <div class="junk-collage jc-sponge" aria-label="Сувениры из подводного путешествия">
+  <figure class="junk-photo jp-a"><img src="https://images.igdb.com/igdb/image/upload/t_1080p_2x/scypc9.webp" alt="Улица Бикини Боттом"><figcaption>BIKINI BOTTOM · MAIN STREET</figcaption></figure>
+  <figure class="junk-photo jp-b"><img src="https://images.squarespace-cdn.com/content/v1/51b3dc8ee4b051b96ceb10de/9fb36d72-1096-4dd8-9818-9c96f31229a4/nickelodeon-renews-spongebob-squarepants-for-season-15.jpg" alt="Внутри Красти Краба"><figcaption>LUNCH AT THE KRUSTY KRAB</figcaption></figure>
+  <div class="junk-ticket"><b>BIKINI BOTTOM TRANSIT</b><strong>№ 00428</strong><span>ONE WAY · JELLYFISH FIELDS</span></div>
+  <div class="junk-note jn-a">Патрик опять<br>потерялся. Уже<br>в третий раз.</div>
+  <div class="junk-tape jt-a"></div><div class="junk-postmark">POSTED<br>UNDER<br>THE SEA</div>
+</div>
     <div class="ephemera ephemera-left"><span class="cutout cutout-a">🐚 BIKINI BOTTOM</span><span class="cutout cutout-b">JELLYFISHING CLUB</span><span class="tiny-stamp">✿ KRUSTY KRAB · 124</span></div>
   </div>
   <div class="paper-right scrapbook-page sponge-paper">
@@ -1126,6 +1219,13 @@ body.world-minecraft:after{background-image:linear-gradient(180deg,#182c1b33,#18
     <div class="pony-clouds">☁　✦　☁　✦　☁</div><div class="pony-garland"><span>☁</span><span>✦</span><span>☁</span><span>✧</span><span>☁</span></div><div class="pony-rosette"></div>
     <div class="pony-note">somewhere over the rainbow...</div>
     <div class="pony-cutie">♡ 友情 ♡</div>
+    <div class="junk-collage jc-pony" aria-label="Открытки и памятные вещи из Эквестрии">
+  <figure class="junk-photo jp-a"><img src="https://i.pinimg.com/originals/2f/00/9b/2f009bf098d7ea29c44c79430b024d52.png" alt="Замок Кантерлота"><figcaption>CANTERLOT · ROYAL DAY</figcaption></figure>
+  <figure class="junk-photo jp-b"><img src="https://cdn.iview.abc.net.au/thumbs/720/mp/MP2528H123C00GN1_6875945858844_3600.jpg" alt="Путешествие по Эквестрии"><figcaption>POSTCARD FROM PONYVILLE</figcaption></figure>
+  <div class="junk-note jn-a">Dear Princess Celestia,<br>сегодня я снова<br>поняла кое-что<br>о дружбе...</div>
+  <div class="junk-ticket"><b>GRAND GALLOPING GALA</b><strong>ADMIT ONE</strong><span>CANterlot · 8 PM</span></div>
+  <div class="junk-tape jt-a"></div><div class="pony-stamp">✦<br>FRIENDSHIP<br>POST</div>
+</div>
     <div class="ephemera ephemera-left"><span class="cutout cutout-a">🌈 FRIENDSHIP IS MAGIC</span><span class="cutout cutout-b">♡ ELEMENT OF LAUGHTER</span><span class="tiny-stamp">✧ EQUESTRIA POST</span></div>
   </div>
   <div class="paper-right scrapbook-page pony-paper">
@@ -1152,6 +1252,13 @@ body.world-minecraft:after{background-image:linear-gradient(180deg,#182c1b33,#18
     <div class="gravity-tape">PROPERTY OF DIPPER PINES</div>
     <div class="cipher-paper">8-5-12-16<br>13-5<br>16-12-5-1-19-5</div>
     <div class="handwritten-note">не доверяй гномам.</div>
+    <div class="junk-collage jc-gravity" aria-label="Фотографии и улики из Гравити Фолз">
+  <figure class="junk-photo jp-a"><img src="https://imgix.ranker.com/list_img_v2/17675/3157675/original/3157675?dpr=1&fit=crop&fm=pjpg&h=630&q=80&w=1200" alt="Диппер и Мэйбл изучают дневник"><figcaption>PINES TWINS · EVIDENCE 02</figcaption></figure>
+  <figure class="junk-photo jp-b"><img src="https://cdn.moviepilot.de/files/abe176cf385d4548d45f4bda990c4de653eb5f777ad5f7cb790e4b74e08a/limit/4096/2712/2.jpg" alt="Лес рядом с Хижиной Чудес"><figcaption>WOODS NEAR THE MYSTERY SHACK</figcaption></figure>
+  <div class="junk-clipping"><b>THE GRAVITY FALLS GAZETTE</b><strong>STRANGE LIGHTS OVER THE FOREST</strong><span>Residents report another unexplained event...</span></div>
+  <div class="junk-note jn-a">ЗАПОМНИ:<br>если видишь<br>треугольник —<br>НЕ СМОТРИ.</div>
+  <div class="junk-red-string"></div><div class="junk-clip"></div>
+</div>
     <div class="ephemera ephemera-left"><span class="cutout cutout-a">⚠ MYSTERY FILE</span><span class="cutout cutout-b">☻ TRUST NO GNOME</span><span class="tiny-stamp">PINES FAMILY ARCHIVE</span></div>
   </div>
   <div class="paper-right scrapbook-page gravity-paper">
@@ -1180,6 +1287,13 @@ body.world-minecraft:after{background-image:linear-gradient(180deg,#182c1b33,#18
     </div>
     <div class="stranger-vines"></div><div class="stranger-filmstrip"><i>HAWKINS</i><i>1983</i><i>RUN</i><i>DON'T LOOK BACK</i></div>
     <div class="handwritten-note">right side up? not for long.</div>
+    <div class="junk-collage jc-stranger" aria-label="Фотографии и документы дела Хокинса">
+  <figure class="junk-photo jp-a"><img src="https://avatars.mds.yandex.net/get-kinopoisk-image/1900788/75638b64-168d-4c3d-86ad-8e1e3b0799b0/1920x" alt="Стена с буквами и гирляндой"><figcaption>BYERS HOUSE · PHOTO 01</figcaption></figure>
+  <figure class="junk-photo jp-b"><img src="https://i0.wp.com/blog.son-video.com/wp-content/uploads/2022/07/Stranger-Things-maison-Byers.jpg?ssl=1&w=1280" alt="Дом Байерсов"><figcaption>LOCATION CONFIRMED</figcaption></figure>
+  <div class="junk-document"><b>HAWKINS POST · 1983</b><strong>LOCAL BOY MISSING</strong><span>POLICE ASK RESIDENTS TO STAY INSIDE AFTER DARK</span></div>
+  <div class="junk-note jn-a">если лампочки<br>мигают — это<br>не перебои с сетью.</div>
+  <div class="junk-red-string"></div><div class="junk-clip"></div>
+</div>
     <div class="ephemera ephemera-left"><span class="cutout cutout-a">☢ HAWKINS LAB</span><span class="cutout cutout-b">✦ FRIENDS DON'T LIE</span><span class="tiny-stamp">SIDE A · 1983</span></div>
   </div>
   <div class="paper-right scrapbook-page stranger-paper">
@@ -1207,6 +1321,13 @@ body.world-minecraft:after{background-image:linear-gradient(180deg,#182c1b33,#18
     <div class="mc-map"><span>🌲</span><span>▧</span><span>🌳</span><span>▧</span><span>🏠</span><span>▧</span><span>💎</span><span>🌲</span><span>▧</span></div>
     <div class="mc-sticker">ACHIEVEMENT<br>UNLOCKED</div>
     <p class="handwritten-note">наш мир, наши правила.</p>
+    <div class="junk-collage jc-minecraft" aria-label="Полевые записи путешественника Minecraft">
+  <figure class="junk-photo jp-a"><img src="https://media.forgecdn.net/attachments/469/790/2022-04-05_19.png" alt="Река и горы в мире Minecraft"><figcaption>BIOME 01 · OVERWORLD</figcaption></figure>
+  <figure class="junk-photo jp-b"><img src="https://i.blogs.es/187297/qgjxowfabxj6qkpjorb7lb1i/840_560.jpeg" alt="Пейзаж Minecraft"><figcaption>FIRST BASE · DAY 001</figcaption></figure>
+  <div class="junk-map"><b>MAP / SEED 640</b><span>✚ spawn</span><i>▧ ▧ ▨ ▧ ▧</i><small>X 0640 · Z 019</small></div>
+  <div class="junk-note jn-a">нашла уголь.<br>потеряла дом.<br>снова ночь.</div>
+  <div class="junk-recipe"><b>CRAFTING NOTES</b><span>▦ + ▦ → ▣</span><small>не забыть факелы</small></div>
+</div>
     <div class="ephemera ephemera-left"><span class="cutout cutout-a">▣ WORLD 19</span><span class="cutout cutout-b">♥ RARE DROP</span><span class="tiny-stamp">CRAFTED WITH LOVE</span></div>
   </div>
   <div class="paper-right scrapbook-page minecraft-paper">
@@ -1232,6 +1353,12 @@ body.world-minecraft:after{background-image:linear-gradient(180deg,#182c1b33,#18
     <div class="fabric-swatches"><i></i><i></i><i></i><i></i><i></i></div>
     <div class="atelier-tools"><span>✂ ножницы</span><span>◉ нитки</span><span>✎ карандаш</span><span>⌁ кружево</span></div>
     <div class="handwritten-note">made slowly, made by hand.</div>
+    <div class="junk-collage jc-atelier" aria-label="Лоскутки и заметки из мастерской">
+  <figure class="junk-photo jp-a"><img src="https://sewist.studio/assets/feature-stash-planner-DQh0pYMZ.jpg" alt="Планер для шитья"><figcaption>IDEAS IN PROGRESS</figcaption></figure>
+  <div class="fabric-note"><b>FABRIC LIBRARY</b><i></i><i></i><i></i><i></i><span>linen · cotton · lace</span></div>
+  <div class="junk-note jn-a">сначала эскиз,<br>потом ткань,<br>потом магия.</div>
+  <div class="junk-ticket"><b>MADE BY HAND</b><strong>ONE OF ONE</strong><span>atelier / 2026</span></div>
+</div>
     <div class="ephemera ephemera-left"><span class="cutout cutout-a">✂ LITTLE ATELIER</span><span class="cutout cutout-b">♡ MADE BY HAND</span><span class="tiny-stamp">FABRIC · THREAD · IDEAS</span></div>
   </div>
   <div class="paper-right scrapbook-page atelier-paper">
