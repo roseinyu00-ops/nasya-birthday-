@@ -1614,6 +1614,7 @@ body.world-minecraft:after{background-image:linear-gradient(180deg,#182c1b33,#18
       <path class="jelly-smile" d="M43 56 Q50 63 58 56"/>
     </svg>
     <span class="bb-bubble bubble-one"></span><span class="bb-bubble bubble-two"></span><span class="bb-bubble bubble-three"></span><span class="bb-bubble bubble-four"></span><span class="bb-bubble bubble-five"></span><span class="bb-bubble bubble-six"></span>
+    <span class="bb-bubble bubble-seven"></span><span class="bb-bubble bubble-eight"></span><span class="bb-bubble bubble-nine"></span><span class="bb-bubble bubble-ten"></span><span class="bb-bubble bubble-eleven"></span><span class="bb-bubble bubble-twelve"></span>
     <span class="bb-flower flower-one"></span><span class="bb-flower flower-two"></span><span class="bb-flower flower-three"></span>
     <span class="bb-seaweed seaweed-one"></span><span class="bb-seaweed seaweed-two"></span>
     <svg class="bb-cartoon-art" viewBox="0 0 1000 620" preserveAspectRatio="none" aria-hidden="true">
@@ -2057,4 +2058,53 @@ function buildPixelHeart(){
 
 document.addEventListener('DOMContentLoaded',()=>{renderQuestion();buildPixelHeart();});
 </script>
+
+<style id="bikini-bottom-atmosphere-polish">
+/* SpongeBob-like lettering: chunky cartoon display for titles, rounded readable lettering everywhere else. */
+#diary-page-sponge,#diary-page-sponge *{font-family:'Fredoka','Trebuchet MS',sans-serif!important;font-style:normal!important}
+#diary-page-sponge h1,#diary-page-sponge h2,#diary-page-sponge h3,#diary-page-sponge h4,#diary-page-sponge .sponge-logo-sticker{
+  font-family:'Blob Spongey Lowercase','Fredoka',sans-serif!important;font-weight:400!important;text-transform:lowercase!important;
+  letter-spacing:.015em!important;line-height:1.12!important;color:#087da0!important;
+  -webkit-text-stroke:.65px #fff2bd;paint-order:stroke fill;text-shadow:2px 3px 0 #f7cf61,4px 5px 0 #075878!important
+}
+#diary-page-sponge h3{font-size:clamp(25px,3.1vw,35px)!important}
+#diary-page-sponge p,#diary-page-sponge li,#diary-page-sponge small,#diary-page-sponge .paper-left p,#diary-page-sponge .paper-right p,
+#diary-page-sponge .handwritten-note,#diary-page-sponge .sponge-mini-note,#diary-page-sponge .bb-pencil-note,
+#diary-page-sponge .junk-note,#diary-page-sponge .cutout{
+  font-family:'Fredoka','Trebuchet MS',sans-serif!important;font-style:normal!important;font-weight:500!important;letter-spacing:.005em!important
+}
+#diary-page-sponge .paper-left p,#diary-page-sponge .paper-right p{font-size:14px!important;line-height:1.62!important}
+#diary-page-sponge .krusty-sign-prop,#diary-page-sponge .krusty-sign-prop *,#diary-page-sponge .krusty-ticket,#diary-page-sponge .krusty-ticket *,
+#diary-page-sponge .junk-ticket,#diary-page-sponge .junk-ticket *,#diary-page-sponge .junk-photo figcaption,
+#diary-page-sponge .paper-date,#diary-page-sponge .margin-date,#diary-page-sponge .sea-sticker-row,
+#diary-page-sponge button,#diary-page-sponge .scrap-interaction{
+  font-family:'Fredoka','Trebuchet MS',sans-serif!important;font-weight:700!important;letter-spacing:.035em!important
+}
+#diary-page-sponge .handwritten-note,#diary-page-sponge .sponge-mini-note,#diary-page-sponge .bb-pencil-note{font-weight:600!important;text-shadow:0 1px #fff8!important}
+/* Keep the scenery behind the scrapbook while floating jellyfish and bubbles sit in the foreground. */
+#diary-page-sponge .bikini-world-scene{display:contents!important;position:static!important;overflow:visible!important}
+#diary-page-sponge .bb-cartoon-art{z-index:0!important;opacity:.48!important}
+#diary-page-sponge .bb-flower,#diary-page-sponge .bb-seaweed{z-index:1!important}
+#diary-page-sponge .bb-bubble{z-index:7!important;width:clamp(12px,2vw,27px);height:clamp(12px,2vw,27px);border-width:2px!important;opacity:.88}
+#diary-page-sponge .bb-jellyfish{z-index:9!important;width:clamp(78px,9vw,112px)!important;opacity:1!important;filter:drop-shadow(0 5px 0 #07547a55) drop-shadow(0 8px 7px #063e6655)!important}
+#diary-page-sponge .jellyfish-a{left:2%!important;top:18%!important}
+#diary-page-sponge .jellyfish-b{right:2%!important;top:56%!important;width:clamp(70px,8vw,96px)!important}
+#diary-page-sponge .jellyfish-c{left:76%!important;top:5%!important;width:clamp(58px,7vw,82px)!important}
+#diary-page-sponge .bubble-seven{left:5%;width:13px;height:13px;animation-delay:-4s}
+#diary-page-sponge .bubble-eight{left:20%;width:34px;height:34px;animation-delay:-8s;animation-duration:17s}
+#diary-page-sponge .bubble-nine{left:39%;width:16px;height:16px;animation-delay:-12s;animation-duration:11s}
+#diary-page-sponge .bubble-ten{left:64%;width:39px;height:39px;animation-delay:-6s;animation-duration:18s}
+#diary-page-sponge .bubble-eleven{left:81%;width:11px;height:11px;animation-delay:-10s;animation-duration:12s}
+#diary-page-sponge .bubble-twelve{left:94%;width:29px;height:29px;animation-delay:-2s;animation-duration:16s}
+@media(max-width:760px){
+  #diary-page-sponge .bb-cartoon-art{opacity:.32!important}
+  #diary-page-sponge .bb-jellyfish{width:68px!important}
+  #diary-page-sponge .jellyfish-a{left:0!important;top:17%!important}
+  #diary-page-sponge .jellyfish-b{right:0!important;top:57%!important;width:61px!important}
+  #diary-page-sponge .jellyfish-c{left:79%!important;top:3%!important;width:52px!important}
+  #diary-page-sponge .bb-bubble{width:15px;height:15px}
+}
+@media(prefers-reduced-motion:reduce){#diary-page-sponge .bb-bubble{animation:none!important}}
+</style>
+
 </body></html>
