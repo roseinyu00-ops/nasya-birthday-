@@ -1273,6 +1273,49 @@ body.world-minecraft:after{background-image:linear-gradient(180deg,#182c1b33,#18
 }
 </style>
 
+ 
+<style id="bikini-bottom-cartoon-world">
+/* Hand-inked Bikini Bottom: thick outlines, soft irregular shapes and ocean-coloured shadows. */
+#diary-page-sponge{background-color:#1b9fc3!important;background-image:radial-gradient(ellipse at 20% 15%,#70d8e8 0 10%,transparent 36%),radial-gradient(ellipse at 82% 28%,#36b7d1 0 14%,transparent 40%),linear-gradient(180deg,#36b9d5 0%,#168db7 67%,#dfc27b 67%,#f0d18a 100%)!important;box-shadow:inset 0 0 0 7px #0c7096,inset 0 0 0 11px #78d5dc,inset 0 0 60px #064d7888!important}
+#diary-page-sponge:after{content:"";position:absolute;inset:0;pointer-events:none;z-index:0;opacity:.34;background-image:radial-gradient(ellipse at 15% 20%,#fff 0 2px,transparent 3px),radial-gradient(ellipse at 70% 46%,#e8ffff 0 1px,transparent 2px);background-size:57px 61px,39px 43px}
+#diary-page-sponge .bikini-world-scene{z-index:3!important;overflow:hidden;pointer-events:none}
+#diary-page-sponge .bb-cartoon-art{position:absolute;inset:0;width:100%;height:100%;overflow:visible;filter:drop-shadow(0 5px 4px #07537b66);opacity:.96}
+#diary-page-sponge .cartoon-bubbles circle{stroke-width:3}
+#diary-page-sponge .cartoon-starfish{transform-origin:870px 390px;animation:starfish-wiggle 7s ease-in-out infinite}
+@keyframes starfish-wiggle{0%,100%{rotate:5deg}50%{rotate:-6deg}}
+#diary-page-sponge .cartoon-seaweed{filter:drop-shadow(3px 4px 1px #075a5a77)}
+/* Keep artwork behind the paper objects, but visible around the page edges. */
+#diary-page-sponge .paper-left,#diary-page-sponge .paper-right{z-index:4!important;border:3px solid #176f91!important;border-radius:22px 15px 24px 18px!important;box-shadow:0 10px 0 #07547a,0 16px 24px #064d7a99,inset 0 0 0 4px #fff5cf,inset 0 0 18px #70c7c944!important;background-color:#f8edc8!important;background-image:radial-gradient(ellipse at 12% 9%,#fff9d7 0 3%,transparent 28%),repeating-linear-gradient(0deg,#d4b36a18 0 2px,transparent 2px 7px)!important}
+#diary-page-sponge .paper-left:before,#diary-page-sponge .paper-right:before{inset:7px!important;border:2px dashed #d59b50!important;border-radius:16px!important}
+#diary-page-sponge h3{font-family:'Trebuchet MS',sans-serif!important;font-weight:1000!important;letter-spacing:-.055em!important;color:#087ea0!important;-webkit-text-stroke:.7px #fff3c5;text-shadow:2px 3px 0 #f5c75a,4px 5px 0 #075f85!important;transform:rotate(-1.5deg)}
+/* Polaroids become drawn cartoon snapshots rather than sterile white rectangles. */
+#diary-page-sponge .junk-photo,#diary-page-sponge .sponge-photo-strip{border:4px solid #176b8a!important;border-radius:13px 17px 12px 16px!important;background:#fff4c9!important;box-shadow:0 5px 0 #0a5479,0 9px 14px #07527b88,inset 0 0 0 3px #f8dda0!important;outline:2px solid #f8e5a9!important}
+#diary-page-sponge .junk-photo img,#diary-page-sponge .sponge-photo-strip img{border-radius:7px 10px 6px 8px;outline:2px solid #e1b75c;outline-offset:-2px}
+#diary-page-sponge .junk-photo figcaption{font-family:'Trebuchet MS',sans-serif!important;font-weight:800!important;color:#176b83!important;letter-spacing:.04em}
+#diary-page-sponge .junk-photo.jp-a{transform:rotate(-3deg)!important}
+#diary-page-sponge .junk-photo.jp-b{transform:rotate(4deg)!important}
+/* Buttons and keepsakes are shaped like signs and beach finds. */
+#diary-page-sponge .krusty-sign-prop{border:4px solid #783e2c!important;border-radius:19px 12px 21px 13px!important;background:linear-gradient(180deg,#f05b3e,#c83d2e)!important;box-shadow:0 5px 0 #7d3d2c,0 9px 12px #07547b88,inset 0 0 0 3px #ffc95e!important;text-shadow:1px 2px #8a3528}
+#diary-page-sponge .krusty-ticket{border:3px solid #98612d!important;border-radius:15px 8px 17px 10px!important;background:repeating-linear-gradient(0deg,#ffe99b 0 8px,#f8d77c 8px 16px)!important;box-shadow:0 5px 0 #895a35,0 8px 12px #07547b88,inset 0 0 0 3px #fff1bb!important}
+#diary-page-sponge .sponge-logo-sticker{border:3px solid #176b8a!important;border-radius:10px 16px 9px 15px!important;outline:2px solid #ffdf58!important;box-shadow:0 4px 0 #07547b,0 7px 10px #07547b88!important}
+#diary-page-sponge .sponge-torn-note{border:2px solid #b98543!important;border-radius:8px 13px 7px 11px!important;box-shadow:0 5px 0 #93613b,0 8px 12px #07547b77!important;background:linear-gradient(135deg,#fff3bd,#f3d98d)!important}
+#diary-page-sponge .sponge-postmark,#diary-page-sponge .jellyfish-stamp{border:3px solid #176d8c!important;border-radius:45% 55% 49% 51%!important;box-shadow:0 4px 0 #07547b,0 7px 10px #07547b77!important}
+#diary-page-sponge .sea-sticker-row span:nth-child(2){border:3px solid #a45b3e!important;border-radius:47% 53% 44% 56%!important;box-shadow:0 4px 0 #824a36,0 7px 10px #07547b66!important;background:linear-gradient(145deg,#ffcf72,#f39b59)!important;color:#fff6c8!important;font-weight:900}
+#diary-page-sponge .sponge-mini-note{border:2px solid #986b38!important;border-radius:12px 8px 13px 9px!important;box-shadow:0 4px 0 #8d6037,0 7px 10px #07547b66!important}
+#diary-page-sponge .scrap-interaction,#diary-page-sponge button{border:3px solid #175f7b!important;border-radius:13px 8px 15px 10px!important;background:linear-gradient(180deg,#f6d46e,#e9a948)!important;color:#71432e!important;box-shadow:0 4px 0 #0b5477,0 7px 10px #07547b66!important;text-shadow:0 1px #fff6}
+#diary-page-sponge .book-tab.sponge-tab{border:3px solid #175f7b!important;border-radius:11px 16px 9px 15px!important;box-shadow:0 4px 0 #0b5477,0 7px 10px #07547b77!important}
+#diary-page-sponge .bb-shell-cutout{background:linear-gradient(145deg,#fff2c9,#e5b77b)!important;border:2px solid #9c6c43!important;filter:drop-shadow(2px 4px 2px #07547b77)!important}
+#diary-page-sponge .bb-pencil-note{color:#08728e!important;font-weight:700!important;text-shadow:1px 1px #fff3b7,2px 3px 0 #fff7!important}
+#diary-page-sponge .bb-mini-star{color:#ffc44f!important;-webkit-text-stroke:1px #9c583e;filter:drop-shadow(2px 3px 0 #07547b77)!important}
+#diary-page-sponge .bb-mini-bubble{border:2px solid #efffff!important;background:radial-gradient(circle at 27% 22%,#fff 0 12%,#d6fbff 20%,#63d3e8 65%,#2b9dc4 100%)!important;box-shadow:inset 2px 2px 4px #fff,0 4px 0 #07547b66!important}
+@media(max-width:760px){
+ #diary-page-sponge .bikini-world-scene{z-index:2!important}
+ #diary-page-sponge .bb-cartoon-art{opacity:.72}
+ #diary-page-sponge .paper-left,#diary-page-sponge .paper-right{border-radius:17px 12px 18px 13px!important}
+}
+@media(prefers-reduced-motion:reduce){#diary-page-sponge .cartoon-starfish{animation:none!important}}
+</style>
+
 </head>
 <body>
 <div class="cover" id="cover">
@@ -1386,6 +1429,29 @@ body.world-minecraft:after{background-image:linear-gradient(180deg,#182c1b33,#18
     <span class="bb-bubble bubble-one"></span><span class="bb-bubble bubble-two"></span><span class="bb-bubble bubble-three"></span><span class="bb-bubble bubble-four"></span><span class="bb-bubble bubble-five"></span><span class="bb-bubble bubble-six"></span>
     <span class="bb-flower flower-one"></span><span class="bb-flower flower-two"></span><span class="bb-flower flower-three"></span>
     <span class="bb-seaweed seaweed-one"></span><span class="bb-seaweed seaweed-two"></span>
+    <svg class="bb-cartoon-art" viewBox="0 0 1000 620" preserveAspectRatio="none" aria-hidden="true">
+      <defs>
+        <linearGradient id="starPaint" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffcf78"/><stop offset="1" stop-color="#ed8b4f"/></linearGradient>
+        <radialGradient id="bubblePaint" cx="28%" cy="22%"><stop stop-color="#fff" stop-opacity=".95"/><stop offset=".25" stop-color="#d9fbff" stop-opacity=".8"/><stop offset=".7" stop-color="#5bd5ee" stop-opacity=".2"/><stop offset="1" stop-color="#fff" stop-opacity=".08"/></radialGradient>
+      </defs>
+      <g class="cartoon-bubbles" fill="url(#bubblePaint)" stroke="#eaffff" stroke-width="3">
+        <circle cx="82" cy="120" r="22"/><circle cx="124" cy="80" r="10"/><circle cx="902" cy="165" r="27"/><circle cx="940" cy="115" r="12"/><circle cx="820" cy="510" r="17"/><circle cx="170" cy="500" r="13"/>
+      </g>
+      <g fill="none" stroke="#fff" stroke-linecap="round" stroke-width="5" opacity=".9">
+        <path d="M73 111q-8 5-8 13M895 153q-10 7-9 16M814 504q-6 4-5 9"/>
+      </g>
+      <g class="cartoon-starfish" transform="translate(870 390) rotate(12)">
+        <path d="M0-66 Q14-30 31-28 Q67-39 57-17 Q49-2 29 4 Q42 38 24 44 Q8 49 0 19 Q-22 55-38 39 Q-49 26-24 0 Q-62-2-58-23 Q-55-39-24-28Z" fill="url(#starPaint)" stroke="#9c583e" stroke-width="7" stroke-linejoin="round"/>
+        <path d="M-18-10q6-7 12 0M12-10q6-7 12 0" fill="none" stroke="#573d39" stroke-width="5" stroke-linecap="round"/>
+        <ellipse cx="-12" cy="2" rx="4" ry="6" fill="#fff"/><ellipse cx="18" cy="2" rx="4" ry="6" fill="#fff"/>
+        <path d="M-8 17q10 11 21-1" fill="none" stroke="#573d39" stroke-width="4" stroke-linecap="round"/>
+        <circle cx="-27" cy="8" r="5" fill="#e87870" opacity=".75"/><circle cx="32" cy="8" r="5" fill="#e87870" opacity=".75"/>
+      </g>
+      <g class="cartoon-seaweed" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M28 620Q4 540 35 490Q58 450 31 408M28 526Q-1 499 8 470M34 475Q71 451 62 418" stroke="#2d9b72" stroke-width="19"/>
+        <path d="M972 620Q1002 540 966 485Q943 450 974 405M972 530Q1002 500 990 468M968 476Q930 451 941 416" stroke="#278c6d" stroke-width="20"/>
+      </g>
+    </svg>
   </div>
   <div class="paper-left scrapbook-page sponge-paper"><div class="sponge-margin-doodles left-doodles" aria-hidden="true"><span class="bb-shell-cutout">🐚</span><span class="bb-pencil-note note-best">наши лучшие дни ↗</span><span class="bb-mini-star star-left">✦</span><span class="bb-mini-bubble bubble-left">◦</span><span class="bb-pencil-note note-look">сюда смотреть!</span></div>
     <span class="paper-date">BIKINI BOTTOM · POSTCARD NO. 124</span>
