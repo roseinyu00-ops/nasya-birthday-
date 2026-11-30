@@ -1408,47 +1408,69 @@ body.world-minecraft:after{background-image:linear-gradient(180deg,#182c1b33,#18
 </style>
 <link href="https://fonts.cdnfonts.com/css/blob-spongey-lowercase" rel="stylesheet">
 <style id="bikini-bottom-spacing-fixes">
-/* Keep the Bikini Bottom postcard title clear of its ocean postmark. */
+/* Separate the postcard heading and postmark instead of stacking them over one another. */
+#diary-page-sponge .paper-left{position:relative!important}
 #diary-page-sponge .paper-left > .sponge-postmark{
-  top:104px!important;
+  top:22px!important;
   right:18px!important;
   width:62px!important;
   height:62px!important;
 }
+#diary-page-sponge .paper-left > .paper-date{
+  max-width:calc(100% - 88px)!important;
+  padding-right:4px!important;
+}
 #diary-page-sponge .paper-left > h3{
-  max-width:calc(100% - 78px)!important;
+  display:block!important;
+  width:calc(100% - 88px)!important;
+  max-width:calc(100% - 88px)!important;
   min-height:76px!important;
-  margin:20px 78px 14px 0!important;
+  margin:18px 88px 14px 0!important;
   text-align:left!important;
   line-height:1.12!important;
 }
-/* Remove the low-contrast pointer note; keep the margin uncluttered. */
-#diary-page-sponge .left-doodles .note-look{display:none!important}
-/* Give Patrick's note its own clear space, below the photo clippings. */
-#diary-page-sponge .jc-sponge{height:410px!important}
+/* The low-contrast pointer note is removed from the markup. */
+/* Keep the upper-right ticket separate from the upper-left photograph. */
+#diary-page-sponge .jc-sponge{height:410px!important;min-height:410px!important}
+#diary-page-sponge .jc-sponge .junk-photo.jp-a{
+  left:1%!important;right:auto!important;width:58%!important;
+}
+#diary-page-sponge .jc-sponge .junk-ticket{
+  left:auto!important;right:1%!important;width:37%!important;
+}
 #diary-page-sponge .jc-sponge .junk-note.jn-a{
-  right:2%!important;
-  left:auto!important;
-  bottom:7px!important;
-  top:auto!important;
-  width:37%!important;
-  min-height:68px!important;
-  z-index:8!important;
-  transform:rotate(-2deg)!important;
+  right:2%!important;left:auto!important;
+  bottom:7px!important;top:auto!important;
+  width:37%!important;min-height:68px!important;
+  z-index:8!important;transform:rotate(-2deg)!important;
 }
 @media(max-width:760px){
-  #diary-page-sponge .jc-sponge{height:395px!important;min-height:395px!important}
-  #diary-page-sponge .jc-sponge .junk-photo.jp-b{top:155px!important}
+  /* Two photos occupy the upper/middle area; the note gets a separate bottom row. */
+  #diary-page-sponge .jc-sponge{height:500px!important;min-height:500px!important}
+  #diary-page-sponge .jc-sponge .junk-photo.jp-a{
+    left:4%!important;right:auto!important;top:13px!important;
+    width:56%!important;height:166px!important;
+  }
+  #diary-page-sponge .jc-sponge .junk-photo.jp-b{
+    left:auto!important;right:4%!important;top:203px!important;
+    width:62%!important;height:166px!important;
+  }
+  #diary-page-sponge .jc-sponge .junk-ticket{
+    left:auto!important;right:2%!important;top:20px!important;
+    width:38%!important;
+  }
   #diary-page-sponge .jc-sponge .junk-note.jn-a{
-    right:2%!important;
-    bottom:7px!important;
-    width:39%!important;
-    min-height:65px!important;
+    right:2%!important;bottom:9px!important;
+    width:43%!important;min-height:68px!important;
   }
 }
 @media(max-width:430px){
-  #diary-page-sponge .jc-sponge{height:405px!important;min-height:405px!important}
-  #diary-page-sponge .jc-sponge .junk-note.jn-a{width:40%!important;font-size:12px!important}
+  #diary-page-sponge .jc-sponge{height:510px!important;min-height:510px!important}
+  #diary-page-sponge .jc-sponge .junk-photo.jp-a{width:54%!important}
+  #diary-page-sponge .jc-sponge .junk-photo.jp-b{top:203px!important;width:62%!important}
+  #diary-page-sponge .jc-sponge .junk-note.jn-a{
+    width:43%!important;font-size:12px!important;
+  }
 }
 </style>
 </head>
