@@ -1644,6 +1644,30 @@ body.world-minecraft:after{background-image:linear-gradient(180deg,#182c1b33,#18
       </g>
     </svg>
   </div>
+
+  <section class="jellyfishing-game" id="jellyfishingGame" aria-label="Охота на медузок">
+    <div class="jelly-game-heading">
+      <span class="jelly-game-kicker">JELLYFISH FIELDS · BIKINI BOTTOM</span>
+      <h3>ЛОВЛЯ МЕДУЗОК!</h3>
+      <p>Они очень шустрые. Подкрадывайся сачком и попробуй поймать всех троих!</p>
+    </div>
+    <button class="jelly-net-button" id="jellyNetButton" type="button" onclick="startJellyFishing()">🎣 ВЗЯТЬ САЧОК</button>
+    <div class="jelly-game-status" id="jellyGameStatus" aria-live="polite">Три медузки уже заметили тебя...</div>
+    <div class="jelly-game-arena" id="jellyGameArena" hidden>
+      <span class="jelly-arena-sign">MEDUSE FIELDS · NO RUNNING!</span>
+      <div class="jelly-catch-count" id="jellyCatchCount">УЛОВ: 0 / 3</div>
+      <svg class="jelly-net-cursor" id="jellyNetCursor" viewBox="0 0 100 130" aria-hidden="true">
+        <path d="M50 72 L86 124" stroke="#9b6238" stroke-width="8" stroke-linecap="round"/>
+        <path d="M50 70 L86 124" stroke="#e5b875" stroke-width="4" stroke-linecap="round"/>
+        <path d="M50 68 C18 68 5 48 9 29 C13 8 34 3 50 3 C67 3 88 8 92 29 C96 48 82 68 50 68Z" fill="#dffaff66" stroke="#f8fbff" stroke-width="6"/>
+        <path d="M50 8V64M23 12L38 66M77 12L62 66M10 32H90M17 52L83 52" stroke="#fff" stroke-width="2.4" opacity=".9"/>
+        <path d="M50 68L86 124" stroke="#80512f" stroke-width="2" opacity=".6"/>
+      </svg>
+      <div class="jelly-game-finish" id="jellyGameFinish" hidden>МЕДУЗКИ ПОЙМАНЫ! 🫧<br><small>Ты настоящий чемпион Бикини Боттом!</small><button type="button" onclick="resetJellyFishing()">ЕЩЁ РАЗ</button></div>
+    </div>
+    <div class="jelly-game-footnote">Осторожно: медузки могут дать дёру в любую секунду!</div>
+  </section>
+
   <div class="paper-left scrapbook-page sponge-paper"><div class="sponge-margin-doodles left-doodles" aria-hidden="true"><svg class="cartoon-shell shell-left" viewBox="0 0 100 72" aria-label="Мультяшная морская ракушка"><path d="M9 58 Q8 28 25 13 Q34 5 42 26 Q49 0 58 25 Q70 7 77 22 Q94 39 91 58Z" fill="#f5a2c8" stroke="#a83d78" stroke-width="5" stroke-linejoin="round"/><path d="M50 62L42 26M50 62L25 13M50 62L58 25M50 62L77 22M50 62L9 58M50 62L91 58" stroke="#d85b98" stroke-width="3" stroke-linecap="round"/></svg><span class="bb-mini-star star-left">✦</span><span class="bb-mini-bubble bubble-left">◦</span></div>
     <span class="paper-date">BIKINI BOTTOM · POSTCARD NO. 124</span>
     <div class="sponge-postmark">OCEAN<br>MAIL<br>♡</div>
@@ -2059,6 +2083,121 @@ function buildPixelHeart(){
  }));
 }
 
+
+let jellyFishingActive=false;
+let jellyCaught=0;
+let jellyTargets=[];
+let jellyLastEscape=0;
+function startJellyFishing(){
+ const arena=document.getElementById('jellyGameArena');
+ const button=document.getElementById('jellyNetButton');
+ const status=document.getElementById('jellyGameStatus');
+ if(!arena||jellyFishingActive)return;
+ arena.hidden=false;button.textContent='САЧОК В РУКАХ! ЛОВИ!';button.disabled=true;
+ status.textContent='Веди сачок пальцем или мышкой. Медузки будут удирать!';
+ jellyFishingActive=true;jellyCaught=0;jellyLastEscape=0;
+ const source=document.querySelector('#diary-page-sponge .bb-jellyfish');
+ if(!source)return;
+ arena.querySelectorAll('.jelly-game-jelly').forEach(el=>el.remove());
+ jellyTargets=[];
+ for(let i=0;i<3;i++){
+  const jelly=source.cloneNode(true);
+  jelly.removeAttribute('style');
+  jelly.setAttribute('class','jelly-game-jelly');
+  jelly.setAttribute('aria-hidden','true');
+  jelly.dataset.caught='false';
+  arena.appendChild(jelly);
+  const target={el:jelly,x:12+i*31,y:28+(i%2)*42};
+  jellyTargets.push(target);
+  jelly.style.left=target.x+'%';jelly.style.top=target.y+'%';
+  jelly.style.animationDelay=(-i*1.3)+'s';
+ }
+ const net=document.getElementById('jellyNetCursor');
+ net.style.display='block';
+ document.getElementById('jellyCatchCount').textContent='УЛОВ: 0 / 3';
+ document.getElementById('jellyGameFinish').hidden=true;
+}
+function resetJellyFishing(){
+ jellyFishingActive=false;
+ const arena=document.getElementById('jellyGameArena');
+ const button=document.getElementById('jellyNetButton');
+ const status=document.getElementById('jellyGameStatus');
+ if(arena)arena.hidden=true;
+ if(button){button.disabled=false;button.textContent='🎣 ВЗЯТЬ САЧОК';}
+ if(status)status.textContent='Три медузки уже заметили тебя...';
+}
+function jellyEscape(target,px,py){
+ const arena=document.getElementById('jellyGameArena');
+ const rect=arena.getBoundingClientRect();
+ const cx=target.x/100*rect.width,cy=target.y/100*rect.height;
+ let dx=cx-px,dy=cy-py,len=Math.hypot(dx,dy)||1;
+ const push=100+Math.random()*65;
+ let nx=(cx+dx/len*push)/rect.width*100;
+ let ny=(cy+dy/len*push)/rect.height*100;
+ if(nx<7||nx>84)nx=8+Math.random()*75;
+ if(ny<18||ny>78)ny=20+Math.random()*56;
+ target.x=nx;target.y=ny;
+ target.el.style.left=nx+'%';target.el.style.top=ny+'%';
+ target.el.classList.remove('jelly-dart');
+ void target.el.offsetWidth;
+ target.el.classList.add('jelly-dart');
+ const status=document.getElementById('jellyGameStatus');
+ if(status)status.textContent=['Ха! Не поймала!','Медузка увернулась!','Вот это скорость!','Попробуй ещё раз!'][Math.floor(Math.random()*4)];
+}
+function moveJellyNet(event){
+ if(!jellyFishingActive)return;
+ const arena=document.getElementById('jellyGameArena');
+ const rect=arena.getBoundingClientRect();
+ const x=Math.max(0,Math.min(rect.width,event.clientX-rect.left));
+ const y=Math.max(0,Math.min(rect.height,event.clientY-rect.top));
+ const net=document.getElementById('jellyNetCursor');
+ net.style.left=x+'px';net.style.top=y+'px';
+ const now=Date.now();
+ jellyTargets.forEach(target=>{
+  if(target.el.dataset.caught==='true')return;
+  const tx=target.x/100*rect.width,ty=target.y/100*rect.height;
+  if(Math.hypot(tx-x,ty-y)<83&&now-jellyLastEscape>180){
+   jellyLastEscape=now;jellyEscape(target,x,y);
+  }
+ });
+}
+function tryCatchJelly(event){
+ if(!jellyFishingActive)return;
+ const arena=document.getElementById('jellyGameArena');
+ const rect=arena.getBoundingClientRect();
+ const x=event.clientX-rect.left,y=event.clientY-rect.top;
+ let nearest=null,dist=Infinity;
+ jellyTargets.forEach(target=>{
+  if(target.el.dataset.caught==='true')return;
+  const d=Math.hypot(target.x/100*rect.width-x,target.y/100*rect.height-y);
+  if(d<dist){dist=d;nearest=target;}
+ });
+ if(nearest&&dist<48){
+  nearest.el.dataset.caught='true';nearest.el.classList.add('jelly-caught');
+  nearest.el.style.pointerEvents='none';jellyCaught++;
+  document.getElementById('jellyCatchCount').textContent='УЛОВ: '+jellyCaught+' / 3';
+  document.getElementById('jellyGameStatus').textContent='Есть одна! Осталось поймать '+(3-jellyCaught)+' медузки.';
+  if(jellyCaught===3){
+   document.getElementById('jellyGameFinish').hidden=false;
+   document.getElementById('jellyGameStatus').textContent='НЕВЕРОЯТНО! Ты поймала всех!';
+   jellyFishingActive=false;
+   document.getElementById('jellyNetButton').disabled=false;
+   document.getElementById('jellyNetButton').textContent='ПОЙМАТЬ ЕЩЁ РАЗ';
+  }
+ }else if(nearest){
+  jellyEscape(nearest,x,y);
+ }
+}
+document.addEventListener('DOMContentLoaded',()=>{
+ const arena=document.getElementById('jellyGameArena');
+ if(arena){
+  arena.addEventListener('pointermove',moveJellyNet);
+  arena.addEventListener('pointerdown',tryCatchJelly);
+  arena.addEventListener('pointerleave',()=>{const net=document.getElementById('jellyNetCursor');if(net)net.style.display='none';});
+  arena.addEventListener('pointerenter',()=>{const net=document.getElementById('jellyNetCursor');if(net&&jellyFishingActive)net.style.display='block';});
+ }
+});
+
 document.addEventListener('DOMContentLoaded',()=>{renderQuestion();buildPixelHeart();});
 </script>
 
@@ -2243,4 +2382,62 @@ document.addEventListener('DOMContentLoaded',()=>{renderQuestion();buildPixelHea
  #diary-page-sponge .patrick-cartoon-sign{font-size:12px!important}
  #diary-page-sponge .patrick-cartoon-sign svg{width:49px;height:49px;flex-basis:49px}
 }
-</style>\n#diary-page-sponge .sponge-paper:before{content:"✿　🫧　✦　🪸　✿"!important}\n\n</body></html>
+</style>\n#diary-page-sponge .sponge-paper:before{content:"✿　🫧　✦　🪸　✿"!important}\n\n
+<style id="jellyfishing-game-style">
+#diary-page-sponge .jellyfishing-game{
+ position:relative;z-index:12;max-width:760px;margin:26px auto 30px;padding:20px 17px 16px;
+ background:linear-gradient(180deg,#b9f0eb 0%,#83d9dc 57%,#e8c47c 100%);
+ border:5px solid #fff0b5;border-radius:25px 19px 27px 17px;
+ box-shadow:0 7px 0 #297f8b,0 12px 20px #064c6755,inset 0 0 0 3px #4daab2;
+ text-align:center;overflow:hidden;
+}
+#diary-page-sponge .jellyfishing-game:before,
+#diary-page-sponge .jellyfishing-game:after{
+ content:"";position:absolute;pointer-events:none;border-radius:50%;background:#fff8;
+}
+#diary-page-sponge .jellyfishing-game:before{width:90px;height:90px;left:-30px;top:90px}
+#diary-page-sponge .jellyfishing-game:after{width:120px;height:120px;right:-45px;bottom:25px}
+#diary-page-sponge .jelly-game-heading{position:relative;z-index:1}
+#diary-page-sponge .jelly-game-kicker{font:900 10px 'Fredoka',sans-serif;letter-spacing:.15em;color:#176b83}
+#diary-page-sponge .jelly-game-heading h3{max-width:none!important;margin:6px auto 7px!important;text-align:center!important;font-size:clamp(23px,4vw,34px)!important}
+#diary-page-sponge .jelly-game-heading p{font:700 14px 'Fredoka',sans-serif!important;color:#195c70!important;margin:5px auto 13px!important;max-width:520px}
+#diary-page-sponge .jelly-net-button,
+#diary-page-sponge .jelly-game-finish button{
+ position:relative;z-index:2;border:3px solid #854d32;border-radius:15px 10px 16px 11px;
+ padding:11px 19px;background:linear-gradient(#ffdf6e,#f4a93d);color:#754126;
+ font:900 16px 'Fredoka',sans-serif!important;letter-spacing:.04em;
+ box-shadow:0 5px 0 #9c633b,0 7px 10px #07547b55;cursor:pointer;
+}
+#diary-page-sponge .jelly-net-button:active{transform:translateY(4px);box-shadow:0 1px 0 #9c633b}
+#diary-page-sponge .jelly-net-button:disabled{opacity:.85;cursor:default}
+#diary-page-sponge .jelly-game-status{position:relative;z-index:1;margin:12px auto 8px;font:800 13px 'Fredoka',sans-serif;color:#155c73}
+#diary-page-sponge .jelly-game-arena{
+ position:relative;height:330px;margin:10px auto 0;border:4px solid #e8ffff;border-radius:18px;
+ overflow:hidden;touch-action:none;cursor:none;
+ background:
+ radial-gradient(circle at 12% 80%,#fff8 0 5px,transparent 6px),
+ radial-gradient(circle at 83% 25%,#fff9 0 8px,transparent 9px),
+ linear-gradient(180deg,#64cbd7 0%,#83e0dc 65%,#e7c27b 66%,#d9ae65 100%);
+ box-shadow:inset 0 0 22px #176e8790,0 4px 0 #378b8e;
+}
+#diary-page-sponge .jelly-arena-sign{position:absolute;left:10px;top:8px;font:900 9px 'Fredoka',sans-serif;letter-spacing:.12em;color:#145b72;opacity:.8}
+#diary-page-sponge .jelly-catch-count{position:absolute;right:9px;top:7px;padding:5px 8px;border-radius:10px;background:#fff0b9;border:2px solid #bd8144;color:#7a4a2d;font:900 11px 'Fredoka',sans-serif;z-index:4}
+#diary-page-sponge .jelly-game-jelly{position:absolute!important;width:65px!important;height:82px!important;z-index:3!important;transform:translate(-50%,-50%)!important;transition:left .32s cubic-bezier(.2,.9,.2,1),top .32s cubic-bezier(.2,.9,.2,1)!important;animation:jelly-game-wiggle 2.4s ease-in-out infinite!important;pointer-events:none}
+#diary-page-sponge .jelly-game-jelly.jelly-dart{transition:left .16s ease-out,top .16s ease-out!important}
+#diary-page-sponge .jelly-game-jelly.jelly-caught{opacity:.25;transform:translate(-50%,-50%) scale(.3)!important;transition:all .35s!important}
+#diary-page-sponge .jelly-net-cursor{display:none;position:absolute;z-index:8;width:76px;height:100px;left:50%;top:50%;transform:translate(-16%,-17%);pointer-events:none;filter:drop-shadow(2px 4px 3px #124c5c88)}
+#diary-page-sponge .jelly-game-finish{position:absolute;z-index:10;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;background:#e6fff0eF;color:#146b62;font:900 22px 'Fredoka',sans-serif}
+#diary-page-sponge .jelly-game-finish[hidden],#diary-page-sponge .jelly-game-arena[hidden]{display:none!important}
+#diary-page-sponge .jelly-game-finish small{font:700 13px 'Fredoka',sans-serif}
+#diary-page-sponge .jelly-game-footnote{position:relative;z-index:1;margin-top:12px;font:700 11px 'Fredoka',sans-serif;color:#276a72}
+@keyframes jelly-game-wiggle{0%,100%{rotate:-5deg}50%{rotate:6deg}}
+@media(max-width:600px){
+ #diary-page-sponge .jellyfishing-game{margin:20px 5px;padding:16px 10px 13px}
+ #diary-page-sponge .jelly-game-arena{height:300px}
+ #diary-page-sponge .jelly-game-jelly{width:56px!important;height:72px!important}
+ #diary-page-sponge .jelly-net-cursor{width:65px;height:86px}
+}
+@media(prefers-reduced-motion:reduce){#diary-page-sponge .jelly-game-jelly{animation:none!important;transition:none!important}}
+</style>
+
+</body></html>
