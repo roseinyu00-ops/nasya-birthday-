@@ -5,7 +5,7 @@
 <meta name="theme-color" content="#f8e9ee">
 <title>С днём рождения, Насюша! ♡</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Special+Elite&family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{--pink:#e9aebf;--rose:#bd718c;--ink:#57434b;--paper:#fff9fa;--line:#f0dce2}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:'DM Sans',sans-serif}
@@ -810,6 +810,108 @@ button,input{font-family:'Special Elite',serif}
 #her-world .scrapbook-page p{background:transparent}
 </style>
 
+<style>
+/* IMMERSIVE WORLDS — each bookmark changes the whole room, not just the paper */
+body.world-mode{overflow:hidden!important;background:#241e20!important}
+body.world-mode:before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.34;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.23'/%3E%3C/svg%3E");background-size:180px 180px}
+body.world-mode .wrap{position:static;width:100%;max-width:none;padding:0;opacity:1;visibility:visible;transform:none}
+body.world-mode .wrap>*:not(#her-world){display:none!important}
+body.world-mode #her-world{display:block!important;position:fixed;inset:0;z-index:12;overflow-y:auto;overflow-x:hidden;margin:0;padding:24px clamp(14px,4vw,54px) 48px;scrollbar-color:#b99a8a transparent}
+body.world-mode #her-world .section-head{max-width:880px;margin:0 auto 18px;padding:12px 20px 4px;color:#f8eee0;text-shadow:0 2px 9px #0008}
+body.world-mode #her-world .section-head small{color:inherit;opacity:.82;font:12px 'Special Elite',serif;letter-spacing:.18em}
+body.world-mode #her-world .section-head h2{font:600 clamp(34px,6vw,62px)/1 'Caveat',cursive;color:#fff4e8;text-shadow:0 3px 0 #0005,0 8px 25px #0008;margin:8px 0}
+body.world-mode #her-world .world-intro{font:17px/1.5 'Caveat',cursive;color:#fff0df;max-width:620px}
+body.world-mode #her-world .scrapbook-book{max-width:1120px;width:100%;margin:12px auto 30px;padding:20px 34px 18px;background:rgba(38,25,24,.24);border:0;border-radius:2px;box-shadow:0 24px 70px #0805068a,inset 0 0 0 1px #ffffff20;backdrop-filter:blur(2px)}
+body.world-mode #her-world .scrapbook-book:before{inset:7px;border:1px solid #fff4e52b}
+body.world-mode #her-world .book-ribbon{font:13px 'Special Elite',serif;letter-spacing:.17em;color:#f7e9d8;background:transparent;border:0;text-shadow:0 2px 5px #0008}
+body.world-mode #her-world .book-ribbon span{font:28px 'Caveat',cursive;color:inherit}
+body.world-mode #her-world .book-pages{min-height:580px;padding:0;background:#b8a18a;border:0;border-radius:2px;box-shadow:0 15px 35px #09060688,0 2px 0 #fff5}
+body.world-mode #her-world .book-pages:before{width:34px;background:linear-gradient(90deg,#4c3932aa,#f8e9d0 28%,#826a5c 48%,#fff0d6 68%,#49372eaa);opacity:.85}
+body.world-mode #her-world .book-spread{min-height:580px}
+body.world-mode #her-world .paper-left,body.world-mode #her-world .paper-right{min-height:580px;padding:38px clamp(22px,4vw,48px) 48px;overflow:visible;color:#473a32;background-color:#eee1c8;background-image:repeating-linear-gradient(0deg,#ffffff10 0 2px,#7d62400a 3px 4px),url("data:image/svg+xml,%3Csvg viewBox='0 0 160 160' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.055' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23p)' opacity='.19'/%3E%3C/svg%3E");box-shadow:inset 0 0 30px #876b4c18,0 7px 17px #100a0866;font-family:'Special Elite',serif}
+body.world-mode #her-world .paper-left{clip-path:polygon(0 1%,98% 0,100% 2%,99.5% 98%,97% 99.5%,2% 100%,0 97%)}
+body.world-mode #her-world .paper-right{clip-path:polygon(1% 0,99% 1%,100% 98%,97% 100%,2% 99%,0 97%,.5% 3%)}
+body.world-mode #her-world .paper-left h3,body.world-mode #her-world .paper-right h3{font:700 clamp(27px,4vw,43px)/1.02 'Caveat',cursive;color:#493b34;text-shadow:0 1px #fff8}
+body.world-mode #her-world .paper-left p,body.world-mode #her-world .paper-right p,body.world-mode #her-world .paper-left li,body.world-mode #her-world .paper-right li{font:14px/1.75 'Special Elite',serif;color:#57473e}
+body.world-mode #her-world .paper-date,body.world-mode #her-world .margin-date{font:10px 'Special Elite',serif;color:#776052;letter-spacing:.1em}
+body.world-mode #her-world .handwritten-note,body.world-mode #her-world .hand-note{font:600 23px/1.1 'Caveat',cursive;color:#8b4e48}
+body.world-mode #her-world .book-tab{font:600 17px 'Caveat',cursive;min-height:39px;border:1px solid #7d6351;border-radius:0 5px 5px 0;color:#43352e;background:#d6c1a0;box-shadow:3px 4px 5px #09060670;transform:rotate(-2deg) translateX(-3px)}
+body.world-mode #her-world .book-tab:nth-child(even){transform:rotate(2deg) translateX(-3px)}
+body.world-mode #her-world .book-tab.active{transform:translateX(7px) rotate(0);filter:brightness(1.13)}
+body.world-mode #her-world .book-footer{color:#f4e5d4;font:15px 'Caveat',cursive;text-shadow:0 2px 5px #0009}
+body.world-mode #her-world .ephemera,body.world-mode #her-world .paper-sticker{filter:drop-shadow(3px 5px 3px #24171355)}
+body.world-mode #her-world figure{box-shadow:3px 8px 15px #21150f55!important;transform:rotate(-2.7deg)}
+body.world-mode #her-world figure:nth-of-type(even){transform:rotate(2.2deg)}
+body.world-mode #her-world figure img{border:5px solid #fff9eb}
+body.world-mode #her-world figcaption{font:16px 'Caveat',cursive;color:#59453c}
+body.world-mode #her-world button:not(.book-tab){font-family:'Special Elite',serif}
+body.world-mode #her-world p,body.world-mode #her-world h3,body.world-mode #her-world span,body.world-mode #her-world button{overflow-wrap:anywhere;max-width:100%}
+body.world-mode #her-world .paper-left,body.world-mode #her-world .paper-right{height:auto;min-height:580px}
+body.world-mode #her-world .paper-left p,body.world-mode #her-world .paper-right p{height:auto;min-height:0;overflow:visible}
+body.world-mode #her-world .taped-photo,body.world-mode #her-world .coral-wall-scene,body.world-mode #her-world .pineapple-window,body.world-mode #her-world .alphabet-wall,body.world-mode #her-world .minecraft-land,body.world-mode #her-world .atelier-flatlay{filter:drop-shadow(5px 8px 5px #21150f55)}
+body.world-mode #her-world .coral-wall-scene:after,body.world-mode #her-world .pineapple-window:after,body.world-mode #her-world .alphabet-wall:after{content:"";position:absolute;inset:-8px;pointer-events:none;border:1px dashed #7e6553;transform:rotate(1.3deg)}
+body.world-mode #her-world .note-pocket,body.world-mode #her-world .coral-pocket,body.world-mode #her-world .harmony-pocket,body.world-mode #her-world .atelier-pocket{height:auto;min-height:0;overflow:visible;box-shadow:3px 6px 12px #35251e35;transform:rotate(-1.5deg)}
+/* Coraline: rainy Pink Palace, old wallpaper, velvet and button eyes */
+body.world-coraline{background:#15121b!important}
+body.world-coraline:after{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.62;background:linear-gradient(90deg,#17121d99,#1d1720a8),url("https://img.welt.de/img/kultur/mobile101180225/0867935467-ci3x2l-w1800/Coraline-film-kueche-DW-Vermischtes-Universal-City-jpg.jpg") center/cover no-repeat;filter:saturate(.55) contrast(1.12)}
+body.world-coraline #her-world .paper-left,body.world-coraline #her-world .paper-right{background-color:#d6c9c4;background-image:repeating-linear-gradient(90deg,transparent 0 38px,#87717d18 39px 40px),repeating-linear-gradient(0deg,#fff3 0 2px,transparent 3px 31px),url("data:image/svg+xml,%3Csvg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 50Q25 25 50 50T100 50M0 0Q25 25 50 0T100 0' fill='none' stroke='%23785c72' stroke-opacity='.16' stroke-width='2'/%3E%3C/svg%3E")}
+body.world-coraline #her-world .book-tab{background:#2c2632;color:#eee0d5;border-color:#85758d}
+body.world-coraline #her-world .book-ribbon{color:#e6d3df}
+body.world-coraline #her-world .paper-left h3,body.world-coraline #her-world .paper-right h3{color:#46374c}
+body.world-coraline #her-world .paper-sticker,body.world-coraline #her-world .coral-button-pin{color:#302638;text-shadow:0 2px 0 #fff}
+/* Bikini Bottom: turquoise sea light, sandy paper, coral and bubbles */
+body.world-sponge{background:#087d91!important}
+body.world-sponge:after{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.72;background:linear-gradient(180deg,#087d91a8,#13a8b1a1 48%,#c9a56d88),url("https://el.kz/storage/userfiles/photos/55/2025/10/13/Vx6AEjN3ZLsKV1HqkXKRnOXvmnMJqhxzPf4xtVeS.png.jpg") center/cover no-repeat}
+body.world-sponge #her-world .paper-left,body.world-sponge #her-world .paper-right{background-color:#f0d7a1;background-image:radial-gradient(ellipse at 12% 20%,#fff4c9 0 2px,transparent 3px),radial-gradient(ellipse at 82% 73%,#b58a54 0 1px,transparent 2px),repeating-linear-gradient(0deg,#fff2 0 2px,transparent 3px 8px)}
+body.world-sponge #her-world .book-tab{background:#f5dc82;color:#326b70;border-color:#c49a46}
+body.world-sponge #her-world .paper-left h3,body.world-sponge #her-world .paper-right h3{color:#146b79}
+body.world-sponge #her-world .paper-date,body.world-sponge #her-world .margin-date{color:#8a673a}
+/* Equestria: storybook clouds, lavender ink, rainbow paper and ribbon */
+body.world-pony{background:#8c76b7!important}
+body.world-pony:after{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.66;background:linear-gradient(135deg,#7c6bb0aa,#e4a9ca77),url("https://cdn.iview.abc.net.au/thumbs/720/mp/MP2528H123C00GN1_6875945858844_3600.jpg") center/cover no-repeat}
+body.world-pony #her-world .paper-left,body.world-pony #her-world .paper-right{background-color:#fff1f4;background-image:radial-gradient(ellipse at 15% 15%,#fff 0 9%,transparent 10%),radial-gradient(ellipse at 80% 75%,#d7c8f2 0 10%,transparent 11%),repeating-linear-gradient(0deg,transparent 0 32px,#b6a2d433 33px 34px)}
+body.world-pony #her-world .book-tab{background:#f7d8ed;color:#795d9b;border-color:#c69dc9}
+body.world-pony #her-world .paper-left h3,body.world-pony #her-world .paper-right h3{color:#77518e}
+/* Gravity Falls: pine woods, kraft paper, field notes and red-string evidence */
+body.world-gravity{background:#263b2b!important}
+body.world-gravity:after{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.7;background:linear-gradient(90deg,#142319c9,#30432c88),url("https://resizer.mail.ru/p/fe8b1ef4-7bbf-5758-8a54-9f85836411ea/AQAC368W1BeRPip03G3fBwZ3-Lk0iUzVeVc1gpxOJvxhD-6hftXReC67PgkXKHlXUBe-oxxhvdGu3vxd0HspYc3fITs.png") center/cover no-repeat}
+body.world-gravity #her-world .paper-left,body.world-gravity #her-world .paper-right{background-color:#c6a77a;background-image:repeating-linear-gradient(0deg,#6e503022 0 1px,transparent 2px 26px),url("data:image/svg+xml,%3Csvg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 10L120 80M-20 50L80 130M40 -10L140 90' stroke='%236d5132' stroke-opacity='.12' stroke-width='1'/%3E%3C/svg%3E")}
+body.world-gravity #her-world .book-tab{background:#b28b58;color:#392d20;border-color:#765b39}
+body.world-gravity #her-world .paper-left h3,body.world-gravity #her-world .paper-right h3{color:#49351f}
+/* Stranger Things: Byers house at night, red warning glow, aged photo paper */
+body.world-stranger{background:#100f18!important}
+body.world-stranger:after{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.78;background:linear-gradient(90deg,#090b13d9,#25111b99),url("https://i0.wp.com/blog.son-video.com/wp-content/uploads/2022/07/Stranger-Things-maison-Byers.jpg?ssl=1&w=1280") center/cover no-repeat}
+body.world-stranger #her-world .paper-left,body.world-stranger #her-world .paper-right{background-color:#d0c3b0;background-image:repeating-linear-gradient(0deg,#4b25251a 0 1px,transparent 2px 29px),radial-gradient(ellipse at 50% 0,#fff9,transparent 65%)}
+body.world-stranger #her-world .book-tab{background:#2b2026;color:#f2d8ca;border-color:#a44c4c}
+body.world-stranger #her-world .paper-left h3,body.world-stranger #her-world .paper-right h3{color:#702e32}
+/* Minecraft: block-built landscape and graph-paper map */
+body.world-minecraft{background:#344f38!important}
+body.world-minecraft:after{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.82;background:linear-gradient(180deg,#182c1b55,#182c1b66),url("https://i.blogs.es/187297/qgjxowfabxj6qkpjorb7lb1i/840_560.jpeg") center/cover no-repeat;image-rendering:pixelated}
+body.world-minecraft #her-world .paper-left,body.world-minecraft #her-world .paper-right{background-color:#d9d2b2;background-image:linear-gradient(#82956b35 1px,transparent 1px),linear-gradient(90deg,#82956b35 1px,transparent 1px);background-size:18px 18px}
+body.world-minecraft #her-world .book-tab{background:#77965b;color:#f7f1d8;border-color:#465f3c;border-radius:0}
+body.world-minecraft #her-world .paper-left h3,body.world-minecraft #her-world .paper-right h3{font-family:'Special Elite',serif;color:#3f5738}
+/* Atelier: linen table, sewing pattern scraps, muted thread colours */
+body.world-handmade{background:#796b5e!important}
+body.world-handmade:after{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.74;background:linear-gradient(90deg,#493e35aa,#9b8c76aa),url("https://sewist.studio/assets/feature-stash-planner-DQh0pYMZ.jpg") center/cover no-repeat}
+body.world-handmade #her-world .paper-left,body.world-handmade #her-world .paper-right{background-color:#e6d8c3;background-image:repeating-linear-gradient(45deg,#9a80611a 0 1px,transparent 2px 7px),repeating-linear-gradient(-45deg,#9a80610d 0 1px,transparent 2px 7px)}
+body.world-handmade #her-world .book-tab{background:#d6c2a5;color:#5a493a;border-color:#9c8060}
+body.world-handmade #her-world .paper-left h3,body.world-handmade #her-world .paper-right h3{color:#65503d}
+@media(max-width:760px){
+ body.world-mode #her-world{padding:14px 9px 35px}
+ body.world-mode #her-world .scrapbook-book{padding:12px 10px}
+ body.world-mode #her-world .book-pages:before{display:none}
+ body.world-mode #her-world .book-spread{grid-template-columns:1fr;gap:0;min-height:0}
+ body.world-mode #her-world .paper-left,body.world-mode #her-world .paper-right{min-height:0;padding:30px 22px 40px;clip-path:polygon(0 1%,98% 0,100% 2%,99% 98%,97% 100%,2% 99%)}
+ body.world-mode #her-world .paper-right{margin-top:-4px}
+ body.world-mode #her-world .book-tabs{position:sticky;top:4px;right:auto;z-index:20;flex-direction:row;flex-wrap:wrap;justify-content:center;gap:5px;margin:0 auto 10px;max-width:100%}
+ body.world-mode #her-world .book-tab{width:auto;min-height:32px;padding:6px 9px;border:1px solid #fff7;border-radius:2px;font-size:15px;transform:rotate(-1deg)}
+ body.world-mode #her-world .book-tab:nth-child(even){transform:rotate(1deg)}
+ body.world-mode #her-world .book-tab.active{transform:translateY(-2px)}
+ body.world-mode #her-world .book-ribbon{margin-bottom:8px}
+ body.world-mode #her-world .book-pages{min-height:0}
+ body.world-mode #her-world .section-head{margin-bottom:8px}
+}
+</style>
 </head>
 <body>
 <div class="cover" id="cover">
@@ -1077,6 +1179,8 @@ button,input{font-family:'Special Elite',serif}
 <script>
 
 function showView(view, updateHistory=true){
+ document.body.classList.toggle('world-mode',view==='her-world');
+ if(view!=='her-world')document.body.classList.remove('world-coraline','world-sponge','world-pony','world-gravity','world-stranger','world-minecraft','world-handmade');
  const allowed=['home','note','photos','timeline','her-world','quiz','secret','letter'];
  if(!allowed.includes(view))view='home';
  document.querySelectorAll('.active-view').forEach(el=>el.classList.remove('active-view'));
@@ -1233,6 +1337,9 @@ function startHeartHunt(){
 
 
 function openDiaryPage(name,button){
+ const worlds=['coraline','sponge','pony','gravity','stranger','minecraft','handmade'];
+ document.body.classList.remove('world-coraline','world-sponge','world-pony','world-gravity','world-stranger','world-minecraft','world-handmade');
+ if(worlds.includes(name))document.body.classList.add('world-'+name);
  const ids=['profile','coraline','sponge','pony','gravity','stranger','minecraft','handmade'];
  ids.forEach(id=>{
   const page=document.getElementById('diary-page-'+id);
