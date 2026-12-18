@@ -1134,3 +1134,22 @@
   #diary-page-coraline .coral-offer-eyes span{width:21px!important;height:21px!important;flex-basis:21px!important}
   #diary-page-coraline .coral-offer-copy>b{font-size:15px!important}
 }
+
+
+/* Keep the English door title and Russian teaser on separate lines. */
+#diary-page-coraline .coral-door-feature .coral-door-copy{
+  display:flex!important;flex:1 1 auto!important;min-width:0!important;
+  flex-direction:column!important;align-items:flex-start!important;
+  gap:7px!important;line-height:1.35!important;
+}
+#diary-page-coraline .coral-door-feature .coral-door-copy>b{
+  display:block!important;width:100%!important;
+  font:700 11px/1.25 'Special Elite',serif!important;
+  letter-spacing:.13em!important;white-space:normal!important;
+  overflow-wrap:normal!important;
+}
+#diary-page-coraline .coral-door-feature .coral-door-copy>span{
+  display:block!important;width:100%!important;
+  font:14px/1.45 'Special Elite',serif!important;
+  letter-spacing:normal!important;white-space:normal!important;
+}
