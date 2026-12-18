@@ -543,3 +543,152 @@
   #her-world .mc-map span{min-height:35px!important;font-size:18px!important}
   #her-world .pattern-page{min-height:115px!important;padding:8px!important}
 }
+
+
+/* ===== SIX WORLD-BY-WORLD SCENE FINISH ===== */
+/* Give each world a substantial film/photo window and keep the paper ephemera in normal flow. */
+#her-world .coral-wall-scene,
+#her-world .pony-castle-photo,
+#her-world .gravity-photo,
+#her-world .alphabet-wall,
+#her-world .minecraft-land,
+#her-world .atelier-flatlay{
+  display:block!important;position:relative!important;width:100%!important;
+  max-width:100%!important;min-width:0!important;height:auto!important;
+  margin:18px auto 22px!important;overflow:visible!important;
+}
+#her-world .coral-wall-scene>img,
+#her-world .pony-castle-photo img,
+#her-world .gravity-photo img,
+#her-world .alphabet-wall>img,
+#her-world .minecraft-land>img,
+#her-world .atelier-flatlay>img{
+  display:block!important;width:100%!important;height:clamp(190px,24vw,245px)!important;
+  min-height:190px!important;max-height:245px!important;object-fit:cover!important;
+  object-position:center!important;
+}
+#her-world .coral-wall-scene>img{object-position:center 48%!important}
+#her-world .pony-castle-photo img{object-position:center 42%!important}
+#her-world .gravity-photo img{object-position:center 45%!important}
+#her-world .alphabet-wall>img{object-position:center 42%!important}
+#her-world .minecraft-land>img{object-position:center 50%!important;image-rendering:pixelated!important}
+#her-world .atelier-flatlay>img{object-position:center 52%!important}
+
+/* Coraline: a dark framed glimpse into the Other World, with the little door kept visible. */
+#her-world .coraline-paper .coral-wall-scene{
+  padding:12px!important;background:linear-gradient(135deg,#241c2b,#58465d)!important;
+  border:1px solid #9a829d!important;box-shadow:0 9px 20px #20182455,inset 0 0 0 4px #d6c5d8!important;
+}
+#her-world .coraline-paper .tiny-door,
+#her-world .coraline-paper .coral-door-prop{z-index:5!important}
+#her-world .coraline-paper .coral-caption{
+  margin:8px 0 14px!important;text-align:center;color:#6f5977!important;
+  font:9px 'Special Elite',serif!important;letter-spacing:.16em;
+}
+#her-world .coraline-paper .coral-stitch-line{opacity:.9!important}
+
+/* Equestria: bright framed snapshots, soft cloud trim and a proper friendship keepsake. */
+#her-world .pony-paper{
+  box-shadow:inset 0 0 30px #9b78a51a,0 7px 16px #5b426326!important;
+}
+#her-world .pony-paper .pony-castle-photo{
+  padding:9px!important;background:#fffaff!important;border:1px solid #d4b9dc!important;
+  box-shadow:2px 7px 14px #765b8730!important;transform:rotate(-1.2deg);
+}
+#her-world .pony-paper .pony-castle-photo figcaption{
+  display:block!important;margin:7px 0 0!important;text-align:center;
+  color:#80658f!important;font:9px 'Special Elite',serif!important;letter-spacing:.08em;
+}
+#her-world .pony-paper .pony-clouds,
+#her-world .pony-paper .pony-garland{
+  text-align:center;color:#9b80b0!important;letter-spacing:.25em;
+}
+#her-world .pony-paper .pony-note{
+  width:fit-content;max-width:100%;margin:10px auto;padding:8px 14px;
+  background:#fff9ff;border:1px dashed #c9afd5;box-shadow:2px 4px 8px #765b8720;
+  color:#87659b;transform:rotate(2deg);
+}
+#her-world .pony-paper .pony-card-row figure{
+  padding:7px 7px 18px!important;background:#fffdfd!important;
+  box-shadow:2px 5px 12px #765b8730!important;transform:rotate(2deg);
+}
+
+/* Gravity Falls: aged evidence photo, map scraps and a readable investigation board. */
+#her-world .gravity-paper{
+  box-shadow:inset 0 0 32px #73522b20,0 7px 16px #49332130!important;
+}
+#her-world .gravity-paper .gravity-photo{
+  padding:9px!important;background:#f4e8ce!important;border:1px solid #9d8057!important;
+  box-shadow:3px 7px 14px #3c2b1d44!important;transform:rotate(-1.5deg);
+}
+#her-world .gravity-paper .gravity-photo figcaption{
+  display:block!important;margin:7px 0 0!important;text-align:center;
+  color:#72583b!important;font:9px 'Special Elite',serif!important;
+}
+#her-world .gravity-paper .cipher-paper{
+  width:fit-content;max-width:100%;margin:14px auto!important;padding:12px 22px!important;
+  background:#f7edcf!important;border:1px dashed #a88c5e!important;
+  box-shadow:2px 4px 9px #44301e30!important;transform:rotate(2deg);
+}
+#her-world .gravity-paper .gravity-tape{z-index:4!important}
+
+/* Stranger Things: Byers-wall photo, glowing alphabet and red-lit evidence edges. */
+#her-world .stranger-paper .alphabet-wall{
+  padding:9px!important;background:#15131a!important;border:1px solid #9b5559!important;
+  box-shadow:0 0 0 4px #17141c,0 0 24px #d34c4c35!important;
+}
+#her-world .stranger-paper .wall-lights{
+  z-index:4!important;line-height:1.8!important;letter-spacing:.18em!important;
+  text-shadow:0 0 5px #ffd879,0 0 14px #f2a84b!important;
+}
+#her-world .stranger-paper .byers-bulbs{z-index:5!important}
+#her-world .stranger-paper .stranger-vines{pointer-events:none!important}
+#her-world .stranger-paper .stranger-evidence,
+#her-world .stranger-paper .cassette{position:relative!important;z-index:2!important}
+
+/* Minecraft: a framed world viewport, crisp block edges and a sturdy inventory panel. */
+#her-world .minecraft-paper .minecraft-land{
+  padding:8px!important;background:#777452!important;border:5px solid #414b37!important;
+  box-shadow:0 0 0 3px #c4b98f,0 8px 15px #3b3b2b55!important;
+}
+#her-world .minecraft-paper .mc-map-label{
+  display:block!important;margin:13px 0 4px!important;text-align:center;
+  color:#596b43!important;font:10px 'Special Elite',serif!important;letter-spacing:.14em;
+}
+#her-world .minecraft-paper .inventory-frame{max-width:100%!important}
+#her-world .minecraft-paper .mc-treasure{margin:17px auto 10px!important}
+#her-world .minecraft-paper .mc-map span{border-radius:0!important}
+
+/* Atelier: warm worktable photograph, stitched fabric library and paper patterns. */
+#her-world .atelier-paper .atelier-flatlay{
+  padding:10px!important;background:#f8f0e5!important;border:1px solid #bda58d!important;
+  box-shadow:3px 7px 15px #5e463233!important;transform:rotate(-1deg);
+}
+#her-world .atelier-paper .atelier-flatlay>img{border:1px solid #c8b39b!important}
+#her-world .atelier-paper .fabric-swatches{
+  border:1px dashed #a88d72!important;box-shadow:inset 0 0 12px #80644818!important;
+}
+#her-world .atelier-paper .fabric-note i{
+  display:inline-block!important;width:22px!important;height:22px!important;
+  margin:8px 4px!important;border:1px solid #9b8068!important;
+  box-shadow:2px 3px 5px #4d38252c!important;
+}
+#her-world .atelier-paper .fabric-note i:nth-of-type(1){background:#d9c4a9!important}
+#her-world .atelier-paper .fabric-note i:nth-of-type(2){background:#9dafa0!important}
+#her-world .atelier-paper .fabric-note i:nth-of-type(3){background:#c8a4aa!important}
+#her-world .atelier-paper .fabric-note i:nth-of-type(4){background:#e8dfcf!important}
+
+@media(max-width:760px){
+  #her-world .coral-wall-scene>img,
+  #her-world .pony-castle-photo img,
+  #her-world .gravity-photo img,
+  #her-world .alphabet-wall>img,
+  #her-world .minecraft-land>img,
+  #her-world .atelier-flatlay>img{
+    height:190px!important;min-height:190px!important;max-height:190px!important;
+  }
+  #her-world .coraline-paper .coral-wall-scene{padding:8px!important}
+  #her-world .pony-paper .pony-castle-photo{transform:none!important}
+  #her-world .gravity-paper .gravity-photo{transform:none!important}
+  #her-world .atelier-paper .atelier-flatlay{transform:none!important}
+}
