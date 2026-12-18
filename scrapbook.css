@@ -1052,3 +1052,85 @@
   #diary-page-coraline .coral-photo-pair{grid-template-columns:1fr!important}
   #diary-page-coraline .coral-clue-note{transform:none!important}
 }
+
+
+/* Interactive Coraline door and the Other Mother's suspicious little offer. */
+#diary-page-coraline .coral-door-feature{
+  width:100%!important;min-width:0!important;text-align:left!important;
+  cursor:pointer!important;font-family:inherit!important;
+  transition:transform .2s ease,box-shadow .2s ease!important;
+}
+#diary-page-coraline .coral-door-feature:hover{transform:translateY(-2px)!important;box-shadow:4px 7px 0 #b49db5!important}
+#diary-page-coraline .coral-door-feature:focus-visible{outline:3px dashed #9b718f!important;outline-offset:5px!important}
+#diary-page-coraline .coral-door-feature .coral-door-mini{
+  transition:transform .45s cubic-bezier(.2,.8,.2,1),box-shadow .35s ease!important;
+  transform-origin:left center!important;
+}
+#diary-page-coraline .coral-door-feature.opened .coral-door-mini{
+  transform:perspective(180px) rotateY(-58deg)!important;
+  box-shadow:9px 3px 12px #17111e99!important;
+}
+#diary-page-coraline .coral-door-feature.opened .coral-door-stamp{
+  background:#e5c5d3!important;color:#4c354f!important;
+}
+#diary-page-coraline .coral-door-offer{
+  position:relative!important;display:flex!important;align-items:center!important;gap:15px!important;
+  width:calc(100% - 12px)!important;box-sizing:border-box!important;
+  margin:-5px auto 22px!important;padding:17px 14px!important;
+  background:linear-gradient(135deg,#f7e8e8,#e8d5e4 65%,#d9c7df)!important;
+  border:1px solid #a88ba9!important;box-shadow:inset 0 0 0 4px #fff8f0,3px 6px 0 #78617e55!important;
+  color:#49374f!important;animation:coraline-door-reveal .38s ease both!important;
+}
+#diary-page-coraline .coral-door-offer[hidden]{display:none!important}
+#diary-page-coraline .coral-offer-eyes{
+  flex:0 0 62px!important;width:62px!important;display:flex!important;gap:7px!important;
+  align-items:center!important;justify-content:center!important;
+}
+#diary-page-coraline .coral-offer-eyes span{
+  display:flex!important;align-items:center!important;justify-content:center!important;
+  width:25px!important;height:25px!important;flex:0 0 25px!important;
+  border-radius:50%!important;background:#29202e!important;color:#f5dce7!important;
+  border:3px solid #c5a8c5!important;font-size:10px!important;
+  box-shadow:0 2px 5px #34233966!important;
+}
+#diary-page-coraline .coral-offer-copy{
+  min-width:0!important;display:flex!important;flex-direction:column!important;gap:7px!important;
+}
+#diary-page-coraline .coral-offer-kicker{
+  font:9px 'Special Elite',serif!important;letter-spacing:.1em!important;color:#87657e!important;
+}
+#diary-page-coraline .coral-offer-copy>b{
+  font:700 17px Georgia,serif!important;color:#523a58!important;
+}
+#diary-page-coraline .coral-offer-copy>p{
+  margin:0!important;font:14px/1.5 Georgia,serif!important;color:#624d63!important;
+}
+#diary-page-coraline .coral-offer-choices{
+  display:flex!important;flex-direction:column!important;gap:8px!important;margin-top:5px!important;
+}
+#diary-page-coraline .coral-offer-choices button{
+  display:block!important;width:100%!important;box-sizing:border-box!important;
+  padding:10px 12px!important;border:1px solid #a88ba9!important;border-radius:0!important;
+  background:#fff8ef!important;color:#604761!important;text-align:left!important;
+  font:13px 'Special Elite',serif!important;box-shadow:2px 3px 0 #bda9bc!important;
+}
+#diary-page-coraline .coral-offer-choices button:last-child{
+  background:#392d40!important;color:#f6e8ef!important;border-color:#6d526f!important;
+}
+#diary-page-coraline .coral-offer-choices button:active{transform:translate(2px,2px)!important;box-shadow:none!important}
+#diary-page-coraline .coral-offer-copy .coral-offer-result{
+  padding:10px!important;margin-top:4px!important;
+  background:#fff4df!important;border-left:3px solid #a77b88!important;
+  font:13px/1.5 Georgia,serif!important;color:#684d55!important;
+}
+#diary-page-coraline .coral-offer-result[hidden]{display:none!important}
+@keyframes coraline-door-reveal{
+  from{opacity:0;transform:translateY(-8px) scale(.985)}
+  to{opacity:1;transform:translateY(0) scale(1)}
+}
+@media(max-width:420px){
+  #diary-page-coraline .coral-door-offer{gap:9px!important;padding:13px 10px!important}
+  #diary-page-coraline .coral-offer-eyes{flex-basis:48px!important;width:48px!important;gap:3px!important}
+  #diary-page-coraline .coral-offer-eyes span{width:21px!important;height:21px!important;flex-basis:21px!important}
+  #diary-page-coraline .coral-offer-copy>b{font-size:15px!important}
+}
