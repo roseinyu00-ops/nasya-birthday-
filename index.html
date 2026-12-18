@@ -1926,7 +1926,7 @@ body.world-minecraft:after{background-image:linear-gradient(180deg,#182c1b33,#18
 <div class="moment"><b>Каждая наша встреча</b><p>обсуждаем все или молчим, или смотрим тупой видос, или снимаем их — это все равно лучшее время с тобой</p></div>
 </div></section>
 <section class="section" id="quiz"><div class="section-head"><small>04 · важнейший экзамен</small><h2>Насколько хорошо ты нас знаешь?</h2><p class="intro">проверка на деменцию</p></div><div class="quiz"><div class="quiz-progress" id="quizProgress">Вопрос 1 из 8</div><div class="quiz-bar"><span id="quizBar"></span></div><div class="quiz-q" id="question"></div><div class="quiz-answers" id="answers"></div><div class="result" id="result" aria-live="polite"></div><button class="quiz-next" id="quizNext" onclick="nextQuestion()" style="display:none">Дальше ♡</button><button class="quiz-next" id="quizRestart" onclick="restartQuiz()" style="display:none">Пройти ещё раз</button></div></section>
-<section class="section" id="secret"><div class="section-head"><small>05 · засекречено</small><h2>Некоторые моменты легендарны</h2></div><p class="intro">Один случай заслуживает отдельного места в нашей истории. Но сначала убедись, что готова.</p><div style="text-align:center"><button class="secretbtn" id="secretBtn" onclick="reveal()">Открыть секретное досье ♡</button></div><div class="secret" id="secretPhoto"><img src="assets/secret-clown.jpg" alt="Секретное досье THE DK INCIDENT"><p>«ЛИЦЕМЕР». Это уже история.</p></div></section>
+<section class="section" id="secret"><div class="section-head"><small>05 · засекречено</small><h2>Некоторые моменты легендарны</h2></div><p class="intro">Один случай заслуживает отдельного места в нашей истории. Но сначала убедись, что готова.</p><div style="text-align:center"><button class="secretbtn" id="secretBtn" onclick="reveal()">Открыть секретное досье ♡</button></div><div class="secret" id="secretPhoto"><img src="assets/secret-clown.jpg" alt="Секретное досье THE DK INCIDENT"><p>«ЛИЦЕМЕР». Это уже история.</p><div class="secret-note">Это секрет, но..... забудь подруга мои цифры удали с контакта не звони мне больше мне больше ничего не надо от тебя от тебя</div></div></section>
 <section class="section" id="her-world">
 <div class="section-head"><small>06 · PRIVATE ARCHIVE · № 019</small><h2>ДОСЬЕ</h2><p class="world-intro">Личный scrapbook-архив Настюши: фотографии, маленькие факты, секретные записки и следы её любимых вселенных. ♡</p></div>
 <div class="scrapbook-book">
@@ -2082,6 +2082,11 @@ function openDossierPhoto(title,copy,source){const m=document.getElementById('do
 </div>
 </section>
 <section class="section" id="letter"><div class="section-head"><small>07 · самое главное</small><h2>Письмо для тебя</h2></div><div class="letter"><div class="write">Моя дорогая Насюша,</div><p>С днем рождения, моя любимая Насюша!!<br>Ты стала взрослее чоорттт...ладно эта крута. Всего тебе лучшего и наилучшего и ничего наихудшего. Хорошего здоровья, что физического, что ментального ОБЯЗАТЕЛЬНО!!! Много-много деняк, чтобы покупать больше материала для твоих творений и безделушек канефна. Надеюсь этот день пройдёт для тебя идеально и никто его не испортит. (Ну и чтобы тебе понравились мои вот эти подарочки🥺🥺)</p><p>Ты у меня самая лучшая и любимая, моя элпешко. Очень сильно тебя люблю муамуа</p><div class="write">Всегда твоя, я ♡</div></div></section>
+
+<style id="secret-note-style">
+.secret-note{margin:16px 5px 5px;padding:18px 15px;background:#fff8fa;border:1px dashed #dfb8c6;color:#98717f;font:italic 16px/1.85 'Playfair Display',serif;text-align:center;box-shadow:2px 3px 0 #f2e2e8;transform:rotate(-.5deg);overflow-wrap:anywhere}
+@media(max-width:600px){.secret-note{font-size:14px;padding:15px 12px;line-height:1.8}}
+</style>
 <audio id="birthdayMusic" preload="auto" style="display:none"><source src="%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D1%8C%20%D1%81%D0%B5%D0%B1%D0%B5%20-%20mzlff,%20pyrokinesis.mp3" type="audio/mpeg"></audio>
 <audio id="licemerMusic" preload="auto" style="display:none"><source src="doublefaced.mp3" type="audio/mpeg"></audio>
 <footer class="footer">сделано с любовью, только для тебя <span class="spark">୨୧</span></footer>
