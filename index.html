@@ -2785,5 +2785,46 @@ document.addEventListener('DOMContentLoaded',()=>{renderQuestion();buildPixelHea
  #her-world .pony-values b{font-size:10px}
  #her-world .pony-card-row img{height:105px}
 }
+
+/* Final mobile collage repair: readable keepsake pieces, no squeezed vertical note. */
+#her-world .jc-pony{
+ position:relative!important;display:block!important;height:470px!important;min-height:470px!important;
+ overflow:visible!important;box-sizing:border-box!important;margin:22px 0 24px!important;padding:8px!important;
+}
+#her-world .jc-pony .junk-photo{position:absolute!important;display:flex!important;flex-direction:column!important;box-sizing:border-box!important;min-width:0!important}
+#her-world .jc-pony .junk-photo.jp-a{
+ left:2%!important;right:auto!important;top:12px!important;width:46%!important;height:178px!important;transform:rotate(-3deg)!important;
+}
+#her-world .jc-pony .junk-photo.jp-b{
+ left:auto!important;right:2%!important;top:12px!important;width:46%!important;height:178px!important;transform:rotate(3deg)!important;
+}
+#her-world .jc-pony .junk-photo img{
+ display:block!important;width:100%!important;height:125px!important;min-height:0!important;object-fit:cover!important;flex:0 0 125px!important;
+}
+#her-world .jc-pony .junk-photo figcaption{
+ display:block!important;width:100%!important;white-space:normal!important;text-align:center!important;font-size:9px!important;line-height:1.25!important;
+}
+#her-world .jc-pony .junk-note{
+ position:absolute!important;left:3%!important;right:auto!important;top:230px!important;bottom:auto!important;
+ display:block!important;width:53%!important;min-width:0!important;min-height:112px!important;height:auto!important;
+ box-sizing:border-box!important;padding:14px 12px!important;writing-mode:horizontal-tb!important;white-space:normal!important;
+ word-break:normal!important;overflow-wrap:break-word!important;hyphens:none!important;
+ font:italic 14px/1.45 Georgia,serif!important;transform:rotate(-2deg)!important;z-index:5!important;
+}
+#her-world .jc-pony .junk-ticket{
+ position:absolute!important;left:auto!important;right:3%!important;top:270px!important;bottom:auto!important;width:37%!important;
+ min-width:0!important;box-sizing:border-box!important;transform:rotate(2deg)!important;z-index:4!important;
+}
+#her-world .jc-pony .pony-stamp{
+ position:absolute!important;left:42%!important;right:auto!important;top:205px!important;width:68px!important;height:68px!important;z-index:6!important;
+}
+@media(max-width:430px){
+ #her-world .jc-pony{height:485px!important;min-height:485px!important}
+ #her-world .jc-pony .junk-photo.jp-a,#her-world .jc-pony .junk-photo.jp-b{width:45%!important;height:168px!important}
+ #her-world .jc-pony .junk-photo img{height:115px!important;flex-basis:115px!important}
+ #her-world .jc-pony .junk-note{top:225px!important;width:52%!important;font-size:13px!important}
+ #her-world .jc-pony .junk-ticket{top:280px!important;width:38%!important}
+ #her-world .jc-pony .pony-stamp{top:205px!important;left:42%!important}
+}
 </style>
 </body></html>
