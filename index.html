@@ -1936,108 +1936,97 @@ body.world-minecraft:after{background-image:linear-gradient(180deg,#182c1b33,#18
     </div>
   <div class="book-pages">
     <article class="book-spread active" id="diary-page-profile" role="tabpanel">
-<div class="coquette-dossier">
-<section class="pink-file-cover">
-<div class="lace-edge"></div><span class="file-stamp">ЛИЧНОЕ ДЕЛО · № 019</span>
-<div class="cover-bow">୨୧</div><p class="cover-hand">для самой любимой</p><h2>Насюши</h2>
-<p class="cover-note">маленькая папка с большой историей</p>
-<div class="cover-ribbon">открыть и улыбнуться ♡</div>
-<button class="open-pink-file" onclick="document.getElementById('nasya-pages').scrollIntoView({behavior:'smooth'})">развязать ленточку ↓</button>
-</section>
-<section class="pink-file-spread" id="nasya-pages">
-<div class="pink-page-header"><span>НАШ АЛЬБОМ</span><span>21 · 12 · 2026</span></div>
-<h3>Ну конечно, это ты ♡</h3>
-<p class="pink-page-lead">Столько всего за эти годы — и сколько ещё впереди.</p>
-<div class="pink-collage">
-<div class="portrait-scrap">
-<div class="photo-corner corner-one"></div><div class="photo-corner corner-two"></div>
-<span class="scrap-label">сшито с любовью</span>
-<svg class="felt-girl" viewBox="0 0 440 510" role="img" aria-label="Объёмная текстильная аппликация девушки из розового и коричневого фетра: мягкие слои ткани, вышитые детали, красноватые глаза, без очков">
+<style id="nasya-user-album-style">
+.nasya-dossier{--pink-bg:#fdf0f3;--pink-soft:#f8dce4;--pink-mid:#e8b4c4;--pink-deep:#c97b93;--rose:#a85c72;--cream:#fff9f7;--ink:#5c3a44;position:relative;isolation:isolate;max-width:780px;margin:0 auto;padding:20px 16px 38px;color:var(--ink);font-family:'Cormorant Garamond',serif;background:radial-gradient(circle at 20% 10%,#fff 0%,transparent 40%),radial-gradient(circle at 80% 90%,#ffe4ec 0%,transparent 45%),var(--pink-bg);border-radius:16px;overflow:hidden}
+.nasya-dossier *{box-sizing:border-box}
+.nasya-dossier .bg-hearts{position:absolute;inset:0;pointer-events:none;z-index:-1;background-image:radial-gradient(circle,rgba(232,180,196,.35) 2px,transparent 2.5px),radial-gradient(circle,rgba(232,180,196,.2) 1.5px,transparent 2px);background-size:90px 90px,140px 140px;background-position:0 0,40px 60px}
+.nasya-dossier .top-ribbon{display:flex;align-items:center;justify-content:space-between;gap:8px;border-bottom:1px solid #c97b934d;padding:10px 4px 14px;margin-bottom:20px;font:20px 'Caveat',cursive;color:var(--pink-deep)}
+.nasya-dossier .logo{font:34px 'Marck Script',cursive;color:var(--pink-mid);text-shadow:0 2px 4px #c97b9340}
+.nasya-dossier .album{background:linear-gradient(135deg,#ffffff99,transparent 60%),var(--cream);border:1px solid #c97b9340;border-radius:18px;box-shadow:0 18px 40px #a85c7226,inset 0 0 0 6px #f8dce473,inset 0 0 40px #e8b4c426;padding:26px 20px;position:relative;overflow:hidden}
+.nasya-dossier .album:before{content:'';position:absolute;inset:12px;border:1.5px dashed #c97b9347;border-radius:12px;pointer-events:none}
+.nasya-dossier .case-head{display:flex;justify-content:space-between;gap:10px;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--pink-deep);margin-bottom:14px}
+.nasya-dossier h1{font:400 42px/1.1 'Marck Script',cursive;color:var(--rose);margin:0 0 6px}
+.nasya-dossier .subtitle{font:24px 'Caveat',cursive;color:var(--pink-deep);margin:0 0 22px}
+.nasya-dossier .felt-card{background:linear-gradient(160deg,#fff,#fdeef2);border-radius:16px;padding:16px 14px 18px;box-shadow:0 10px 24px #a85c721f,inset 0 1px 0 #fff;border:1px solid #c97b9333;text-align:center;position:relative;margin-bottom:26px}
+.nasya-dossier .felt-card:after{content:'';position:absolute;top:-10px;left:50%;transform:translateX(-50%) rotate(-2deg);width:90px;height:22px;background:repeating-linear-gradient(45deg,#f3c6d3,#f3c6d3 6px,#f8dce4 6px,#f8dce4 12px);opacity:.8;border-radius:3px;box-shadow:0 2px 4px #a85c7226}
+.nasya-dossier .felt-label{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--pink-deep);margin-bottom:10px}
+.nasya-dossier .felt-portrait{width:220px;height:240px;max-width:100%;margin:0 auto 12px;display:block;filter:drop-shadow(0 8px 12px #a85c722e)}
+.nasya-dossier .felt-caption{font:23px 'Caveat',cursive;color:var(--rose)}
+.nasya-dossier .felt-sub{font-size:13px;color:#a9848f;letter-spacing:.5px}
+.nasya-dossier .collage{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.nasya-dossier .note{background:#fffaf8;border:1px solid #c97b9338;border-radius:12px;padding:14px;position:relative;box-shadow:0 6px 16px #a85c7214;font-size:16px;line-height:1.45}
+.nasya-dossier .note:before{content:'';position:absolute;top:-8px;left:16px;width:42px;height:14px;background:#e8b4c4bf;transform:rotate(-3deg);border-radius:2px}
+.nasya-dossier .note .num{font-size:11px;letter-spacing:1.5px;color:var(--pink-mid);margin-bottom:4px;display:block}
+.nasya-dossier .note h3{font:400 24px 'Marck Script',cursive;color:var(--rose);margin:0 0 6px}
+.nasya-dossier .note p{color:#6a4a53;font-size:15px;margin:0}
+.nasya-dossier .note .sign{display:block;text-align:right;font:19px 'Caveat',cursive;color:var(--pink-deep);margin-top:6px}
+.nasya-dossier .easter{background:linear-gradient(160deg,#fff6f9,#fbe3ea);border:1px dashed #c97b9373;border-radius:14px;padding:14px 12px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;min-height:150px;position:relative;transform:rotate(-1deg)}
+.nasya-dossier .easter:nth-child(even){transform:rotate(1.2deg)}
+.nasya-dossier .easter svg{width:56px;height:56px;margin-bottom:8px}
+.nasya-dossier .easter .tag{font-size:10px;letter-spacing:1.5px;text-transform:uppercase;color:var(--pink-deep);margin-bottom:4px}
+.nasya-dossier .easter p{font:20px/1.2 'Caveat',cursive;color:var(--rose);margin:0}
+.nasya-dossier .sea-note{grid-column:span 2;background:linear-gradient(120deg,#fde9ef,#e9f4f8);border-radius:16px;padding:16px;border:1px solid #a85c7230;display:flex;align-items:center;gap:16px}
+.nasya-dossier .sea-note svg{width:80px;height:80px;flex-shrink:0}
+.nasya-dossier .sea-note p{font:21px/1.25 'Caveat',cursive;color:var(--rose);margin:0}
+.nasya-dossier .btn{display:block;margin:28px auto 0;font:24px 'Caveat',cursive;color:#fff;background:linear-gradient(135deg,var(--pink-deep),var(--rose));border:0;border-radius:999px;padding:14px 34px;cursor:pointer;box-shadow:0 8px 18px #a85c724d;transition:transform .2s,box-shadow .2s}
+.nasya-dossier .btn:hover{transform:translateY(-2px);box-shadow:0 12px 24px #a85c7266}
+.nasya-dossier .final{display:none;margin-top:26px;text-align:center;background:linear-gradient(135deg,#fff,#fde7ee);border-radius:16px;padding:24px;border:1px solid #c97b934d;box-shadow:0 12px 28px #a85c7226}
+.nasya-dossier .final.show{display:block;animation:nasyaFadeIn .8s ease}
+@keyframes nasyaFadeIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.nasya-dossier .final h2{font:38px 'Marck Script',cursive;color:var(--rose);margin:0 0 10px}
+.nasya-dossier .final p{font:23px/1.4 'Caveat',cursive;color:#7a515c;margin:0}
+.nasya-dossier .jelly{position:absolute;opacity:.55;pointer-events:none;animation:nasyaFloat 6s ease-in-out infinite}
+@keyframes nasyaFloat{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-10px) rotate(3deg)}}
+@media(max-width:560px){.nasya-dossier{padding:14px 10px 28px}.nasya-dossier .collage{grid-template-columns:1fr}.nasya-dossier .sea-note{grid-column:span 1}.nasya-dossier h1{font-size:34px}.nasya-dossier .felt-portrait{width:180px;height:200px}.nasya-dossier .top-ribbon{font-size:17px}.nasya-dossier .album{padding:24px 15px}.nasya-dossier .sea-note{gap:10px}.nasya-dossier .sea-note svg{width:66px;height:66px}}
+</style>
+
+<div class="nasya-dossier">
+<div class="bg-hearts"></div>
+<svg class="jelly" style="top:8%;left:4%;width:60px" viewBox="0 0 60 80"><ellipse cx="30" cy="26" rx="20" ry="16" fill="#f5c6d4"/><path d="M14 30q4 14 0 24M24 34q2 14-2 22M34 34q2 14 4 20M44 30q-2 12 2 20" stroke="#e8a2b6" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
+<svg class="jelly" style="bottom:10%;right:5%;width:50px;animation-delay:2s" viewBox="0 0 60 80"><ellipse cx="30" cy="26" rx="18" ry="14" fill="#f8dce4"/><path d="M16 30q4 12 0 20M26 34q2 12-2 18M36 34q2 12 4 18M44 30q-2 10 2 16" stroke="#e8a2b6" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
+<div class="top-ribbon"><span>альбом наших воспоминаний</span><span class="logo">9e</span><span>21 декабря ♡</span></div>
+<div class="album">
+<div class="case-head"><span>CASE FILE / 019</span><span>21 · 12 · 2026</span></div>
+<h1>Настюша ♡</h1>
+<p class="subtitle">человек, с которым история началась так давно, что уже не помещается в один том</p>
+<div class="felt-card">
+<div class="felt-label">hand-sewn portrait · один в своём роде</div>
+<svg class="felt-portrait" viewBox="0 0 220 240" xmlns="http://www.w3.org/2000/svg">
 <defs>
-<linearGradient id="skinF" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#ffe0cf"/><stop offset=".5" stop-color="#eebba8"/><stop offset="1" stop-color="#c9877e"/></linearGradient>
-<linearGradient id="hairF" x1=".1" y1="0" x2=".8" y2="1"><stop stop-color="#704538"/><stop offset=".35" stop-color="#a96c4e"/><stop offset=".68" stop-color="#c28a67"/><stop offset="1" stop-color="#704333"/></linearGradient>
-<linearGradient id="dressF" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#9d6679"/><stop offset="1" stop-color="#694354"/></linearGradient>
-<radialGradient id="cheekF"><stop stop-color="#d98586" stop-opacity=".65"/><stop offset="1" stop-color="#e9a99b" stop-opacity="0"/></radialGradient>
-<pattern id="feltGrain" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M1 4l7-2m3 9l7-3M4 18l6-2m7 3l3-1" stroke="#fff5ed" stroke-opacity=".32" stroke-width="1.5" stroke-linecap="round"/><path d="M3 8l3 1m10-7l4 1" stroke="#704d44" stroke-opacity=".14" stroke-width="1"/></pattern>
-<pattern id="feltPinkGrain" width="18" height="18" patternUnits="userSpaceOnUse"><path d="M2 5l5-2m3 9l5-2M4 16l4-1" stroke="#fff" stroke-opacity=".38" stroke-width="1.3" stroke-linecap="round"/></pattern>
-<filter id="feltDepth" x="-35%" y="-35%" width="180%" height="190%"><feGaussianBlur in="SourceAlpha" stdDeviation="7" result="blur"/><feOffset dy="9" dx="2" result="off"/><feComponentTransfer in="off" result="shadow"><feFuncA type="linear" slope=".3"/></feComponentTransfer><feMerge><feMergeNode in="shadow"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-<filter id="feltNap"><feTurbulence type="fractalNoise" baseFrequency=".75" numOctaves="2" seed="8" result="noise"/><feColorMatrix in="noise" type="saturate" values="0" result="mono"/><feComponentTransfer in="mono" result="fuzz"><feFuncA type="table" tableValues="0 .13"/></feComponentTransfer><feBlend in="SourceGraphic" in2="fuzz" mode="soft-light"/></filter>
+<filter id="feltNoiseN"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="3" result="noise"/><feColorMatrix in="noise" type="saturate" values=".2" result="gray"/><feComponentTransfer in="gray" result="soft"><feFuncA type="linear" slope=".12"/></feComponentTransfer><feBlend in="SourceGraphic" in2="soft" mode="multiply"/></filter>
+<filter id="soft3dN" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="6" stdDeviation="5" flood-color="#a85c72" flood-opacity=".28"/></filter>
+<linearGradient id="skinN" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6c9b8"/><stop offset="1" stop-color="#e8a894"/></linearGradient>
+<linearGradient id="hairN" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c98a6b"/><stop offset="1" stop-color="#a66a52"/></linearGradient>
+<linearGradient id="shirtN" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3e3340"/><stop offset="1" stop-color="#2b232e"/></linearGradient>
+<pattern id="stitchN" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M0 5H10" stroke="#fff" stroke-width="1.2" stroke-dasharray="3 4" opacity=".65"/></pattern>
 </defs>
-<!-- shoulders and clothing, layered padded felt -->
-<path d="M66 480Q72 392 124 361Q159 340 219 342Q287 337 326 374Q366 412 376 480Z" fill="url(#dressF)" stroke="#563749" stroke-width="10" filter="url(#feltDepth)"/>
-<path d="M66 480Q72 392 124 361Q159 340 219 342Q287 337 326 374Q366 412 376 480Z" fill="url(#feltPinkGrain)" opacity=".65"/>
-<path d="M163 348Q218 378 274 347L295 393Q221 428 143 392Z" fill="#f7dce0" stroke="#d49daa" stroke-width="8" filter="url(#feltDepth)"/>
-<path d="M164 354Q220 382 273 353" fill="none" stroke="#fff3ef" stroke-width="3" stroke-dasharray="3 9"/>
-<!-- back hair mass -->
-<path d="M102 205Q72 78 176 38Q283 0 345 96Q389 165 352 310Q342 371 300 395L119 386Q72 327 79 254Z" fill="url(#hairF)" stroke="#654033" stroke-width="11" filter="url(#feltDepth)"/>
-<path d="M102 205Q72 78 176 38Q283 0 345 96Q389 165 352 310Q342 371 300 395L119 386Q72 327 79 254Z" fill="url(#feltGrain)" opacity=".8"/>
-<!-- face and neck -->
-<path d="M178 292L176 355Q219 384 265 350L258 291Z" fill="url(#skinF)" stroke="#bd8276" stroke-width="7" filter="url(#feltDepth)"/>
-<path d="M127 160Q132 83 215 76Q301 76 319 163L308 269Q294 334 224 346Q151 337 132 269Z" fill="url(#skinF)" stroke="#c9877e" stroke-width="9" filter="url(#feltDepth)"/>
-<path d="M127 160Q132 83 215 76Q301 76 319 163L308 269Q294 334 224 346Q151 337 132 269Z" fill="url(#feltGrain)" opacity=".7"/>
-<!-- front hair cap with individual locks -->
-<path d="M118 186Q102 95 179 53Q245 19 306 80Q336 111 329 191Q298 158 275 126Q248 161 209 150Q167 142 145 182Z" fill="url(#hairF)" stroke="#694332" stroke-width="10" filter="url(#feltDepth)"/>
-<path d="M118 186Q102 95 179 53Q245 19 306 80Q336 111 329 191Q298 158 275 126Q248 161 209 150Q167 142 145 182Z" fill="url(#feltGrain)" opacity=".9"/>
-<path d="M143 176Q147 99 193 68Q161 123 173 158M191 153Q213 83 252 68Q224 111 229 149M240 148Q273 93 299 106" fill="none" stroke="#d8a17d" stroke-width="10" stroke-linecap="round" opacity=".55"/>
-<path d="M111 167Q89 244 120 322Q135 357 157 372Q116 348 96 294Q75 227 99 165Z" fill="#8e5943" stroke="#674132" stroke-width="7"/>
-<path d="M316 155Q351 225 318 319Q305 354 283 371Q328 347 344 291Q361 218 333 157Z" fill="#80503c" stroke="#674132" stroke-width="7"/>
-<!-- eyebrows, eyes, embroidered red irises -->
-<path d="M155 205Q178 189 199 205M247 204Q269 187 291 203" fill="none" stroke="#68463a" stroke-width="9" stroke-linecap="round"/>
-<path d="M154 226Q177 209 200 226Q178 250 154 226Z" fill="#fff1e8" stroke="#9e6c60" stroke-width="4"/>
-<path d="M245 225Q269 208 292 225Q268 250 245 225Z" fill="#fff1e8" stroke="#9e6c60" stroke-width="4"/>
-<ellipse cx="178" cy="228" rx="10" ry="13" fill="#a74450"/><ellipse cx="269" cy="227" rx="10" ry="13" fill="#a74450"/>
-<ellipse cx="179" cy="229" rx="5" ry="8" fill="#33262a"/><ellipse cx="269" cy="228" rx="5" ry="8" fill="#33262a"/>
-<circle cx="182" cy="224" r="3.2" fill="#fff9f3"/><circle cx="272" cy="223" r="3.2" fill="#fff9f3"/>
-<path d="M157 226Q177 207 200 226M245 225Q269 206 292 225" fill="none" stroke="#7e4f48" stroke-width="3" stroke-dasharray="2 7"/>
-<!-- cheeks, nose, mouth: stitched felt details -->
-<ellipse cx="147" cy="264" rx="29" ry="17" fill="url(#cheekF)"/><ellipse cx="298" cy="263" rx="29" ry="17" fill="url(#cheekF)"/>
-<path d="M222 229Q211 259 224 266" fill="none" stroke="#c17f76" stroke-width="5" stroke-linecap="round"/>
-<path d="M198 290Q222 307 249 288Q225 317 198 290Z" fill="#a95c68" stroke="#934e5b" stroke-width="3"/>
-<path d="M204 291Q224 297 244 290" fill="none" stroke="#f4c3b8" stroke-width="3"/>
-<!-- stitch line around silhouette and textile shine -->
-<path d="M111 196Q91 111 157 62Q228 12 298 73Q344 115 334 198M91 244Q86 319 132 362M314 356Q354 312 347 238" fill="none" stroke="#f3d7c4" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="2 10" opacity=".9"/>
-<path d="M82 476Q220 495 359 476" fill="none" stroke="#dba9b9" stroke-width="4" stroke-dasharray="3 9"/>
-<path d="M96 99Q136 31 218 27" fill="none" stroke="#fff0df" stroke-width="9" opacity=".15" stroke-linecap="round"/>
+<ellipse cx="110" cy="224" rx="78" ry="10" fill="#c97b93" opacity=".18"/>
+<g filter="url(#soft3dN)"><path d="M48 205Q42 150 72 130Q110 116 148 130Q178 150 172 205Q110 222 48 205Z" fill="url(#shirtN)" filter="url(#feltNoiseN)"/><path d="M82 130Q110 148 138 130Q128 122 110 126Q92 122 82 130Z" fill="#f4e7ea" filter="url(#feltNoiseN)"/><path d="M54 202Q110 216 166 202" fill="none" stroke="#fff" stroke-width="1.4" stroke-dasharray="4 4" opacity=".55"/></g>
+<g filter="url(#soft3dN)"><path d="M52 120Q34 70 58 36Q84 8 118 14Q156 20 166 58Q176 96 154 126Q140 142 110 142Q72 142 52 120Z" fill="url(#hairN)" filter="url(#feltNoiseN)"/></g>
+<g filter="url(#soft3dN)"><ellipse cx="110" cy="88" rx="46" ry="50" fill="url(#skinN)" filter="url(#feltNoiseN)"/></g>
+<g><path d="M64 74Q70 38 108 32Q146 30 158 66Q146 52 122 52Q100 50 86 62Q76 70 64 74Z" fill="url(#hairN)" filter="url(#feltNoiseN)"/><path d="M60 92Q50 112 64 132M160 92Q170 112 156 132" stroke="#a66a52" stroke-width="7" fill="none" stroke-linecap="round" opacity=".85"/></g>
+<path d="M70 44Q110 18 150 48" fill="none" stroke="#fff" stroke-width="1.5" stroke-dasharray="4 5" opacity=".7"/>
+<g><circle cx="92" cy="88" r="10" fill="#fff" opacity=".9"/><circle cx="128" cy="88" r="10" fill="#fff" opacity=".9"/><circle cx="93" cy="89" r="5.5" fill="#a74450"/><circle cx="129" cy="89" r="5.5" fill="#a74450"/><circle cx="91" cy="86" r="2" fill="#fff"/><circle cx="127" cy="86" r="2" fill="#fff"/><path d="M82 82l-6-3M138 82l6-3" stroke="#6b4048" stroke-width="1.6" stroke-linecap="round"/></g>
+<path d="M80 72Q90 66 100 70M120 70Q130 66 140 72" stroke="#8a5748" stroke-width="3" fill="none" stroke-linecap="round"/>
+<ellipse cx="78" cy="104" rx="10" ry="6" fill="#e88a9a" opacity=".38"/><ellipse cx="142" cy="104" rx="10" ry="6" fill="#e88a9a" opacity=".38"/>
+<path d="M110 92q3 7-1 12" stroke="#c98775" stroke-width="2.2" fill="none" stroke-linecap="round"/><path d="M98 116Q110 126 122 116" stroke="#a85c5c" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+<path d="M150 48q6-8 12-2q6 6-12 18q-18-12-12-18q6-6 12 2Z" fill="#f2a7bb" stroke="#fff" stroke-width="1.2"/>
 </svg>
-<p class="portrait-caption">я пыталась бы сшить тебя один в один, но ты слишком уникальная ♡</p>
+<div class="felt-caption">маленькая Настюша из фетра ♡</div><div class="felt-sub">слои ткани · мягкая набивка · ручные стежки</div>
 </div>
-
-<div class="memory-note note-child"><span class="note-tape"></span><small>ИЗ СТАРЫХ ВРЕМЁН</small><b>С трёх лет вместе</b><p>Мы столько лет друг друга знаем, что уже и не вспомнить жизнь до этого.</p><span class="handwriting">это вообще-то целая вечность</span></div>
-<div class="memory-note note-school"><span class="note-tape"></span><small>ШКОЛЬНЫЙ АРХИВ</small><b>Девять лет в одном классе</b><p>И после всех этих лет нам всё ещё есть о чём болтать.</p></div>
-<div class="memory-note note-craft"><span class="note-tape"></span><small>ТВОИ РУКИ</small><b>Шьёшь и рисуешь</b><p>Мне нравится, что ты умеешь придумывать и делать вещи сама.</p></div>
-
-<div class="sticker minecraft-sticker">
-<svg viewBox="0 0 150 130" role="img" aria-label="Пиксельная алмазная кирка Minecraft"><path d="M13 24H39V11H91V24H130V50H104V63H78V76H65V102H52V115H26V89H39V63H52V50H26V37H13Z" fill="#39a9a8" stroke="#286e78" stroke-width="5" shape-rendering="crispEdges"/><path d="M26 24H52V37H39V50H26ZM65 24H91V37H65ZM104 37H130V50H104Z" fill="#a6eee2"/><path d="M65 63H91V76H78V89H65V102H52V115H26V89H39V76H52V63Z" fill="#9a6747" stroke="#684531" stroke-width="4" shape-rendering="crispEdges"/><path d="M52 76H65V89H52ZM39 102H52V115H39Z" fill="#c18b62"/></svg>
-<span class="sticker-caption">на всякий случай — кирка</span>
+<div class="collage">
+<div class="note"><span class="num">01</span><h3>С трёх лет</h3><p>Мы знакомы с самого детства. Это уже не просто дружба, а целая общая история.</p><span class="sign">давно-давно ♡</span></div>
+<div class="note"><span class="num">02</span><h3>Девять лет рядом</h3><p>Столько лет в одном классе — и всё равно нам есть что обсудить.</p><span class="sign">школьный архив</span></div>
+<div class="note"><span class="num">03</span><h3>Руки всё помнят</h3><p>Ты шьёшь и рисуешь — превращаешь обычные материалы в вещи со своим характером.</p><span class="sign">сохранить навсегда</span></div>
+<div class="easter"><svg viewBox="0 0 64 64"><path d="M10 48L44 14" stroke="#8b5a2b" stroke-width="6" stroke-linecap="round"/><path d="M34 8Q48 10 56 22Q44 24 36 16Z" fill="#7ed6c8" stroke="#3a9c8e" stroke-width="2"/><path d="M38 12Q46 14 52 22" fill="none" stroke="#d4fff8" stroke-width="1.5"/></svg><div class="tag">инструмент</div><p>алмазная кирка —<br>на случай шахты</p></div>
+<div class="easter"><svg viewBox="0 0 64 64"><circle cx="22" cy="26" r="9" fill="#fff" stroke="#c97b93" stroke-width="2"/><circle cx="22" cy="26" r="4" fill="#c97b93"/><circle cx="42" cy="26" r="9" fill="#fff" stroke="#c97b93" stroke-width="2"/><circle cx="42" cy="26" r="4" fill="#c97b93"/><path d="M10 22Q14 6 32 8Q50 8 54 22" fill="none" stroke="#5a7fa8" stroke-width="5" stroke-linecap="round"/><path d="M24 40Q32 46 40 40" fill="none" stroke="#a85c72" stroke-width="2" stroke-dasharray="2 3"/></svg><div class="tag">другой мир</div><p>Коралина за потайной дверью.<br>Пуговицы не трогать.</p></div>
+<div class="easter"><svg viewBox="0 0 64 64"><g transform="translate(32 32)" fill="#7a2e46"><path d="M0-22Q6-8 0 0Q-6-8 0-22Z"/><path d="M0-22Q6-8 0 0Q-6-8 0-22Z" transform="rotate(45)"/><path d="M0-22Q6-8 0 0Q-6-8 0-22Z" transform="rotate(90)"/><path d="M0-22Q6-8 0 0Q-6-8 0-22Z" transform="rotate(135)"/><path d="M0-22Q6-8 0 0Q-6-8 0-22Z" transform="rotate(180)"/><path d="M0-22Q6-8 0 0Q-6-8 0-22Z" transform="rotate(225)"/><path d="M0-22Q6-8 0 0Q-6-8 0-22Z" transform="rotate(270)"/><path d="M0-22Q6-8 0 0Q-6-8 0-22Z" transform="rotate(315)"/></g><circle cx="32" cy="32" r="7" fill="#c97b93"/><circle cx="32" cy="32" r="3" fill="#fff" opacity=".7"/></svg><div class="tag">правило № 3</div><p>Демогоргона<br>не кормить после полуночи</p></div>
+<div class="sea-note"><svg viewBox="0 0 90 90"><ellipse cx="45" cy="30" rx="26" ry="19" fill="#f5c6d4" opacity=".9"/><path d="M22 36q5 16 0 28M34 40q3 16-2 26M46 42q2 16 3 24M58 40q-2 14 3 24M68 36q-4 14 0 24" stroke="#e8a2b6" stroke-width="3" fill="none" stroke-linecap="round"/><circle cx="14" cy="20" r="3" fill="#fff" opacity=".8"/><circle cx="78" cy="14" r="2.5" fill="#fff" opacity=".8"/><circle cx="70" cy="70" r="2" fill="#fff" opacity=".7"/></svg><p>Спанч Боб где-то рядом.<br>Медузы плавают в соседнем томе ♡</p></div>
 </div>
-
-<div class="sticker coraline-sticker">
-<svg viewBox="0 0 190 210" role="img" aria-label="Коралина как бумажная наклейка: синее каре, жёлтый плащ, большие чёрные пуговицы вместо глаз">
-<path d="M43 66Q33 18 92 14Q153 14 151 75L142 144L51 146Z" fill="#3b83a5" stroke="#275a79" stroke-width="6" filter="drop-shadow(2px 4px 3px #61444b55)"/>
-<path d="M61 60Q65 29 100 30Q135 32 136 66L132 117Q123 142 96 142Q69 138 59 113Z" fill="#f1c4a8" stroke="#b77e70" stroke-width="5"/>
-<path d="M48 69Q55 23 94 21Q132 17 148 57L141 81Q121 63 107 51Q89 74 58 83Z" fill="#337da2" stroke="#285d7a" stroke-width="5"/>
-<circle cx="81" cy="86" r="11" fill="#332e34"/><circle cx="119" cy="86" r="11" fill="#332e34"/><circle cx="78" cy="82" r="3" fill="#fff"/><circle cx="116" cy="82" r="3" fill="#fff"/>
-<path d="M97 96L91 111L100 113" fill="none" stroke="#b97970" stroke-width="3"/><path d="M85 124Q100 132 115 122" fill="none" stroke="#a75f65" stroke-width="4"/>
-<path d="M35 153L68 135L97 153L127 135L161 154L145 197H47Z" fill="#f0c63f" stroke="#ba9233" stroke-width="6"/>
-<path d="M68 137L97 154L127 137" fill="none" stroke="#fff0a7" stroke-width="5"/>
-<path d="M48 158L59 189M144 158L132 189" stroke="#fff0a7" stroke-width="4" stroke-dasharray="4 6"/>
-</svg><span class="sticker-caption">за дверцей — другой мир</span>
-</div>
-
-<div class="sticker demogorgon-sticker">
-<svg viewBox="0 0 210 210" role="img" aria-label="Демогоргон из Очень странных дел, вырезка-наклейка с раскрытыми лепестками головы"><path d="M105 186Q82 158 91 127Q60 143 38 117Q61 109 76 96Q45 90 43 59Q73 67 92 83Q77 49 99 22Q111 54 111 81Q139 48 170 57Q154 91 129 102Q163 101 181 128Q149 144 119 127Q137 161 105 186Z" fill="#b86d76" stroke="#874d5a" stroke-width="7" filter="drop-shadow(3px 5px 3px #67454b55)"/><path d="M105 178Q85 147 103 111Q124 146 105 178Z" fill="#e8a0a1"/><path d="M103 111Q75 91 60 65Q92 74 105 100Q112 70 151 64Q136 97 110 112Q151 107 166 129Q132 132 110 119Q126 152 105 178" fill="#d98a91" stroke="#f2b9b6" stroke-width="3"/><path d="M105 111Q94 126 105 145Q117 128 105 111Z" fill="#392c37"/><path d="M101 117L88 101M108 117L122 99" stroke="#f4c9bf" stroke-width="3" stroke-linecap="round"/></svg><span class="sticker-caption">не кормить после полуночи</span>
-</div>
-
-<div class="sea-scrap">
-<svg class="spongebob-cutout" viewBox="0 0 150 160" role="img" aria-label="Спанч Боб в виде бумажной наклейки"><path d="M32 18Q76 11 118 20L111 106Q75 116 36 105Z" fill="#f4d94e" stroke="#c5a52c" stroke-width="6" filter="drop-shadow(2px 4px 3px #765d4a55)"/><path d="M34 78Q74 72 115 79L112 108H36Z" fill="#fff0d8" stroke="#c4b4a1" stroke-width="3"/><path d="M37 109L111 109L104 132H43Z" fill="#a66a48" stroke="#754934" stroke-width="4"/><circle cx="60" cy="54" r="13" fill="#fff"/><circle cx="91" cy="54" r="13" fill="#fff"/><circle cx="62" cy="55" r="6" fill="#4e83a0"/><circle cx="90" cy="55" r="6" fill="#4e83a0"/><circle cx="63" cy="55" r="3" fill="#292b35"/><circle cx="91" cy="55" r="3" fill="#292b35"/><path d="M59 83Q76 98 94 82" fill="none" stroke="#87494a" stroke-width="4"/><path d="M45 114L45 128M104 114L104 128" stroke="#f8f0d9" stroke-width="5"/></svg>
-<div class="jellyfish j-one"><svg viewBox="0 0 90 110"><path d="M12 52Q11 17 44 14Q78 18 78 52Z" fill="#e9a6d0" stroke="#b878ad" stroke-width="4"/><path d="M20 53L17 86M35 53L33 101M53 53L56 91M68 53L75 83" stroke="#c17bb2" stroke-width="5" stroke-linecap="round"/><circle cx="34" cy="40" r="3" fill="#fff"/><circle cx="57" cy="40" r="3" fill="#fff"/></svg></div>
-<div class="jellyfish j-two"><svg viewBox="0 0 90 110"><path d="M12 52Q11 17 44 14Q78 18 78 52Z" fill="#9edbd5" stroke="#67aaa7" stroke-width="4"/><path d="M20 53L17 86M35 53L33 101M53 53L56 91M68 53L75 83" stroke="#67aaa7" stroke-width="5" stroke-linecap="round"/></svg></div>
-<span class="sea-note">пузырьки, медузы и Губка Боб — привет из Бикини Боттом</span>
-</div>
-<div class="tiny-heart heart-one">♡</div><div class="tiny-heart heart-two">୨୧</div>
-</div>
-<div class="pink-birthday-letter"><span class="letter-label">А ТЕПЕРЬ — ОБНИМАЮ</span><h3>С днём рождения, моя Насюша!</h3><p>Я так рада, что мы есть друг у друга столько лет. Пусть у тебя будет побольше вещей, от которых горят глаза, людей, рядом с которыми спокойно, и дней, которые хочется запомнить. Люблю тебя, моя элпешко. ♡</p><span class="letter-sign">твоя Ню ♡</span><button onclick="showView('quiz')">а теперь проверим, как хорошо мы друг друга знаем →</button></div>
-</section></div></article>
+<button class="btn" type="button" onclick="document.getElementById('nasya-final-secret').classList.toggle('show')">открыть секретик ♡</button>
+<div class="final" id="nasya-final-secret"><h2>С днём рождения, Настюша!</h2><p>Спасибо, что ты есть. Пусть этот год будет мягким, как фетр,<br>и тёплым, как этот альбом. 9e ♡</p></div>
+</div></div>
+</article>
 
 </div>
   <div class="book-footer"><span>если найдено — вернуть владелице</span><b>୨୧</b><span>конец записи · 21.12</span></div>
