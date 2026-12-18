@@ -1847,6 +1847,47 @@ body.world-minecraft:after{background-image:linear-gradient(180deg,#182c1b33,#18
 .pencil-note{position:absolute;font:italic 13px Georgia;color:#9a6e69}.pencil-left{left:4%;bottom:1%;transform:rotate(-8deg)}.pencil-right{right:2%;top:26%;transform:rotate(6deg)}.tape-strip{position:absolute;z-index:5;width:96px;height:25px;background:#d6b7a47d;box-shadow:0 2px 3px #4c38231c}.tape-a{top:4%;left:38%;transform:rotate(-7deg)}.tape-b{right:8%;bottom:30%;transform:rotate(9deg)}.paperclip{position:absolute;z-index:6;right:15%;top:2%;width:24px;height:56px;border:3px solid #a9a6a0;border-radius:14px;transform:rotate(11deg)}
 .birthday-slip{position:relative;max-width:690px;margin:30px auto 0;padding:26px 30px;background:#f8eee1;background-image:repeating-linear-gradient(0deg,transparent 0 27px,#a77f6c1c 28px);box-shadow:0 8px 18px #4b332527;border:1px solid #cdb3a0;transform:rotate(.5deg)}.birthday-slip:before{content:"";position:absolute;top:-10px;left:42%;width:100px;height:22px;background:#d8b8a48c;transform:rotate(-3deg)}.birthday-slip h3{font:italic clamp(25px,4vw,36px) Georgia;color:#83565e;margin:7px 0 12px}.birthday-slip p{font:15px/1.7 Georgia;margin:0}.slip-signature{text-align:right;font:italic 20px Georgia;color:#98636b;margin:14px 0}.birthday-next{display:block;margin:12px 0 0 auto}
 @media(max-width:700px){.dossier-book{width:calc(100% - 16px);margin:12px auto 22px}.dossier-cover{min-height:320px;padding:48px 18px 42px}.cover-seal{width:52px;height:52px;right:5%;top:19%;font-size:14px}.cover-bottom{font-size:8px;left:5%;right:5%;bottom:18px}.dossier-inside{padding:23px 13px 28px;margin-top:16px}.dossier-topline{font-size:8px}.dossier-heading{font-size:26px}.dossier-intro{font-size:13px;line-height:1.45}.dossier-collage{min-height:0;display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:10px 0 12px}.felt-portrait-card{grid-column:1/-1;width:min(76%,300px);margin:10px auto 16px;padding:10px;transform:rotate(-1deg)}.felt-portrait{max-height:310px}.fact-paper,.evidence{position:relative;inset:auto!important;width:auto;max-width:none;min-height:0;transform:none!important;margin:0;padding:12px}.fact-paper b{font-size:17px}.fact-paper p{font-size:12px}.fact-paper:after{width:48px;left:30%;height:13px;top:-7px}.evidence small{font-size:10px}.evidence>strong{font-size:32px}.pencil-note,.tape-strip,.paperclip{display:none}.birthday-slip{padding:22px 17px;margin-top:16px}.birthday-slip p{font-size:13px;line-height:1.6}.birthday-slip h3{font-size:25px}}
+</style><style id="coquette-profile-rebuild">
+.coquette-dossier{width:min(1110px,calc(100% - 20px));margin:20px auto 36px;color:#735463;font-family:'Playfair Display',Georgia,serif}
+.pink-file-cover,.pink-file-spread{position:relative;overflow:hidden;border:1px solid #e9c4d0;box-shadow:0 14px 34px #b77d9225,inset 0 0 0 7px #fff9fb,inset 0 0 0 9px #f0d2dc}
+.pink-file-cover{min-height:390px;padding:50px 20px 40px;text-align:center;background:radial-gradient(ellipse at 50% 15%,#fff 0,#fcebf0 55%,#f3d9e2 100%);display:flex;flex-direction:column;align-items:center;justify-content:center}
+.pink-file-cover:before,.pink-file-cover:after{content:"♡";position:absolute;color:#e6afc0;font-size:44px;opacity:.7}.pink-file-cover:before{left:8%;top:17%;transform:rotate(-18deg)}.pink-file-cover:after{right:9%;bottom:17%;transform:rotate(17deg)}
+.lace-edge{position:absolute;inset:15px;border:1px dashed #d99fb2;pointer-events:none}
+.file-stamp{position:absolute;top:34px;left:50%;transform:translateX(-50%);font:9px 'DM Sans',sans-serif;letter-spacing:.2em;color:#b47b90}
+.cover-bow{font-size:45px;color:#d48ca6;line-height:1;margin:10px 0 0;text-shadow:0 3px 5px #c07b982b}
+.cover-hand{font:italic 25px 'Caveat',cursive;color:#bd8298;margin:9px 0 0}.pink-file-cover h2{font:italic clamp(56px,10vw,100px)/.95 'Playfair Display',serif;color:#a96580;text-shadow:2px 3px 0 #fff,4px 7px 10px #b67b8c38;margin:4px 0 12px}
+.cover-note{font:italic 15px 'Playfair Display',serif;color:#a77c8d}.cover-ribbon{margin-top:16px;padding:10px 28px;background:linear-gradient(180deg,#e8b3c4,#d895ad 48%,#e8b3c4);color:#fff8fb;font:italic 14px 'Playfair Display',serif;box-shadow:0 4px 8px #b16c852f;clip-path:polygon(0 0,100% 0,96% 50%,100% 100%,0 100%,4% 50%)}
+.open-pink-file{margin-top:19px;border:1px solid #e4b9c8;background:#fff9fb;color:#a66b83;border-radius:24px;padding:9px 19px;font:12px 'DM Sans',sans-serif;cursor:pointer;box-shadow:0 3px 8px #b77d9220}
+.pink-file-spread{margin-top:24px;padding:32px clamp(15px,4vw,48px) 40px;background-color:#fff5f8;background-image:radial-gradient(#dcaabb25 .7px,transparent .7px),linear-gradient(90deg,#f0cbd733 1px,transparent 1px);background-size:9px 9px,100% 100%}
+.pink-page-header{display:flex;justify-content:space-between;border-bottom:1px solid #edcfda;padding-bottom:9px;font:9px 'DM Sans',sans-serif;letter-spacing:.18em;color:#b47e94}
+.pink-file-spread>h3{text-align:center;font:italic clamp(27px,4vw,42px) 'Playfair Display',serif;color:#a66d83;margin:22px 0 5px}
+.pink-page-lead{text-align:center;font:italic 15px 'Caveat',cursive;color:#b47f91;margin:0 0 16px}
+.pink-collage{position:relative;min-height:790px;max-width:960px;margin:auto}
+.portrait-scrap{position:absolute;left:32%;top:5%;width:35%;padding:15px 16px 13px;background:linear-gradient(145deg,#fffafd,#f6dfe7);border:1px solid #e5c0cc;box-shadow:5px 11px 20px #9d627329;transform:rotate(-2deg);z-index:3}
+.portrait-scrap:before{content:"";position:absolute;inset:7px;border:1px dashed #d9a8b9;pointer-events:none}
+.scrap-label{display:block;text-align:center;font:10px 'Caveat',cursive;color:#b27a90;letter-spacing:.08em;margin-bottom:7px}
+.felt-girl{width:100%;height:auto;display:block;filter:url(#feltNap) drop-shadow(0 8px 5px #8b5d6330)}
+.portrait-caption{text-align:center;font:italic 16px 'Caveat',cursive;color:#a86c84;margin:7px 0 0}
+.photo-corner{position:absolute;z-index:4;width:42px;height:42px;border:solid #e2b7c5;opacity:.85}.corner-one{left:-7px;top:-7px;border-width:5px 0 0 5px}.corner-two{right:-7px;bottom:-7px;border-width:0 5px 5px 0}
+.memory-note{position:absolute;z-index:2;padding:15px 17px 13px;background:linear-gradient(140deg,#fffafd,#faeaf0);border:1px solid #ebcbd6;box-shadow:3px 6px 12px #a76b8026;color:#78586a}
+.memory-note:after{content:"";position:absolute;top:-8px;left:38%;width:68px;height:18px;background:#e5bdcaad;transform:rotate(-5deg)}
+.memory-note small{display:block;font:8px 'DM Sans',sans-serif;letter-spacing:.16em;color:#b57c92}.memory-note b{display:block;font:italic 19px 'Playfair Display',serif;color:#9f647d;margin:7px 0}.memory-note p{font:13px/1.45 'DM Sans',sans-serif;margin:0}.memory-note .handwriting{display:block;text-align:right;font:italic 16px 'Caveat',cursive;color:#bd8096;margin-top:7px}
+.note-child{left:2%;top:10%;width:25%;transform:rotate(-5deg)}.note-school{right:2%;top:10%;width:24%;transform:rotate(4deg)}.note-craft{left:4%;bottom:8%;width:26%;transform:rotate(3deg)}
+.sticker{position:absolute;z-index:4;filter:drop-shadow(3px 6px 4px #75505a35)}
+.sticker svg{width:100%;height:auto;display:block}
+.sticker-caption{display:block;text-align:center;font:italic 15px 'Caveat',cursive;color:#a96c84;background:#fff7fae8;padding:2px 7px;border-radius:12px}
+.minecraft-sticker{right:5%;top:43%;width:145px;transform:rotate(11deg)}.coraline-sticker{right:4%;bottom:4%;width:145px;transform:rotate(-7deg)}.demogorgon-sticker{left:29%;bottom:2%;width:165px;transform:rotate(7deg)}
+.sea-scrap{position:absolute;left:2%;top:43%;width:24%;height:220px;z-index:3;background:linear-gradient(145deg,#fffafd,#f4e5f5);border:1px solid #e3c5e0;box-shadow:3px 7px 14px #805a7b25;transform:rotate(-4deg);padding:8px}
+.spongebob-cutout{position:absolute;width:116px;left:3px;top:1px}.jellyfish{position:absolute;width:70px;filter:drop-shadow(2px 4px 3px #9d6b9a45)}.j-one{right:-9px;top:12px;transform:rotate(12deg)}.j-two{right:15px;bottom:24px;width:54px;transform:rotate(-13deg)}
+.sea-note{position:absolute;left:7px;right:7px;bottom:7px;text-align:center;font:italic 14px 'Caveat',cursive;color:#8e6b96}
+.tiny-heart{position:absolute;color:#d58ba6;font-size:38px;filter:drop-shadow(0 3px 3px #bd829322)}.heart-one{right:29%;top:4%;transform:rotate(12deg)}.heart-two{left:28%;top:61%;font-size:32px}
+.pink-birthday-letter{position:relative;max-width:700px;margin:32px auto 0;padding:25px 30px 26px;background:linear-gradient(145deg,#fffafd,#f9e8ef);border:1px solid #e8c4d0;box-shadow:0 8px 18px #a66b8023;transform:rotate(.4deg)}
+.pink-birthday-letter:before{content:"";position:absolute;top:-9px;left:43%;width:100px;height:20px;background:#e5bdcaaa;transform:rotate(-4deg)}
+.letter-label{font:9px 'DM Sans',sans-serif;letter-spacing:.2em;color:#b47d93}.pink-birthday-letter h3{font:italic clamp(25px,4vw,36px) 'Playfair Display',serif;color:#a76580;margin:9px 0}.pink-birthday-letter p{font:14px/1.7 'DM Sans',sans-serif;color:#765b68;margin:0}.letter-sign{display:block;text-align:right;font:italic 22px 'Caveat',cursive;color:#b2708a;margin:13px 0}.pink-birthday-letter button{display:block;margin-left:auto;border:1px solid #dfb5c4;border-radius:24px;padding:10px 17px;background:#fff9fb;color:#a3667e;font:12px 'DM Sans',sans-serif;cursor:pointer}
+@media(max-width:700px){
+.coquette-dossier{width:calc(100% - 12px);margin:12px auto 22px}.pink-file-cover{min-height:340px;padding:45px 16px 30px}.pink-file-cover:before{left:4%;top:15%}.pink-file-cover:after{right:5%;bottom:13%}.pink-file-cover h2{font-size:64px}.pink-file-spread{padding:23px 12px 25px;margin-top:15px}.pink-collage{min-height:0;display:flex;flex-direction:column;align-items:center;gap:17px;padding:10px 2px 12px}.portrait-scrap{position:relative;left:auto;top:auto;width:min(82%,330px);order:0;margin:10px auto 4px;transform:rotate(-1deg)}.note-child,.note-school,.note-craft,.minecraft-sticker,.coraline-sticker,.demogorgon-sticker,.sea-scrap{position:relative;left:auto;right:auto;top:auto;bottom:auto;width:auto;max-width:100%;transform:none;margin:0}
+.memory-note{width:min(88%,370px);align-self:flex-start}.note-school{align-self:flex-end}.note-craft{align-self:flex-start}.minecraft-sticker{width:120px;align-self:flex-end;margin-right:8%}.coraline-sticker{width:125px;align-self:flex-start;margin-left:9%}.demogorgon-sticker{width:145px;align-self:flex-end;margin-right:8%}.sea-scrap{width:min(86%,290px);height:205px;align-self:center;margin:4px 0}.spongebob-cutout{width:105px}.j-one{width:62px}.j-two{width:48px}.tiny-heart{display:none}.pink-birthday-letter{padding:22px 17px;margin-top:18px}.pink-birthday-letter p{font-size:13px;line-height:1.65}.pink-birthday-letter h3{font-size:26px}
+}
 </style></head>
 <body>
 <div class="cover" id="cover">
@@ -1888,44 +1929,107 @@ body.world-minecraft:after{background-image:linear-gradient(180deg,#182c1b33,#18
     </div>
   <div class="book-pages">
     <article class="book-spread active" id="diary-page-profile" role="tabpanel">
-<div class="dossier-book">
-<section class="dossier-cover">
-<span class="dossier-kicker">PRIVATE ARCHIVE · 21 DECEMBER</span><div class="cover-tape"></div>
-<p class="cover-script">для моей</p><h2>Насюши</h2>
-<p class="cover-subtitle">личное дело № 019 · открыть осторожно, внутри много любви</p>
-<div class="cover-seal">N<br>୨୧</div><div class="cover-bottom"><span>СОБРАНО С ТРЁХ ЛЕТ</span><span>НЕ ТЕРЯТЬ ♡</span></div>
-<button class="dossier-turn" onclick="document.getElementById('dossier-inside').scrollIntoView({behavior:'smooth'})">открыть досье ↘</button>
+<div class="coquette-dossier">
+<section class="pink-file-cover">
+<div class="lace-edge"></div><span class="file-stamp">ЛИЧНОЕ ДЕЛО · № 019</span>
+<div class="cover-bow">୨୧</div><p class="cover-hand">для самой любимой</p><h2>Насюши</h2>
+<p class="cover-note">маленькая папка с большой историей</p>
+<div class="cover-ribbon">открыть и улыбнуться ♡</div>
+<button class="open-pink-file" onclick="document.getElementById('nasya-pages').scrollIntoView({behavior:'smooth'})">развязать ленточку ↓</button>
 </section>
-<section class="dossier-inside" id="dossier-inside">
-<div class="dossier-topline"><span>CASE FILE / 019</span><span>21 · 12 · 2026</span></div>
-<h3 class="dossier-heading">Объект наблюдения: <em>Насюша</em></h3>
-<p class="dossier-intro">Человек, с которым история началась так давно, что у неё уже несколько томов.</p>
-<div class="dossier-collage">
-<div class="felt-portrait-card"><span class="tiny-label">HAND-SEWN PORTRAIT STUDY</span>
-<svg class="felt-portrait" viewBox="0 0 360 410" role="img" aria-label="Текстильная аппликация: фетровый портрет девушки без очков, с русыми волосами, чёлкой и красноватыми глазами">
-<defs><linearGradient id="fface" x2=".2" y2="1"><stop stop-color="#f4c9ae"/><stop offset="1" stop-color="#d99c83"/></linearGradient><linearGradient id="fhair" x2="1" y2="1"><stop stop-color="#8d573c"/><stop offset=".45" stop-color="#bd8157"/><stop offset="1" stop-color="#70432f"/></linearGradient><linearGradient id="fshirt" x2="0" y2="1"><stop stop-color="#40343b"/><stop offset="1" stop-color="#17171d"/></linearGradient><pattern id="ffibres" width="17" height="17" patternUnits="userSpaceOnUse"><path d="M1 4l5 1m4 7l5-2M3 15l3-1" stroke="#fff" stroke-opacity=".22"/><circle cx="12" cy="3" r=".8" fill="#4d3330" fill-opacity=".15"/></pattern><filter id="fshadow" x="-30%" y="-30%" width="160%" height="170%"><feGaussianBlur in="SourceAlpha" stdDeviation="5"/><feOffset dy="7"/><feComponentTransfer><feFuncA type="linear" slope=".24"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
-<path d="M48 381Q50 300 91 282Q116 263 180 263Q249 263 274 288Q309 323 314 381Z" fill="url(#fshirt)" stroke="#17151a" stroke-width="7" filter="url(#fshadow)"/>
-<path d="M126 262Q180 294 235 262L254 310Q180 349 106 310Z" fill="#ead8c8" stroke="#c6a995" stroke-width="5"/>
-<path d="M91 147Q76 54 166 36Q275 20 285 128L270 260Q251 311 180 318Q105 307 85 244Z" fill="url(#fhair)" stroke="#70452f" stroke-width="8" filter="url(#fshadow)"/>
-<path d="M111 132Q113 76 166 67Q234 58 255 122L253 231Q237 278 180 282Q126 274 109 229Z" fill="url(#fface)" stroke="#c88e77" stroke-width="6"/>
-<path d="M108 147Q93 87 139 61Q168 43 195 58Q228 43 256 93L269 151Q238 126 226 99Q190 129 142 116Q127 139 108 147Z" fill="url(#fhair)" stroke="#70452f" stroke-width="6"/>
-<path d="M111 111Q102 155 117 193L102 241Q75 219 83 151ZM250 111Q274 150 255 218L268 251Q292 211 279 144Z" fill="#925c43" stroke="#70452f" stroke-width="5"/>
-<path d="M127 167Q147 151 164 166M198 165Q218 150 238 166" fill="none" stroke="#69463a" stroke-width="7" stroke-linecap="round"/>
-<ellipse cx="147" cy="184" rx="17" ry="13" fill="#fff0df"/><ellipse cx="218" cy="184" rx="17" ry="13" fill="#fff0df"/><ellipse cx="148" cy="184" rx="8" ry="10" fill="#9a4145"/><ellipse cx="219" cy="184" rx="8" ry="10" fill="#9a4145"/><ellipse cx="148" cy="184" rx="4" ry="7" fill="#30252a"/><ellipse cx="219" cy="184" rx="4" ry="7" fill="#30252a"/><circle cx="151" cy="180" r="2.7" fill="#fff8ec"/><circle cx="222" cy="180" r="2.7" fill="#fff8ec"/>
-<path d="M179 188Q170 207 181 211M158 235Q180 246 204 232" fill="none" stroke="#a65f60" stroke-width="4" stroke-linecap="round"/>
-<path d="M125 277Q180 300 237 277M51 379Q180 394 309 379" fill="none" stroke="#e6b9a1" stroke-width="3" stroke-dasharray="3 7"/>
-<rect x="40" y="25" width="280" height="355" rx="30" fill="url(#ffibres)" opacity=".65"/><path d="M65 52Q180 34 295 52M65 355Q180 371 295 355" fill="none" stroke="#fff1e3" stroke-width="2.5" stroke-dasharray="2 8"/></svg>
-<p class="felt-caption">маленькая тканевая версия тебя</p><small>слои фетра · мягкая набивка · ручные стежки</small></div>
-<div class="fact-paper fact-one"><span>01</span><b>С трёх лет</b><p>Мы знакомы с самого детства. Это уже не просто дружба, а целая общая история.</p><i>давно-давно ♡</i></div>
-<div class="fact-paper fact-two"><span>02</span><b>Девять лет рядом</b><p>Столько лет в одном классе — и всё равно нам есть что ещё обсудить.</p><i>школьный архив</i></div>
-<div class="fact-paper fact-three"><span>03</span><b>Руки всё помнят</b><p>Ты шьёшь и рисуешь — превращаешь обычные материалы в вещи со своим характером.</p><i>сохранить навсегда</i></div>
-<div class="evidence evidence-pickaxe"><strong>⛏</strong><b>ИНСТРУМЕНТ</b><small>алмазная кирка · на случай, если улику придётся добывать в шахте</small></div>
-<div class="evidence evidence-coraline"><strong>◉　◉</strong><b>ДРУГОЙ МИР</b><small>Коралина найдена за потайной дверью. Пуговицы не трогать.</small></div>
-<div class="evidence evidence-demo"><strong>✹</strong><b>ПРАВИЛО № 3</b><small>Демогоргона не кормить после полуночи.</small></div>
-<div class="evidence evidence-sea"><strong>○ · ○</strong><b>МОРСКАЯ ЗАМЕТКА</b><small>Спанч Боб где-то рядом. Медузы замечены над полями.</small></div>
-<span class="pencil-note pencil-left">улики прикреплены скотчем</span><span class="pencil-note pencil-right">не показывать посторонним</span><div class="tape-strip tape-a"></div><div class="tape-strip tape-b"></div><div class="paperclip"></div>
+<section class="pink-file-spread" id="nasya-pages">
+<div class="pink-page-header"><span>НАШ АЛЬБОМ</span><span>21 · 12 · 2026</span></div>
+<h3>Ну конечно, это ты ♡</h3>
+<p class="pink-page-lead">Столько всего за эти годы — и сколько ещё впереди.</p>
+<div class="pink-collage">
+<div class="portrait-scrap">
+<div class="photo-corner corner-one"></div><div class="photo-corner corner-two"></div>
+<span class="scrap-label">сшито с любовью</span>
+<svg class="felt-girl" viewBox="0 0 440 510" role="img" aria-label="Объёмная текстильная аппликация девушки из розового и коричневого фетра: мягкие слои ткани, вышитые детали, красноватые глаза, без очков">
+<defs>
+<linearGradient id="skinF" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#ffe0cf"/><stop offset=".5" stop-color="#eebba8"/><stop offset="1" stop-color="#c9877e"/></linearGradient>
+<linearGradient id="hairF" x1=".1" y1="0" x2=".8" y2="1"><stop stop-color="#704538"/><stop offset=".35" stop-color="#a96c4e"/><stop offset=".68" stop-color="#c28a67"/><stop offset="1" stop-color="#704333"/></linearGradient>
+<linearGradient id="dressF" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#9d6679"/><stop offset="1" stop-color="#694354"/></linearGradient>
+<radialGradient id="cheekF"><stop stop-color="#d98586" stop-opacity=".65"/><stop offset="1" stop-color="#e9a99b" stop-opacity="0"/></radialGradient>
+<pattern id="feltGrain" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M1 4l7-2m3 9l7-3M4 18l6-2m7 3l3-1" stroke="#fff5ed" stroke-opacity=".32" stroke-width="1.5" stroke-linecap="round"/><path d="M3 8l3 1m10-7l4 1" stroke="#704d44" stroke-opacity=".14" stroke-width="1"/></pattern>
+<pattern id="feltPinkGrain" width="18" height="18" patternUnits="userSpaceOnUse"><path d="M2 5l5-2m3 9l5-2M4 16l4-1" stroke="#fff" stroke-opacity=".38" stroke-width="1.3" stroke-linecap="round"/></pattern>
+<filter id="feltDepth" x="-35%" y="-35%" width="180%" height="190%"><feGaussianBlur in="SourceAlpha" stdDeviation="7" result="blur"/><feOffset dy="9" dx="2" result="off"/><feComponentTransfer in="off" result="shadow"><feFuncA type="linear" slope=".3"/></feComponentTransfer><feMerge><feMergeNode in="shadow"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="feltNap"><feTurbulence type="fractalNoise" baseFrequency=".75" numOctaves="2" seed="8" result="noise"/><feColorMatrix in="noise" type="saturate" values="0" result="mono"/><feComponentTransfer in="mono" result="fuzz"><feFuncA type="table" tableValues="0 .13"/></feComponentTransfer><feBlend in="SourceGraphic" in2="fuzz" mode="soft-light"/></filter>
+</defs>
+<!-- shoulders and clothing, layered padded felt -->
+<path d="M66 480Q72 392 124 361Q159 340 219 342Q287 337 326 374Q366 412 376 480Z" fill="url(#dressF)" stroke="#563749" stroke-width="10" filter="url(#feltDepth)"/>
+<path d="M66 480Q72 392 124 361Q159 340 219 342Q287 337 326 374Q366 412 376 480Z" fill="url(#feltPinkGrain)" opacity=".65"/>
+<path d="M163 348Q218 378 274 347L295 393Q221 428 143 392Z" fill="#f7dce0" stroke="#d49daa" stroke-width="8" filter="url(#feltDepth)"/>
+<path d="M164 354Q220 382 273 353" fill="none" stroke="#fff3ef" stroke-width="3" stroke-dasharray="3 9"/>
+<!-- back hair mass -->
+<path d="M102 205Q72 78 176 38Q283 0 345 96Q389 165 352 310Q342 371 300 395L119 386Q72 327 79 254Z" fill="url(#hairF)" stroke="#654033" stroke-width="11" filter="url(#feltDepth)"/>
+<path d="M102 205Q72 78 176 38Q283 0 345 96Q389 165 352 310Q342 371 300 395L119 386Q72 327 79 254Z" fill="url(#feltGrain)" opacity=".8"/>
+<!-- face and neck -->
+<path d="M178 292L176 355Q219 384 265 350L258 291Z" fill="url(#skinF)" stroke="#bd8276" stroke-width="7" filter="url(#feltDepth)"/>
+<path d="M127 160Q132 83 215 76Q301 76 319 163L308 269Q294 334 224 346Q151 337 132 269Z" fill="url(#skinF)" stroke="#c9877e" stroke-width="9" filter="url(#feltDepth)"/>
+<path d="M127 160Q132 83 215 76Q301 76 319 163L308 269Q294 334 224 346Q151 337 132 269Z" fill="url(#feltGrain)" opacity=".7"/>
+<!-- front hair cap with individual locks -->
+<path d="M118 186Q102 95 179 53Q245 19 306 80Q336 111 329 191Q298 158 275 126Q248 161 209 150Q167 142 145 182Z" fill="url(#hairF)" stroke="#694332" stroke-width="10" filter="url(#feltDepth)"/>
+<path d="M118 186Q102 95 179 53Q245 19 306 80Q336 111 329 191Q298 158 275 126Q248 161 209 150Q167 142 145 182Z" fill="url(#feltGrain)" opacity=".9"/>
+<path d="M143 176Q147 99 193 68Q161 123 173 158M191 153Q213 83 252 68Q224 111 229 149M240 148Q273 93 299 106" fill="none" stroke="#d8a17d" stroke-width="10" stroke-linecap="round" opacity=".55"/>
+<path d="M111 167Q89 244 120 322Q135 357 157 372Q116 348 96 294Q75 227 99 165Z" fill="#8e5943" stroke="#674132" stroke-width="7"/>
+<path d="M316 155Q351 225 318 319Q305 354 283 371Q328 347 344 291Q361 218 333 157Z" fill="#80503c" stroke="#674132" stroke-width="7"/>
+<!-- eyebrows, eyes, embroidered red irises -->
+<path d="M155 205Q178 189 199 205M247 204Q269 187 291 203" fill="none" stroke="#68463a" stroke-width="9" stroke-linecap="round"/>
+<path d="M154 226Q177 209 200 226Q178 250 154 226Z" fill="#fff1e8" stroke="#9e6c60" stroke-width="4"/>
+<path d="M245 225Q269 208 292 225Q268 250 245 225Z" fill="#fff1e8" stroke="#9e6c60" stroke-width="4"/>
+<ellipse cx="178" cy="228" rx="10" ry="13" fill="#a74450"/><ellipse cx="269" cy="227" rx="10" ry="13" fill="#a74450"/>
+<ellipse cx="179" cy="229" rx="5" ry="8" fill="#33262a"/><ellipse cx="269" cy="228" rx="5" ry="8" fill="#33262a"/>
+<circle cx="182" cy="224" r="3.2" fill="#fff9f3"/><circle cx="272" cy="223" r="3.2" fill="#fff9f3"/>
+<path d="M157 226Q177 207 200 226M245 225Q269 206 292 225" fill="none" stroke="#7e4f48" stroke-width="3" stroke-dasharray="2 7"/>
+<!-- cheeks, nose, mouth: stitched felt details -->
+<ellipse cx="147" cy="264" rx="29" ry="17" fill="url(#cheekF)"/><ellipse cx="298" cy="263" rx="29" ry="17" fill="url(#cheekF)"/>
+<path d="M222 229Q211 259 224 266" fill="none" stroke="#c17f76" stroke-width="5" stroke-linecap="round"/>
+<path d="M198 290Q222 307 249 288Q225 317 198 290Z" fill="#a95c68" stroke="#934e5b" stroke-width="3"/>
+<path d="M204 291Q224 297 244 290" fill="none" stroke="#f4c3b8" stroke-width="3"/>
+<!-- stitch line around silhouette and textile shine -->
+<path d="M111 196Q91 111 157 62Q228 12 298 73Q344 115 334 198M91 244Q86 319 132 362M314 356Q354 312 347 238" fill="none" stroke="#f3d7c4" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="2 10" opacity=".9"/>
+<path d="M82 476Q220 495 359 476" fill="none" stroke="#dba9b9" stroke-width="4" stroke-dasharray="3 9"/>
+<path d="M96 99Q136 31 218 27" fill="none" stroke="#fff0df" stroke-width="9" opacity=".15" stroke-linecap="round"/>
+</svg>
+<p class="portrait-caption">я пыталась бы сшить тебя один в один, но ты слишком уникальная ♡</p>
 </div>
-<div class="birthday-slip"><span>И САМОЕ ГЛАВНОЕ</span><h3>С днём рождения, моя Насюша!</h3><p>Я рада, что мы всё ещё пишем эту историю вместе. Пусть впереди будет много поводов смеяться, встречаться, придумывать своё и просто быть собой. Люблю тебя — с трёх лет и дальше.</p><div class="slip-signature">твоя элпешко ♡</div><button class="birthday-next" onclick="showView('quiz')">перейти к нашему тесту →</button></div>
+
+<div class="memory-note note-child"><span class="note-tape"></span><small>ИЗ СТАРЫХ ВРЕМЁН</small><b>С трёх лет вместе</b><p>Мы столько лет друг друга знаем, что уже и не вспомнить жизнь до этого.</p><span class="handwriting">это вообще-то целая вечность</span></div>
+<div class="memory-note note-school"><span class="note-tape"></span><small>ШКОЛЬНЫЙ АРХИВ</small><b>Девять лет в одном классе</b><p>И после всех этих лет нам всё ещё есть о чём болтать.</p></div>
+<div class="memory-note note-craft"><span class="note-tape"></span><small>ТВОИ РУКИ</small><b>Шьёшь и рисуешь</b><p>Мне нравится, что ты умеешь придумывать и делать вещи сама.</p></div>
+
+<div class="sticker minecraft-sticker">
+<svg viewBox="0 0 150 130" role="img" aria-label="Пиксельная алмазная кирка Minecraft"><path d="M13 24H39V11H91V24H130V50H104V63H78V76H65V102H52V115H26V89H39V63H52V50H26V37H13Z" fill="#39a9a8" stroke="#286e78" stroke-width="5" shape-rendering="crispEdges"/><path d="M26 24H52V37H39V50H26ZM65 24H91V37H65ZM104 37H130V50H104Z" fill="#a6eee2"/><path d="M65 63H91V76H78V89H65V102H52V115H26V89H39V76H52V63Z" fill="#9a6747" stroke="#684531" stroke-width="4" shape-rendering="crispEdges"/><path d="M52 76H65V89H52ZM39 102H52V115H39Z" fill="#c18b62"/></svg>
+<span class="sticker-caption">на всякий случай — кирка</span>
+</div>
+
+<div class="sticker coraline-sticker">
+<svg viewBox="0 0 190 210" role="img" aria-label="Коралина как бумажная наклейка: синее каре, жёлтый плащ, большие чёрные пуговицы вместо глаз">
+<path d="M43 66Q33 18 92 14Q153 14 151 75L142 144L51 146Z" fill="#3b83a5" stroke="#275a79" stroke-width="6" filter="drop-shadow(2px 4px 3px #61444b55)"/>
+<path d="M61 60Q65 29 100 30Q135 32 136 66L132 117Q123 142 96 142Q69 138 59 113Z" fill="#f1c4a8" stroke="#b77e70" stroke-width="5"/>
+<path d="M48 69Q55 23 94 21Q132 17 148 57L141 81Q121 63 107 51Q89 74 58 83Z" fill="#337da2" stroke="#285d7a" stroke-width="5"/>
+<circle cx="81" cy="86" r="11" fill="#332e34"/><circle cx="119" cy="86" r="11" fill="#332e34"/><circle cx="78" cy="82" r="3" fill="#fff"/><circle cx="116" cy="82" r="3" fill="#fff"/>
+<path d="M97 96L91 111L100 113" fill="none" stroke="#b97970" stroke-width="3"/><path d="M85 124Q100 132 115 122" fill="none" stroke="#a75f65" stroke-width="4"/>
+<path d="M35 153L68 135L97 153L127 135L161 154L145 197H47Z" fill="#f0c63f" stroke="#ba9233" stroke-width="6"/>
+<path d="M68 137L97 154L127 137" fill="none" stroke="#fff0a7" stroke-width="5"/>
+<path d="M48 158L59 189M144 158L132 189" stroke="#fff0a7" stroke-width="4" stroke-dasharray="4 6"/>
+</svg><span class="sticker-caption">за дверцей — другой мир</span>
+</div>
+
+<div class="sticker demogorgon-sticker">
+<svg viewBox="0 0 210 210" role="img" aria-label="Демогоргон из Очень странных дел, вырезка-наклейка с раскрытыми лепестками головы"><path d="M105 186Q82 158 91 127Q60 143 38 117Q61 109 76 96Q45 90 43 59Q73 67 92 83Q77 49 99 22Q111 54 111 81Q139 48 170 57Q154 91 129 102Q163 101 181 128Q149 144 119 127Q137 161 105 186Z" fill="#b86d76" stroke="#874d5a" stroke-width="7" filter="drop-shadow(3px 5px 3px #67454b55)"/><path d="M105 178Q85 147 103 111Q124 146 105 178Z" fill="#e8a0a1"/><path d="M103 111Q75 91 60 65Q92 74 105 100Q112 70 151 64Q136 97 110 112Q151 107 166 129Q132 132 110 119Q126 152 105 178" fill="#d98a91" stroke="#f2b9b6" stroke-width="3"/><path d="M105 111Q94 126 105 145Q117 128 105 111Z" fill="#392c37"/><path d="M101 117L88 101M108 117L122 99" stroke="#f4c9bf" stroke-width="3" stroke-linecap="round"/></svg><span class="sticker-caption">не кормить после полуночи</span>
+</div>
+
+<div class="sea-scrap">
+<svg class="spongebob-cutout" viewBox="0 0 150 160" role="img" aria-label="Спанч Боб в виде бумажной наклейки"><path d="M32 18Q76 11 118 20L111 106Q75 116 36 105Z" fill="#f4d94e" stroke="#c5a52c" stroke-width="6" filter="drop-shadow(2px 4px 3px #765d4a55)"/><path d="M34 78Q74 72 115 79L112 108H36Z" fill="#fff0d8" stroke="#c4b4a1" stroke-width="3"/><path d="M37 109L111 109L104 132H43Z" fill="#a66a48" stroke="#754934" stroke-width="4"/><circle cx="60" cy="54" r="13" fill="#fff"/><circle cx="91" cy="54" r="13" fill="#fff"/><circle cx="62" cy="55" r="6" fill="#4e83a0"/><circle cx="90" cy="55" r="6" fill="#4e83a0"/><circle cx="63" cy="55" r="3" fill="#292b35"/><circle cx="91" cy="55" r="3" fill="#292b35"/><path d="M59 83Q76 98 94 82" fill="none" stroke="#87494a" stroke-width="4"/><path d="M45 114L45 128M104 114L104 128" stroke="#f8f0d9" stroke-width="5"/></svg>
+<div class="jellyfish j-one"><svg viewBox="0 0 90 110"><path d="M12 52Q11 17 44 14Q78 18 78 52Z" fill="#e9a6d0" stroke="#b878ad" stroke-width="4"/><path d="M20 53L17 86M35 53L33 101M53 53L56 91M68 53L75 83" stroke="#c17bb2" stroke-width="5" stroke-linecap="round"/><circle cx="34" cy="40" r="3" fill="#fff"/><circle cx="57" cy="40" r="3" fill="#fff"/></svg></div>
+<div class="jellyfish j-two"><svg viewBox="0 0 90 110"><path d="M12 52Q11 17 44 14Q78 18 78 52Z" fill="#9edbd5" stroke="#67aaa7" stroke-width="4"/><path d="M20 53L17 86M35 53L33 101M53 53L56 91M68 53L75 83" stroke="#67aaa7" stroke-width="5" stroke-linecap="round"/></svg></div>
+<span class="sea-note">пузырьки, медузы и Губка Боб — привет из Бикини Боттом</span>
+</div>
+<div class="tiny-heart heart-one">♡</div><div class="tiny-heart heart-two">୨୧</div>
+</div>
+<div class="pink-birthday-letter"><span class="letter-label">А ТЕПЕРЬ — ОБНИМАЮ</span><h3>С днём рождения, моя Насюша!</h3><p>Я так рада, что мы есть друг у друга столько лет. Пусть у тебя будет побольше вещей, от которых горят глаза, людей, рядом с которыми спокойно, и дней, которые хочется запомнить. Люблю тебя, моя элпешко. ♡</p><span class="letter-sign">твоя Ню ♡</span><button onclick="showView('quiz')">а теперь проверим, как хорошо мы друг друга знаем →</button></div>
 </section></div></article>
 
 </div>
