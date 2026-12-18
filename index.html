@@ -1699,6 +1699,31 @@ body.world-minecraft:after{background-image:linear-gradient(180deg,#182c1b33,#18
   }
 }
 </style>
+<style id="personal-file-world-collage">
+#diary-page-profile .profile-page{overflow:visible}
+#diary-page-profile .felt-doll-note{position:relative;width:min(100%,245px);margin:28px auto 12px;padding:12px 12px 14px;background:linear-gradient(135deg,#e7c7b8,#f4e2d5 48%,#d8b8aa);border:1px solid #b99183;outline:1px dashed #fff5e9;outline-offset:-7px;box-shadow:3px 7px 14px #6e4a3829;transform:rotate(2deg);text-align:center}
+#diary-page-profile .felt-doll-note:before{content:"";position:absolute;inset:7px;border:1px dashed #fff8ec;pointer-events:none}
+#diary-page-profile .felt-doll-note img{display:block;width:116px;height:116px;object-fit:cover;object-position:center 28%;margin:8px auto 9px;border-radius:50%;border:5px solid #f5e8dc;box-shadow:0 2px 8px #65473d35}
+#diary-page-profile .felt-doll-note span,#diary-page-profile .felt-doll-note small{display:block;position:relative;z-index:1}
+#diary-page-profile .felt-doll-note span:not(.felt-stitch-label){font:italic 17px 'Playfair Display',serif;color:#78564e}
+#diary-page-profile .felt-doll-note .felt-stitch-label{font:9px 'Special Elite',serif;letter-spacing:.15em;color:#805f55}
+#diary-page-profile .felt-doll-note small{margin-top:5px;font:11px/1.5 'Special Elite',serif;color:#806b62}
+#diary-page-profile .profile-world-heading{margin:27px 0 16px;padding:10px 7px;border-top:1px dashed #bda6a0;border-bottom:1px dashed #bda6a0;text-align:center;color:#8b6c73}
+#diary-page-profile .profile-world-heading span{display:block;font:9px 'Special Elite',serif;letter-spacing:.14em}
+#diary-page-profile .profile-world-heading b{display:block;margin-top:6px;font:italic 19px 'Playfair Display',serif;font-weight:500}
+#diary-page-profile .profile-world-collage{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 13px;align-items:start}
+#diary-page-profile .world-scrap{min-width:0;margin:0;padding:7px 7px 18px;background:#fffdf8;border:1px solid #e8ded3;box-shadow:2px 5px 12px #4e3b321c;position:relative}
+#diary-page-profile .world-scrap:nth-child(odd){transform:rotate(-1.7deg)}
+#diary-page-profile .world-scrap:nth-child(even){transform:rotate(1.4deg)}
+#diary-page-profile .world-scrap:before{content:"";position:absolute;z-index:2;top:-7px;left:50%;width:55px;height:13px;transform:translateX(-50%) rotate(-2deg);background:#e8d5a9b8;box-shadow:0 1px 2px #6b594122}
+#diary-page-profile .world-scrap img{display:block;width:100%;height:124px;object-fit:cover;background:#eee6dc}
+#diary-page-profile .world-coraline img{object-position:center 30%}
+#diary-page-profile .world-gravity img{object-fit:contain;background:#f1e7d8}
+#diary-page-profile .world-minecraft img{object-fit:contain;image-rendering:pixelated;background:#e9e6d9;padding:15px}
+#diary-page-profile .world-scrap figcaption{margin-top:8px;text-align:center;font:9px/1.45 'Special Elite',serif;letter-spacing:.035em;color:#77636a;overflow-wrap:anywhere}
+#diary-page-profile .profile-world-footnote{margin:18px 0 8px;padding:11px 8px;background:#f4e8d4;border-left:3px solid #c8a77e;font:italic 14px 'Playfair Display',serif;text-align:center;color:#856d67}
+@media(max-width:760px){#diary-page-profile .paper-left,#diary-page-profile .paper-right{overflow:visible}#diary-page-profile .profile-world-collage{gap:16px 11px}#diary-page-profile .world-scrap img{height:112px}}
+</style>
 </head>
 <body>
 <div class="cover" id="cover">
@@ -1737,291 +1762,30 @@ body.world-minecraft:after{background-image:linear-gradient(180deg,#182c1b33,#18
   <div class="book-ribbon">N's private scrapbook <span>୨୧</span> vol. 19</div>
   <div class="book-tabs" role="tablist" aria-label="Страницы дневника">
     <button class="book-tab active" type="button" onclick="openDiaryPage('profile',this)">личное дело</button>
-    <button class="book-tab coral-tab" type="button" onclick="openDiaryPage('coraline',this)">Coraline</button>
-    <button class="book-tab sponge-tab" type="button" onclick="openDiaryPage('sponge',this)">Bikini Bottom</button>
-    <button class="book-tab pony-tab" type="button" onclick="openDiaryPage('pony',this)">Equestria</button>
-    <button class="book-tab gravity-tab" type="button" onclick="openDiaryPage('gravity',this)">Gravity Falls</button>
     <button class="book-tab stranger-tab" type="button" onclick="openDiaryPage('stranger',this)">Upside Down</button>
-    <button class="book-tab minecraft-tab" type="button" onclick="openDiaryPage('minecraft',this)">Minecraft</button>
-    <button class="book-tab handmade-tab" type="button" onclick="openDiaryPage('handmade',this)">мастерская</button>
-  </div>
+    </div>
   <div class="book-pages">
     <article class="book-spread active" id="diary-page-profile" role="tabpanel">
-  <div class="paper-left scrapbook-page profile-page">
-    <span class="paper-date">21 / 12 · личное дело №19</span>
-    <div class="collage-heading"><span>THE BIRTHDAY FILE</span><b>№ 019</b></div>
-    <figure class="taped-photo profile-photo"><img src="assets/nasya-1.jpg" alt="Насюша"><figcaption>the birthday girl · 21.12</figcaption></figure>
-    <p class="handwritten-note big-note">главная героиня этой истории — ты ♡</p>
-    <div class="paper-clip-note"><b>наблюдения:</b><br>рисует на полях, шьёт свои маленькие миры, знает слишком много странных историй и умеет быть одновременно милой и хаотичной.</div>
-    <span class="sticker-word">KEEP<br>THIS<br>PAGE</span>
-  </div>
-  <div class="paper-right scrapbook-page profile-page">
-    <div class="margin-date">PRIVATE · DO NOT LOSE</div>
-    <h3>Дневник №19</h3>
-    <p class="intro-hand">Небольшое досье на человека, которого невозможно перепутать ни с кем другим.</p>
-    <div class="scrap-list">
-      <div><b>01</b><span>может залипнуть в целый выдуманный мир</span></div>
-      <div><b>02</b><span>превращает ткань, нитки и карандаши во что-то своё</span></div>
-      <div><b>03</b><span>любит истории с секретными дверями и тайнами</span></div>
-      <div><b>04</b><span>официально заслужила отдельную тетрадку</span></div>
-    </div>
-    <div class="torn-note">«очень классная»<br><small>проверено. мной.</small></div>
-    <span class="page-corner">01</span>
-  </div>
-</article>
-
-<article class="book-spread coral-spread" id="diary-page-coraline" role="tabpanel" hidden>
-  <div class="paper-left scrapbook-page coraline-paper coraline-rebuilt">
-    <span class="paper-date">CASE 002 · PINK PALACE APARTMENTS</span>
-    <div class="coral-file-heading"><span>THE OTHER WORLD</span><b>DO NOT OPEN</b></div>
-    <figure class="coral-hero-photo">
-      <img src="https://assets.st-note.com/production/uploads/images/159313595/rectangle_large_type_2_20dfb0e233389a2556f340bd777f1ac4.jpeg?width=1280" alt="Коралина у потайной дверцы в Другой мир" loading="lazy">
-      <figcaption>FOUND BEHIND THE WALL · 02:13</figcaption>
-    </figure>
-    <button class="coral-door-feature" id="coralineDoor" type="button" aria-expanded="false" aria-controls="coralineDoorOffer" onclick="toggleCoralineDoor()">
-      <span class="coral-door-mini" aria-hidden="true"><span></span><i></i></span>
-      <span class="coral-door-copy"><b>THE LITTLE DOOR</b><span>Она всегда была здесь. Просто ты её не замечала.</span></span>
-      <span class="coral-door-stamp">OPEN?</span>
-    </button>
-    <section class="coral-door-offer" id="coralineDoorOffer" hidden aria-live="polite">
-      <div class="coral-offer-eyes" aria-hidden="true"><span>●</span><span>●</span></div>
-      <div class="coral-offer-copy">
-        <span class="coral-offer-kicker">A MESSAGE FROM THE OTHER MOTHER</span>
-        <b>Какие красивые карие глазки...</b>
-        <p>Зачем тебе обычные глаза, если можно пришить две чудесные пуговки? Обещаю, будет совсем не больно. Почти.</p>
-        <div class="coral-offer-choices">
-          <button type="button" onclick="chooseCoralineEyes('brown')">Оставить мои карие глаза 🤎</button>
-          <button type="button" onclick="chooseCoralineEyes('buttons')">А давай пуговки...</button>
-        </div>
-        <p class="coral-offer-result" id="coralineEyesResult" hidden></p>
-      </div>
-    </section>
-    <figure class="coral-nasya-portrait" style="width:min(100%,390px);margin:24px auto 28px;padding:10px 10px 25px;background:#fffaf1;border:1px solid #d8c5d0;box-shadow:3px 7px 16px #2a1c2c38;transform:rotate(-1.2deg);position:relative;z-index:2">
-      <img src="data:image/webp;base64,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" alt="Насюша в стиле кукольного мира Коралины" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border:0;border-radius:0;box-shadow:none">
-      <figcaption style="margin-top:10px;text-align:center;font:10px 'Special Elite',serif;letter-spacing:.12em;color:#6e586d">THE OTHER WORLD · NASYA</figcaption>
-    </figure>
-    <p class="coral-warning-note">не соглашайся на пуговицы вместо глаз.</p>
-    <div class="coral-photo-pair">
-      <figure><img src="https://img.quizur.com/f/img5defb4f29c4791.49350196.jpg?lastEdited=1575990519" alt="Розовый дворец из Коралины" loading="lazy"><figcaption>PINK PALACE · RAINY NIGHT</figcaption></figure>
-      <div class="coral-clue-note"><b>НЕ ОТКРЫВАЙ</b><span>если услышишь, как тебя зовут.</span><i>● ● ●</i></div>
-    </div>
-    <div class="coral-button-row" aria-label="Пуговицы"><i></i><i></i><i></i><i></i></div>
-  </div>
-  <div class="paper-right scrapbook-page coraline-paper coraline-rebuilt">
-    <div class="margin-date">FOUND INSIDE THE WALL · EXHIBIT A</div>
-    <h3>Записка из-за двери</h3>
-    <p>Старый дом, крошечная дверца, дождливый сад, чёрный кот и другая мама, которая сначала кажется идеальной. У этого мира слишком красивые обои, чтобы ему доверять.</p>
-    <div class="coral-evidence">
-      <span>FIELD EVIDENCE</span><b>BUTTON EYES</b><small>четыре дырочки · один секрет</small>
-      <div class="button-eyes"><i>●</i><i>●</i></div>
-    </div>
-    <div class="coral-pocket">
-      <span>✉ ЗАПИСКА В КАРМАШКЕ</span>
-      <button class="scrap-interaction" type="button" onclick="toggleCoraline()">вытащить записку</button>
-      <div class="hidden-note" id="coralineNote">Псс... если бы у нашей дружбы была потайная дверца, за ней точно лежали бы наши мемасы, бесконечные разговоры, дурацкие песенки и ещё миллион причин сказать: «ну мы и придурки». Я бы всё равно выбрала эту дверь. ♡</div>
-    </div>
-    <div class="coral-last-clue"><span>REMEMBER</span><b>DON'T FOLLOW THE CAT</b><small>CASE 002 · CLOSED? NOT REALLY.</small></div>
-    <span class="page-corner">02</span>
-  </div>
-</article>
-
-<article class="book-spread sponge-spread" id="diary-page-sponge" role="tabpanel" hidden>
-  <div class="bikini-world-scene" aria-hidden="true">
-    <img class="bb-jelly jelly-one" src="https://www.kindpng.com/picc/m/84-846788_transparent-jellyfish-png-spongebob-jellyfish-png-png-download.png" alt="">
-    <img class="bb-jelly jelly-two" src="https://www.kindpng.com/picc/m/84-846782_clip-art-spongebob-jellyfish-png-transparent-png.png" alt="">
-    <img class="bb-jelly jelly-three" src="https://www.kindpng.com/picc/m/84-847279_jellyfish-spongebob-png-download-spongebob-moneypants-transparent-png.png" alt="">
-    <svg class="bb-jellyfish jellyfish-a" viewBox="0 0 120 150" aria-hidden="true">
-      <path class="jelly-tentacle t1" d="M25 72 C25 94 19 104 8 111 C-1 117 2 135 12 139 C23 143 29 129 24 122 C20 117 25 112 35 106 C49 97 51 84 48 72 Z"/>
-      <path class="jelly-tentacle t2" d="M43 76 C43 96 37 107 42 119 C47 133 62 144 72 137 C82 130 72 119 64 114 C56 109 58 98 65 78 Z"/>
-      <path class="jelly-tentacle t3" d="M68 77 C69 96 77 107 70 119 C64 130 67 143 80 143 C94 142 94 129 86 120 C81 113 84 98 91 77 Z"/>
-      <path class="jelly-tentacle t4" d="M91 72 C91 94 96 108 105 116 C115 125 111 140 100 140 C88 140 88 126 91 117 C94 107 84 93 78 74 Z"/>
-      <path class="jelly-bell" d="M10 70 C5 55 8 32 20 18 C30 6 44 3 60 3 C77 3 91 8 101 21 C112 35 115 55 109 70 C105 81 97 85 88 82 C81 91 72 86 64 84 C55 91 45 88 38 83 C27 89 17 82 10 70 Z"/>
-      <ellipse class="jelly-spot spot-one" cx="39" cy="38" rx="17" ry="20" transform="rotate(24 39 38)"/>
-      <ellipse class="jelly-spot spot-two" cx="72" cy="49" rx="9" ry="6" transform="rotate(-35 72 49)"/>
-      <ellipse class="jelly-spot spot-three" cx="31" cy="67" rx="8" ry="5" transform="rotate(-12 31 67)"/>
-      <path class="jelly-shine" d="M77 18 C94 24 101 39 101 56"/>
-    </svg>
-    <svg class="bb-jellyfish jellyfish-b" viewBox="0 0 120 150" aria-hidden="true">
-      <path class="jelly-tentacle t1" d="M25 72 C25 94 19 104 8 111 C-1 117 2 135 12 139 C23 143 29 129 24 122 C20 117 25 112 35 106 C49 97 51 84 48 72 Z"/>
-      <path class="jelly-tentacle t2" d="M43 76 C43 96 37 107 42 119 C47 133 62 144 72 137 C82 130 72 119 64 114 C56 109 58 98 65 78 Z"/>
-      <path class="jelly-tentacle t3" d="M68 77 C69 96 77 107 70 119 C64 130 67 143 80 143 C94 142 94 129 86 120 C81 113 84 98 91 77 Z"/>
-      <path class="jelly-tentacle t4" d="M91 72 C91 94 96 108 105 116 C115 125 111 140 100 140 C88 140 88 126 91 117 C94 107 84 93 78 74 Z"/>
-      <path class="jelly-bell" d="M10 70 C5 55 8 32 20 18 C30 6 44 3 60 3 C77 3 91 8 101 21 C112 35 115 55 109 70 C105 81 97 85 88 82 C81 91 72 86 64 84 C55 91 45 88 38 83 C27 89 17 82 10 70 Z"/>
-      <ellipse class="jelly-spot spot-one" cx="39" cy="38" rx="17" ry="20" transform="rotate(24 39 38)"/>
-      <ellipse class="jelly-spot spot-two" cx="72" cy="49" rx="9" ry="6" transform="rotate(-35 72 49)"/>
-      <ellipse class="jelly-spot spot-three" cx="31" cy="67" rx="8" ry="5" transform="rotate(-12 31 67)"/>
-      <path class="jelly-shine" d="M77 18 C94 24 101 39 101 56"/>
-    </svg>
-    <svg class="bb-jellyfish jellyfish-c" viewBox="0 0 120 150" aria-hidden="true">
-      <path class="jelly-tentacle t1" d="M25 72 C25 94 19 104 8 111 C-1 117 2 135 12 139 C23 143 29 129 24 122 C20 117 25 112 35 106 C49 97 51 84 48 72 Z"/>
-      <path class="jelly-tentacle t2" d="M43 76 C43 96 37 107 42 119 C47 133 62 144 72 137 C82 130 72 119 64 114 C56 109 58 98 65 78 Z"/>
-      <path class="jelly-tentacle t3" d="M68 77 C69 96 77 107 70 119 C64 130 67 143 80 143 C94 142 94 129 86 120 C81 113 84 98 91 77 Z"/>
-      <path class="jelly-tentacle t4" d="M91 72 C91 94 96 108 105 116 C115 125 111 140 100 140 C88 140 88 126 91 117 C94 107 84 93 78 74 Z"/>
-      <path class="jelly-bell" d="M10 70 C5 55 8 32 20 18 C30 6 44 3 60 3 C77 3 91 8 101 21 C112 35 115 55 109 70 C105 81 97 85 88 82 C81 91 72 86 64 84 C55 91 45 88 38 83 C27 89 17 82 10 70 Z"/>
-      <ellipse class="jelly-spot spot-one" cx="39" cy="38" rx="17" ry="20" transform="rotate(24 39 38)"/>
-      <ellipse class="jelly-spot spot-two" cx="72" cy="49" rx="9" ry="6" transform="rotate(-35 72 49)"/>
-      <ellipse class="jelly-spot spot-three" cx="31" cy="67" rx="8" ry="5" transform="rotate(-12 31 67)"/>
-      <path class="jelly-shine" d="M77 18 C94 24 101 39 101 56"/>
-    </svg>
-    <span class="bb-bubble bubble-one"></span><span class="bb-bubble bubble-two"></span><span class="bb-bubble bubble-three"></span><span class="bb-bubble bubble-four"></span><span class="bb-bubble bubble-five"></span><span class="bb-bubble bubble-six"></span>
-    <span class="bb-bubble bubble-seven"></span><span class="bb-bubble bubble-eight"></span><span class="bb-bubble bubble-nine"></span><span class="bb-bubble bubble-ten"></span><span class="bb-bubble bubble-eleven"></span><span class="bb-bubble bubble-twelve"></span>
-    <span class="bb-flower flower-one"></span><span class="bb-flower flower-two"></span><span class="bb-flower flower-three"></span>
-    <span class="bb-seaweed seaweed-one"></span><span class="bb-seaweed seaweed-two"></span>
-    <svg class="bb-cartoon-art" viewBox="0 0 1000 620" preserveAspectRatio="none" aria-hidden="true">
-      <defs>
-        <linearGradient id="starPaint" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffcf78"/><stop offset="1" stop-color="#ed8b4f"/></linearGradient>
-        <radialGradient id="bubblePaint" cx="28%" cy="22%"><stop stop-color="#fff" stop-opacity=".95"/><stop offset=".25" stop-color="#d9fbff" stop-opacity=".8"/><stop offset=".7" stop-color="#5bd5ee" stop-opacity=".2"/><stop offset="1" stop-color="#fff" stop-opacity=".08"/></radialGradient>
-      </defs>
-      <g class="cartoon-bubbles" fill="url(#bubblePaint)" stroke="#eaffff" stroke-width="3">
-        <circle cx="82" cy="120" r="22"/><circle cx="124" cy="80" r="10"/><circle cx="902" cy="165" r="27"/><circle cx="940" cy="115" r="12"/><circle cx="820" cy="510" r="17"/><circle cx="170" cy="500" r="13"/>
-      </g>
-      <g fill="none" stroke="#fff" stroke-linecap="round" stroke-width="5" opacity=".9">
-        <path d="M73 111q-8 5-8 13M895 153q-10 7-9 16M814 504q-6 4-5 9"/>
-      </g>
-      <g class="cartoon-starfish" transform="translate(870 390) rotate(12)">
-        <path d="M0-66 Q14-30 31-28 Q67-39 57-17 Q49-2 29 4 Q42 38 24 44 Q8 49 0 19 Q-22 55-38 39 Q-49 26-24 0 Q-62-2-58-23 Q-55-39-24-28Z" fill="url(#starPaint)" stroke="#9c583e" stroke-width="7" stroke-linejoin="round"/>
-        <path d="M-18-10q6-7 12 0M12-10q6-7 12 0" fill="none" stroke="#573d39" stroke-width="5" stroke-linecap="round"/>
-        <ellipse cx="-12" cy="2" rx="4" ry="6" fill="#fff"/><ellipse cx="18" cy="2" rx="4" ry="6" fill="#fff"/>
-        <path d="M-8 17q10 11 21-1" fill="none" stroke="#573d39" stroke-width="4" stroke-linecap="round"/>
-        <circle cx="-27" cy="8" r="5" fill="#e87870" opacity=".75"/><circle cx="32" cy="8" r="5" fill="#e87870" opacity=".75"/>
-      </g>
-      <g class="cartoon-seaweed" fill="none" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M28 620Q4 540 35 490Q58 450 31 408M28 526Q-1 499 8 470M34 475Q71 451 62 418" stroke="#2d9b72" stroke-width="19"/>
-        <path d="M972 620Q1002 540 966 485Q943 450 974 405M972 530Q1002 500 990 468M968 476Q930 451 941 416" stroke="#278c6d" stroke-width="20"/>
-      </g>
-    </svg>
-  </div>
-
-  <section class="jellyfishing-game" id="jellyfishingGame" aria-label="Охота на медузок">
-    <div class="jelly-game-heading">
-      <span class="jelly-game-kicker">JELLYFISH FIELDS · BIKINI BOTTOM</span>
-      <h3>ЛОВЛЯ МЕДУЗОК!</h3>
-      <p>Они очень шустрые. Подкрадывайся сачком и попробуй поймать всех троих!</p>
-    </div>
-    <button class="jelly-net-button" id="jellyNetButton" type="button" onclick="startJellyFishing()"><svg viewBox="0 0 32 32" aria-hidden="true" style="width:22px;height:22px;vertical-align:middle;margin-right:6px"><path d="M16 18L27 29" stroke="#80512f" stroke-width="3" stroke-linecap="round"/><path d="M16 18C6 18 2 12 3 7C4 2 11 1 16 1S28 2 29 7C30 12 26 18 16 18Z" fill="#dffaff66" stroke="#80512f" stroke-width="2"/><path d="M16 2V17M5 5L11 18M27 5L21 18M3 10H29" stroke="#80512f" stroke-width="1"/></svg>ВЗЯТЬ САЧОК</button>
-    <div class="jelly-game-status" id="jellyGameStatus" aria-live="polite">Три медузки уже заметили тебя...</div>
-    <div class="jelly-game-arena" id="jellyGameArena" hidden>
-      <span class="jelly-arena-sign">MEDUSE FIELDS · NO RUNNING!</span>
-      <div class="jelly-catch-count" id="jellyCatchCount">УЛОВ: 0 / 3</div>
-      <svg class="jelly-net-cursor" id="jellyNetCursor" viewBox="0 0 100 130" aria-hidden="true">
-        <path d="M50 72 L86 124" stroke="#9b6238" stroke-width="8" stroke-linecap="round"/>
-        <path d="M50 70 L86 124" stroke="#e5b875" stroke-width="4" stroke-linecap="round"/>
-        <path d="M50 68 C18 68 5 48 9 29 C13 8 34 3 50 3 C67 3 88 8 92 29 C96 48 82 68 50 68Z" fill="#dffaff66" stroke="#f8fbff" stroke-width="6"/>
-        <path d="M50 8V64M23 12L38 66M77 12L62 66M10 32H90M17 52L83 52" stroke="#fff" stroke-width="2.4" opacity=".9"/>
-        <path d="M50 68L86 124" stroke="#80512f" stroke-width="2" opacity=".6"/>
-      </svg>
-      <div class="jelly-game-finish" id="jellyGameFinish" hidden>МЕДУЗКИ ПОЙМАНЫ! 🫧<br><small>Ты настоящий чемпион Бикини Боттом!</small><button type="button" onclick="resetJellyFishing()">ЕЩЁ РАЗ</button></div>
-    </div>
-    <div class="jelly-game-footnote">Осторожно: медузки могут дать дёру в любую секунду!</div>
-  </section>
-
-  <div class="paper-left scrapbook-page sponge-paper"><div class="sponge-margin-doodles left-doodles" aria-hidden="true"><svg class="cartoon-shell shell-left" viewBox="0 0 100 72" aria-label="Мультяшная морская ракушка"><path d="M9 58 Q8 28 25 13 Q34 5 42 26 Q49 0 58 25 Q70 7 77 22 Q94 39 91 58Z" fill="#f5a2c8" stroke="#a83d78" stroke-width="5" stroke-linejoin="round"/><path d="M50 62L42 26M50 62L25 13M50 62L58 25M50 62L77 22M50 62L9 58M50 62L91 58" stroke="#d85b98" stroke-width="3" stroke-linecap="round"/></svg><span class="bb-mini-star star-left">✦</span><span class="bb-mini-bubble bubble-left">◦</span></div>
-    <span class="paper-date">BIKINI BOTTOM · POSTCARD NO. 124</span>
-    <div class="sponge-postmark">OCEAN<br>MAIL<br>♡</div>
-    <h3>Wish you were here!</h3>
-    <div class="pineapple-window">
-      <img src="https://www.looper.com/img/gallery/the-real-reason-spongebob-lives-in-a-pineapple/the-pineapple-design-in-spongebob-squarepants-is-an-homage-to-polynesian-culture-1617458527.jpg" alt="Ананасовый домик Губки Боба" loading="lazy">
-      <span>124 CONCH STREET</span>
-    </div>
-    <div class="patrick-cartoon-sign"><img class="patrick-real-png" src="https://www.pngkit.com/png/detail/975-9750444_patrick-star-patrick-star-with-clear-background.png" alt="Патрик Стар из мультфильма «Губка Боб Квадратные Штаны»" loading="lazy"><span>ПАТРИК, ТЫ ГЕНИЙ!</span></div><div class="sponge-sea-floor"><span class="sponge-coral"></span><span class="sponge-coral c2"></span></div>
-    <div class="sponge-mini-note ready-quote">«Я ГОТОВ! Я ГОТОВ! Я ГОТОВ!»</div>
-    <div class="bubble b1">POP!</div><div class="bubble b2">♡</div>
-    <div class="junk-collage jc-sponge" aria-label="Сувениры из подводного путешествия">
-  <figure class="junk-photo jp-a"><img src="https://images.igdb.com/igdb/image/upload/t_1080p_2x/scypc9.webp" alt="Улица Бикини Боттом"><figcaption>BIKINI BOTTOM · MAIN STREET</figcaption></figure>
-  <figure class="junk-photo jp-b"><img src="https://images.squarespace-cdn.com/content/v1/51b3dc8ee4b051b96ceb10de/9fb36d72-1096-4dd8-9818-9c96f31229a4/nickelodeon-renews-spongebob-squarepants-for-season-15.jpg" alt="Внутри Красти Краба"><figcaption>LUNCH AT THE KRUSTY KRAB</figcaption></figure>
-  <div class="junk-ticket"><b>BIKINI BOTTOM TRANSIT</b><strong>№ 00428</strong><span>ONE WAY · JELLYFISH FIELDS</span></div>
-  <div class="junk-note jn-a">Патрик опять забыл, где его камень. Ну что поделать — лучший друг Губки Боба.</div>
-  <div class="junk-tape jt-a"></div><div class="junk-postmark">POSTED<br>UNDER<br>THE SEA</div>
-</div>
-    <div class="ephemera ephemera-left"><span class="cutout cutout-a">GOOFY GOOBER ROCK</span><span class="cutout cutout-b">JELLYFISHING CLUB</span><span class="tiny-stamp">✿ KRUSTY KRAB · 124</span></div>
-  </div>
-  <div class="paper-right scrapbook-page sponge-paper"><div class="sponge-margin-doodles right-doodles" aria-hidden="true"><span class="bb-mini-star star-right">✧</span><span class="bb-mini-bubble bubble-right">◦</span><svg class="cartoon-shell shell-right" viewBox="0 0 100 72" aria-label="Мультяшная морская ракушка"><path d="M9 58 Q8 28 25 13 Q34 5 42 26 Q49 0 58 25 Q70 7 77 22 Q94 39 91 58Z" fill="#f5a2c8" stroke="#a83d78" stroke-width="5" stroke-linejoin="round"/><path d="M50 62L42 26M50 62L25 13M50 62L58 25M50 62L77 22M50 62L9 58M50 62L91 58" stroke="#d85b98" stroke-width="3" stroke-linecap="round"/></svg><span class="bb-pencil-note note-jelly">медузкиии!</span><span class="bb-mini-star star-low">✦</span></div>
-    <div class="margin-date">A DAY UNDER THE SEA · 01</div>
-    <h3>Добро пожаловать в Бикини Боттом!</h3>
-    <p>Кто проживает на дне океана? Губка Боб Квадратные Штаны! Здесь ананас на 124 Конч-стрит, сосед Сквидвард играет на кларнете, Патрик отдыхает под камнем, а в «Красти Краб» жарят крабсбургеры. И где-то неподалёку уже начинается охота на медузок!</p>
-    <div class="sponge-photo-strip"><img src="https://thumbnails.cbsig.net/CBS_Production_Entertainment_VMS/2020/05/21/1740658755942/NICKELODEON_SPONGEBOBSQUAREPANTS_196_RAW_199200_1920x1080.jpg" alt="Губка Боб, Патрик и Сэнди в Бикини Боттом" loading="lazy"><span>best day ever · bikini bottom</span></div><span class="sponge-logo-sticker" aria-label="Наклейка с логотипом Спанч Боба">SPONGEBOB<br><small>SQUAREPANTS</small></span>
-    <div class="krusty-sign-prop">THE KRUSTY KRAB<small>FRESH · HOT · UNDER THE SEA</small></div><div class="krusty-ticket"><span>THE KRUSTY KRAB</span><b>ADMIT ONE</b><small>one jellyfishing day</small><strong>♡ NASYA ♡</strong></div>
-    <div class="jellyfish-stamp">MEDUSE<br>POST</div>
-    <p class="handwritten-note sponge-torn-note">P.S. Если услышишь «Я готов!», значит, Губка Боб уже куда-то побежал. Загляни к Патрику — он наверняка опять что-нибудь задумал.</p>
-    <span class="page-corner">03</span>
-    <div class="ephemera ephemera-right"><span class="cutout cutout-c">PATRICK WAS HERE</span><span class="washi-scrap">✂ · · · · · · · ·</span><span class="mini-doodle">♡ ✦ ⟡</span></div>
-  </div>
-</article>
-
-<article class="book-spread pony-spread" id="diary-page-pony" role="tabpanel" hidden>
-  <div class="paper-left scrapbook-page pony-paper">
-    <div class="pony-skyline" aria-hidden="true"><span class="pony-sun"></span><span class="pony-cloud cloud-one"></span><span class="pony-cloud cloud-two"></span><span class="pony-rainbow"></span><span class="pony-hill hill-one"></span><span class="pony-hill hill-two"></span></div>
-    <span class="paper-date">EQUESTRIA · PONYVILLE · 21 / 12</span>
-    <div class="pony-ribbon">✦ WELCOME TO EQUESTRIA ✦</div>
-    <h3>A little bit of magic</h3>
-    <p class="pony-lead">Там, где радуги начинаются прямо за холмами, а дружба — самая настоящая магия.</p>
-    <figure class="pony-castle-photo"><img src="https://cdn.iview.abc.net.au/thumbs/720/mp/MP2528H123C00GN1_6875945858844_3600.jpg" alt="Пони из Эквестрии" loading="lazy"><figcaption>THE MAGIC OF FRIENDSHIP · EQUESTRIA</figcaption></figure>
-    <div class="pony-location-strip"><span>☁ PONYVILLE</span><i></i><span>✧ CANTERLOT</span><i></i><span>♡ SWEET APPLE ACRES</span></div>
-    <div class="pony-scrap-caption">«У каждого есть своя особенная искорка»</div>
-    <div class="junk-collage jc-pony" aria-label="Открытки и памятные вещи из Эквестрии">
-      <figure class="junk-photo jp-a"><img src="https://i.pinimg.com/originals/2f/00/9b/2f009bf098d7ea29c44c79430b024d52.png" alt="Замок Кантерлот" loading="lazy"><figcaption>CANTERLOT · ROYAL DAY</figcaption></figure>
-      <figure class="junk-photo jp-b"><img src="https://i.kym-cdn.com/photos/images/newsfeed/000/692/609/f8a.png" alt="Карта Эквестрии" loading="lazy"><figcaption>POSTCARD FROM PONYVILLE</figcaption></figure>
-      <div class="junk-note jn-a">Dear Princess Celestia,<br>сегодня я снова<br>поняла кое-что<br>о дружбе...</div>
-      <div class="junk-ticket"><b>GRAND GALLOPING GALA</b><strong>ADMIT ONE</strong><span>CANTERLOT · 8 PM</span></div>
-      <div class="junk-tape jt-a"></div><div class="pony-stamp">✦<br>FRIENDSHIP<br>POST</div>
-    </div>
-    <div class="pony-cutie-mark" aria-label="Знак отличия"><span>✦</span><b>♡</b><span>✦</span></div>
-    <span class="page-corner">03</span>
-  </div>
-  <div class="paper-right scrapbook-page pony-paper">
-    <div class="pony-page-topline"><span>THE ELEMENTS OF HARMONY</span><b>✧ 06 ✧</b></div>
-    <h3>Шесть искорок — одна магия</h3>
-    <p>Сумасшедшая, добрая, смелая, честная, щедрая и верная компания. Совсем разные, но именно поэтому вместе они могут всё.</p>
-    <div class="pony-card-row">
-      <figure><img src="https://m.media-amazon.com/images/S/pv-target-images/025c0dbb9f7cb4e9940cb306679f6362d7f27cf9143c3c8398f59ccfb6ce2b87.jpg" alt="Главные героини My Little Pony" loading="lazy"><figcaption>THE MANE SIX · FOREVER TOGETHER</figcaption></figure>
-      <div class="harmony-card"><b>FRIENDSHIP</b><span>IS MAGIC</span><small>and so are you ♡</small></div>
-    </div>
-    <div class="pony-values">
-      <div><span>01</span><b>Honesty</b><small>честность</small></div><div><span>02</span><b>Laughter</b><small>смех</small></div><div><span>03</span><b>Kindness</b><small>доброта</small></div>
-      <div><span>04</span><b>Generosity</b><small>щедрость</small></div><div><span>05</span><b>Loyalty</b><small>верность</small></div><div><span>06</span><b>Magic</b><small>магия</small></div>
-    </div>
-    <div class="harmony-pocket">
-      <span>✧ A LITTLE FRIENDSHIP MESSAGE ✧</span>
-      <button type="button" onclick="drawPonyCard()">вытащить карточку дружбы</button>
-      <p id="ponyCardResult">внутри спрятано маленькое напоминание ♡</p>
-    </div>
-    <div class="pony-final-note">Насюша, пусть у тебя всегда будет своя Эквестрия — место, где тебя любят, понимают и принимают такой, какая ты есть. ♡</div>
-    <div class="pony-footer-stamp">MADE OF<br>FRIENDSHIP<br>୨୧</div>
-    <span class="page-corner">04</span>
-  </div>
-</article>
-
-<article class="book-spread gravity-spread" id="diary-page-gravity" role="tabpanel" hidden>
-  <div class="paper-left scrapbook-page gravity-paper">
-    <span class="paper-date">GRAVITY FALLS · OREGON · SUMMER 2012</span>
-    <div class="gravity-stamp">CLASSIFIED<br>№ 003</div>
-    <h3>Журнал №3</h3>
-    <figure class="gravity-photo"><img src="https://resizer.mail.ru/p/fe8b1ef4-7bbf-5758-8a54-9f85836411ea/AQAC368W1BeRPip03G3fBwZ3-Lk0iUzVeVc1gpxOJvxhD-6hftXReC67PgkXKHlXUBe-oxxhvdGu3vxd0HspYc3fITs.png" alt="Дневник и Хижина чудес" loading="lazy"><figcaption>evidence recovered at the Mystery Shack</figcaption></figure>
-    <div class="gravity-tape">PROPERTY OF DIPPER PINES</div>
-    <div class="cipher-paper">8-5-12-16<br>13-5<br>16-12-5-1-19-5</div>
-    <div class="handwritten-note">не доверяй гномам.</div>
-    <div class="junk-collage jc-gravity" aria-label="Фотографии и улики из Гравити Фолз">
-  <figure class="junk-photo jp-a"><img src="https://imgix.ranker.com/list_img_v2/17675/3157675/original/3157675?dpr=1&fit=crop&fm=pjpg&h=630&q=80&w=1200" alt="Диппер и Мэйбл изучают дневник"><figcaption>PINES TWINS · EVIDENCE 02</figcaption></figure>
-  <figure class="junk-photo jp-b"><img src="https://cdn.moviepilot.de/files/abe176cf385d4548d45f4bda990c4de653eb5f777ad5f7cb790e4b74e08a/limit/4096/2712/2.jpg" alt="Лес рядом с Хижиной Чудес"><figcaption>WOODS NEAR THE MYSTERY SHACK</figcaption></figure>
-  <div class="junk-clipping"><b>THE GRAVITY FALLS GAZETTE</b><strong>STRANGE LIGHTS OVER THE FOREST</strong><span>Residents report another unexplained event...</span></div>
-  <div class="junk-note jn-a">ЗАПОМНИ:<br>если видишь<br>треугольник —<br>НЕ СМОТРИ.</div>
-  <div class="junk-red-string"></div><div class="junk-clip"></div>
-</div>
-    <div class="ephemera ephemera-left"><span class="cutout cutout-a">⚠ MYSTERY FILE</span><span class="cutout cutout-b">☻ TRUST NO GNOME</span><span class="tiny-stamp">PINES FAMILY ARCHIVE</span></div>
-  </div>
-  <div class="paper-right scrapbook-page gravity-paper">
-    <div class="margin-date">FIELD NOTES · DO NOT TRUST THE GNOMES</div>
-    <h3>Секретные материалы</h3>
-    <p>Странный городок, лес, Хижина чудес, близнецы Пайнс и дневник, в котором явно записано больше, чем должно быть известно обычному человеку.</p>
-    <div class="gravity-chest-wrap"><div class="gravity-chest" aria-label="Сундук Пайнсов. Нажми, чтобы открыть" role="button" tabindex="0" aria-expanded="false" onclick="openGravityChest()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openGravityChest()}"><div class="g-lid"></div><div class="g-base"></div><div class="g-band"></div><div class="g-lock">✦</div><span class="g-label">PINES FAMILY PROPERTY · CLICK TO OPEN</span></div><div class="gravity-chest-reward" id="gravityChestReward" aria-live="polite" hidden><img src="https://toppng.com/uploads/preview/gravity-falls-waddles-115486305631sdhcxhszk.png" alt="Пухля из Гравити Фолз"><div><strong>ХРЮК?!</strong><span>В сундуке сидел Пухля.</span><small>Мэйбл явно оставила его здесь. Забери его, пока Диппер не начал расследование.</small></div></div></div><div class="gravity-evidence-pins"><span>♣ GNOME HAIR</span><span>✦ SUSPECT?</span><span>№ 03</span></div><div class="mystery-board">
-      <div class="mystery-photo">THE<br>MYSTERY<br>SHACK</div><div class="red-string"></div><div class="mystery-pin">?</div><div class="mystery-clue">✦  ▲  ◉</div>
-      <span>something is definitely wrong here</span>
-    </div>
-    <div class="gravity-decoder"><b>DECODE THE MESSAGE</b><input id="gravityAnswer" type="text" placeholder="введи ответ"><button type="button" onclick="checkGravityCode()">проверить шифр</button><small id="gravityFeedback">подсказка: 8-5-12-16</small></div>
-    <span class="page-corner">05</span>
-    <div class="ephemera ephemera-right"><span class="cutout cutout-c">PROPERTY OF DIPPER</span><span class="washi-scrap">✂ · · · · · · · ·</span><span class="mini-doodle">♡ ✦ ⟡</span></div>
-  </div>
-</article>
+<div class="paper-left scrapbook-page profile-page">
+<span class="paper-date">21 / 12 · личное дело №19</span><div class="collage-heading"><span>THE BIRTHDAY FILE</span><b>№ 019</b></div>
+<figure class="taped-photo profile-photo"><img src="assets/nasya-1.jpg" alt="Насюша"><figcaption>the birthday girl · 21.12</figcaption></figure>
+<p class="handwritten-note big-note">главная героиня этой истории — ты ♡</p>
+<div class="paper-clip-note"><b>наблюдения:</b><br>рисует на полях, шьёт свои маленькие миры, знает слишком много странных историй и умеет быть одновременно милой и хаотичной.</div>
+<div class="felt-doll-note"><span class="felt-stitch-label">HANDMADE · ONE OF ONE</span><img src="assets/nasya-1.jpg" alt="Портрет Насюши для фетровой мини-куколки"><span>мини-Настюша из фетра</span><small>мягкая ткань, рыжие пряди, аккуратные швы — будто сшита своими руками.</small></div>
+<span class="sticker-word">KEEP<br>THIS<br>PAGE</span></div>
+<div class="paper-right scrapbook-page profile-page">
+<div class="margin-date">PRIVATE · DO NOT LOSE</div><h3>Дневник №19</h3><p class="intro-hand">Небольшое досье на человека, которого невозможно перепутать ни с кем другим.</p>
+<div class="scrap-list"><div><b>01</b><span>может залипнуть в целый выдуманный мир</span></div><div><b>02</b><span>превращает ткань, нитки и карандаши во что-то своё</span></div><div><b>03</b><span>любит истории с секретными дверями и тайнами</span></div><div><b>04</b><span>официально заслужила отдельную тетрадку</span></div></div>
+<div class="torn-note">«очень классная»<br><small>проверено. мной.</small></div>
+<div class="profile-world-heading"><span>COLLECTED FROM HER UNIVERSES</span><b>маленькие находки</b></div>
+<div class="profile-world-collage">
+<figure class="world-scrap world-coraline"><img src="data:image/webp;base64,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" alt="Настюша в образе куклы из мира Коралины" loading="lazy"><figcaption>THE OTHER WORLD · Настюша с карими глазами</figcaption></figure>
+<figure class="world-scrap world-sponge"><img src="https://thumbnails.cbsig.net/CBS_Production_Entertainment_VMS/2020/05/21/1740658755942/NICKELODEON_SPONGEBOBSQUAREPANTS_196_RAW_199200_1920x1080.jpg" alt="Губка Боб и Патрик в Бикини Боттом" loading="lazy"><figcaption>BIKINI BOTTOM · Патрик одобряет</figcaption></figure>
+<figure class="world-scrap world-gravity"><img src="https://toppng.com/uploads/preview/gravity-falls-waddles-115486305631sdhcxhszk.png" alt="Пухля из Гравити Фолз" loading="lazy"><figcaption>GRAVITY FALLS · Пухля найден</figcaption></figure>
+<figure class="world-scrap world-pony"><img src="https://m.media-amazon.com/images/S/pv-target-images/025c0dbb9f7cb4e9940cb306679f6362d7f27cf9143c3c8398f59ccfb6ce2b87.jpg" alt="Главные героини My Little Pony" loading="lazy"><figcaption>EQUESTRIA · дружба — это магия</figcaption></figure>
+<figure class="world-scrap world-minecraft"><img src="https://minecraft.wiki/images/Invicon_Diamond_Pickaxe.png" alt="Алмазная кирка Minecraft" loading="lazy"><figcaption>MINECRAFT · алмазная кирка</figcaption></figure>
+<figure class="world-scrap world-atelier"><img src="https://images.pexels.com/photos/36120481/pexels-photo-36120481/free-photo-of-flat-lay-of-sewing-supplies-and-patterns.jpeg?auto=compress&dpr=1&h=750&w=1260" alt="Ткани, нитки и принадлежности для шитья" loading="lazy"><figcaption>NASYA'S ATELIER · всё начинается с нитки</figcaption></figure>
+</div><p class="profile-world-footnote">Разные миры, любимые детали и одна главная героиня. ♡</p><span class="page-corner">01</span></div></article>
 
 <article class="book-spread stranger-spread" id="diary-page-stranger" role="tabpanel" hidden>
   <div class="paper-left scrapbook-page stranger-paper">
@@ -2057,72 +1821,7 @@ body.world-minecraft:after{background-image:linear-gradient(180deg,#182c1b33,#18
   </div>
 </article>
 
-<article class="book-spread minecraft-spread" id="diary-page-minecraft" role="tabpanel" hidden>
-  <div class="paper-left scrapbook-page minecraft-paper">
-    <span class="paper-date">WORLD 19 · SURVIVAL MODE · DAY 001</span>
-    <div class="minecraft-land">
-      <img src="https://i.blogs.es/187297/qgjxowfabxj6qkpjorb7lb1i/840_560.jpeg" alt="Мир Minecraft" loading="lazy">
-      <span class="mc-coordinate">X: 0640 · Y: 067 · Z: 019</span>
-    </div>
-    <h3>New world created</h3>
-    <div class="mc-map-label">MAP FRAGMENT · SPAWN POINT</div>
-    <div class="mc-map"><span>🌲</span><span>▧</span><span>🌳</span><span>▧</span><span>🏠</span><span>▧</span><span>💎</span><span>🌲</span><span>▧</span></div>
-    <div class="mc-sticker">ACHIEVEMENT<br>UNLOCKED</div>
-    <p class="handwritten-note">наш мир, наши правила.</p>
-    <div class="junk-collage jc-minecraft" aria-label="Полевые записи путешественника Minecraft">
-  <figure class="junk-photo jp-a"><img src="https://media.forgecdn.net/attachments/469/790/2022-04-05_19.png" alt="Река и горы в мире Minecraft"><figcaption>BIOME 01 · OVERWORLD</figcaption></figure>
-  <figure class="junk-photo jp-b"><img src="https://livedoor.blogimg.jp/zombiepigman/imgs/4/8/489fde42.jpg" alt="Деревня в пустынном биоме Minecraft"><figcaption>DESERT VILLAGE · DAY 006</figcaption></figure>
-  <div class="junk-map"><b>MAP / SEED 640</b><span>✚ spawn</span><i>▧ ▧ ▨ ▧ ▧</i><small>X 0640 · Z 019</small></div>
-  <div class="junk-note jn-a">нашла уголь.<br>потеряла дом.<br>снова ночь.</div>
-  <div class="junk-recipe"><b>CRAFTING NOTES</b><span>▦ + ▦ → ▣</span><small>не забыть факелы</small></div>
 </div>
-    <div class="ephemera ephemera-left"><span class="cutout cutout-a">▣ WORLD 19</span><span class="cutout cutout-b">♥ RARE DROP</span><span class="tiny-stamp">CRAFTED WITH LOVE</span></div>
-  </div>
-  <div class="paper-right scrapbook-page minecraft-paper">
-    <div class="margin-date">INVENTORY OPEN · BEST FRIEND</div>
-    <h3>Собери сердечко</h3>
-    <p>Инвентарь открыт. Собери пиксельное сердце по клеточкам — это редкий предмет, который нельзя скрафтить второй раз.</p>
-    <div class="inventory-frame"><div class="inventory-title">INVENTORY</div><div class="mc-heart" id="pixelHeart" aria-label="Собери пиксельное сердце"></div><div class="inventory-slots"><i>✦</i><i>▧</i><i>♥</i><i>▧</i><i>✧</i></div></div>
-    <p class="pixel-status" id="pixelStatus" aria-live="polite">0 / 27 блоков сердца</p>
-    <div class="mc-treasure" role="button" tabindex="0" aria-label="Нажми, чтобы открыть сундук Minecraft" onclick="openMinecraftChest()"><div class="mc-lid"></div><div class="mc-body"></div><div class="mc-lock">✦</div><span class="mc-treasure-label">НАЖМИ, ЧТОБЫ ОТКРЫТЬ</span></div><div class="minecraft-chest"><div id="chestReward">внутри что-то редкое...</div></div>
-    <span class="page-corner">07</span>
-    <div class="ephemera ephemera-right"><span class="cutout cutout-c">RESPAWN POINT</span><span class="washi-scrap">✂ · · · · · · · ·</span><span class="mini-doodle">♡ ✦ ⟡</span></div>
-  </div>
-</article>
-
-<article class="book-spread handmade-spread" id="diary-page-handmade" role="tabpanel" hidden>
-  <div class="paper-left scrapbook-page atelier-paper">
-    <span class="paper-date">ATELIER · MADE BY NASYA · ONE OF ONE</span>
-    <h3>Рабочий стол</h3>
-    <div class="atelier-flatlay">
-      <img src="https://sewist.studio/assets/feature-stash-planner-DQh0pYMZ.jpg" alt="Блокнот, ткани и материалы для шитья" loading="lazy">
-      <span class="atelier-tag tag-a">FABRIC</span><span class="atelier-tag tag-b">SKETCHES</span><span class="atelier-tag tag-c">IDEAS</span>
-    </div>
-    <div class="fabric-swatches"><i></i><i></i><i></i><i></i><i></i></div>
-    <div class="atelier-tools"><span>✂ ножницы</span><span>◉ нитки</span><span>✎ карандаш</span><span>⌁ кружево</span></div>
-    <div class="handwritten-note">made slowly, made by hand.</div>
-    <div class="junk-collage jc-atelier" aria-label="Лоскутки и заметки из мастерской">
-  <figure class="junk-photo jp-a"><img src="https://images.pexels.com/photos/36120481/pexels-photo-36120481/free-photo-of-flat-lay-of-sewing-supplies-and-patterns.jpeg?auto=compress&dpr=1&h=750&w=1260" alt="Материалы для шитья и выкройки на ткани"><figcaption>IDEAS IN PROGRESS</figcaption></figure>
-  <div class="fabric-note"><b>FABRIC LIBRARY</b><i></i><i></i><i></i><i></i><span>linen · cotton · lace</span></div>
-  <div class="junk-note jn-a">сначала эскиз,<br>потом ткань,<br>потом магия.</div>
-  <div class="junk-ticket"><b>MADE BY HAND</b><strong>ONE OF ONE</strong><span>atelier / 2026</span></div>
-</div>
-    <div class="ephemera ephemera-left"><span class="cutout cutout-a">✂ LITTLE ATELIER</span><span class="cutout cutout-b">♡ MADE BY HAND</span><span class="tiny-stamp">FABRIC · THREAD · IDEAS</span></div>
-  </div>
-  <div class="paper-right scrapbook-page atelier-paper">
-    <div class="margin-date">A PLACE FOR MAKING THINGS</div>
-    <h3>Шитьё и рисование</h3>
-    <p>Кусочки ткани, нитки на катушках, булавки, карандашные наброски и блокнот, куда попадают идеи до того, как станут чем-то настоящим.</p>
-    <div class="open-pattern">
-      <div class="pattern-page"><span>№ 01 · PATTERN</span><b>✧</b><i>dress / front</i></div>
-      <div class="pattern-page"><span>№ 02 · NOTES</span><b>♡</b><i>cut & sew</i></div>
-    </div>
-    <div class="atelier-pocket"><span>✉ СЕКРЕТНЫЙ КАРМАШЕК</span><button type="button" onclick="toggleAtelierNote()">достать записку</button><p id="atelierNote">пусть у тебя всегда будет время на то, что хочется создавать. ♡</p></div>
-    <span class="page-corner">08</span>
-    <div class="ephemera ephemera-right"><span class="cutout cutout-c">ONE OF ONE</span><span class="washi-scrap">✂ · · · · · · · ·</span><span class="mini-doodle">♡ ✦ ⟡</span></div>
-  </div>
-</article>
-  </div>
   <div class="book-footer"><span>если найдено — вернуть владелице</span><b>୨୧</b><span>конец записи · 21.12</span></div>
 </div>
 </section>
@@ -2135,7 +1834,7 @@ body.world-minecraft:after{background-image:linear-gradient(180deg,#182c1b33,#18
 
 function showView(view, updateHistory=true){
  document.body.classList.toggle('world-mode',view==='her-world');
- if(view!=='her-world')document.body.classList.remove('world-coraline','world-sponge','world-pony','world-gravity','world-stranger','world-minecraft','world-handmade');
+ if(view!=='her-world')document.body.classList.remove('world-stranger');
  const allowed=['home','note','photos','timeline','her-world','quiz','secret','letter'];
  if(!allowed.includes(view))view='home';
  document.querySelectorAll('.active-view').forEach(el=>el.classList.remove('active-view'));
@@ -2292,10 +1991,9 @@ function startHeartHunt(){
 
 
 function openDiaryPage(name,button){
- const worlds=['coraline','sponge','pony','gravity','stranger','minecraft','handmade'];
- document.body.classList.remove('world-coraline','world-sponge','world-pony','world-gravity','world-stranger','world-minecraft','world-handmade');
- if(worlds.includes(name))document.body.classList.add('world-'+name);
- const ids=['profile','coraline','sponge','pony','gravity','stranger','minecraft','handmade'];
+ const ids=['profile','stranger'];
+ if(!ids.includes(name))return;
+ document.body.classList.toggle('world-stranger',name==='stranger');
  ids.forEach(id=>{
   const page=document.getElementById('diary-page-'+id);
   if(!page)return;
@@ -2485,7 +2183,7 @@ document.addEventListener('DOMContentLoaded',()=>{
  }
 });
 
-document.addEventListener('DOMContentLoaded',()=>{renderQuestion();buildPixelHeart();});
+document.addEventListener('DOMContentLoaded',()=>{renderQuestion();});
 </script>
 
 <style id="bikini-bottom-atmosphere-polish">
