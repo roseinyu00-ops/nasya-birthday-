@@ -1756,7 +1756,7 @@ body.world-minecraft:after{background-image:linear-gradient(180deg,#182c1b33,#18
     <div class="margin-date">FIELD NOTES · DO NOT TRUST THE GNOMES</div>
     <h3>Секретные материалы</h3>
     <p>Странный городок, лес, Хижина чудес, близнецы Пайнс и дневник, в котором явно записано больше, чем должно быть известно обычному человеку.</p>
-    <div class="gravity-chest" aria-label="Старинный сундук" role="button" tabindex="0" onclick="this.classList.toggle('opened')"><div class="g-lid"></div><div class="g-base"></div><div class="g-band"></div><div class="g-lock">✦</div><span class="g-label">PINES FAMILY PROPERTY · CLICK TO OPEN</span></div><div class="gravity-evidence-pins"><span>♣ GNOME HAIR</span><span>✦ SUSPECT?</span><span>№ 03</span></div><div class="mystery-board">
+    <div class="gravity-chest-wrap"><div class="gravity-chest" aria-label="Сундук Пайнсов. Нажми, чтобы открыть" role="button" tabindex="0" aria-expanded="false" onclick="openGravityChest()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openGravityChest()}"><div class="g-lid"></div><div class="g-base"></div><div class="g-band"></div><div class="g-lock">✦</div><span class="g-label">PINES FAMILY PROPERTY · CLICK TO OPEN</span></div><div class="gravity-chest-reward" id="gravityChestReward" aria-live="polite" hidden><img src="https://toppng.com/uploads/preview/gravity-falls-waddles-115486305631sdhcxhszk.png" alt="Пухля из Гравити Фолз"><div><strong>ХРЮК?!</strong><span>В сундуке сидел Пухля.</span><small>Мэйбл явно оставила его здесь. Забери его, пока Диппер не начал расследование.</small></div></div></div><div class="gravity-evidence-pins"><span>♣ GNOME HAIR</span><span>✦ SUSPECT?</span><span>№ 03</span></div><div class="mystery-board">
       <div class="mystery-photo">THE<br>MYSTERY<br>SHACK</div><div class="red-string"></div><div class="mystery-pin">?</div><div class="mystery-clue">✦  ▲  ◉</div>
       <span>something is definitely wrong here</span>
     </div>
@@ -2056,6 +2056,16 @@ function openDiaryPage(name,button){
 function drawPonyCard(){
  const cards=['Элемент смеха — потому что с тобой даже тупые ситуации становятся мемом. ♡','Элемент верности — я всегда на твоей стороне, даже если мы обе несем чушь.','Элемент магии — наш общий вайб, который невозможно объяснить другим.','Элемент доброты — ты умеешь делать мир чуточку теплее.','Элемент щедрости — делиться последним мемом тоже считается.','Элемент честности — можно быть собой и не фильтровать каждую мысль.'];
  const out=document.getElementById('ponyCardResult');if(out)out.textContent=cards[Math.floor(Math.random()*cards.length)];
+}
+function openGravityChest(){
+ const chest=document.querySelector('#diary-page-gravity .gravity-chest');
+ const reward=document.getElementById('gravityChestReward');
+ if(!chest||!reward)return;
+ const opened=chest.classList.toggle('opened');
+ reward.hidden=!opened;
+ chest.setAttribute('aria-expanded',String(opened));
+ const label=chest.querySelector('.g-label');
+ if(label)label.textContent=opened?'PINES FAMILY PROPERTY · WADDLES FOUND':'PINES FAMILY PROPERTY · CLICK TO OPEN';
 }
 function checkGravityCode(){
  const field=document.getElementById('gravityAnswer'),out=document.getElementById('gravityFeedback');if(!field||!out)return;
