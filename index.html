@@ -2827,4 +2827,186 @@ document.addEventListener('DOMContentLoaded',()=>{renderQuestion();buildPixelHea
  #her-world .jc-pony .pony-stamp{top:205px!important;left:42%!important}
 }
 </style>
+
+/* GRAVITY FALLS — Journal 3 field dossier, arranged for narrow phone screens. */
+#her-world .gravity-spread{
+ background:linear-gradient(135deg,#4b2926,#704033 48%,#382522)!important;
+}
+#her-world .gravity-spread .scrapbook-page{
+ box-sizing:border-box!important;
+ background-color:#e4d4ad!important;
+ background-image:
+  repeating-linear-gradient(0deg,transparent 0 25px,#8c704326 26px,#fff0 27px),
+  radial-gradient(ellipse at 80% 12%,#fff4 0,transparent 42%),
+  linear-gradient(110deg,#eee3c7,#d9c49b)!important;
+ color:#59432f!important;
+}
+#her-world .gravity-spread h3{
+ color:#8b302b!important;
+ text-shadow:1px 1px 0 #fff8!important;
+}
+#her-world .gravity-spread .gravity-stamp{
+ z-index:3;top:34px!important;right:20px!important;
+ background:#f0dfbd!important;border:3px double #a34437!important;
+}
+#her-world .gravity-spread .gravity-photo{
+ width:min(88%,440px);margin:24px auto 18px!important;
+ padding:9px 9px 7px!important;background:#f7eedb!important;
+ box-sizing:border-box;transform:rotate(-1.5deg)!important;
+}
+#her-world .gravity-spread .gravity-photo img{
+ display:block;width:100%;height:205px;object-fit:cover;
+}
+#her-world .gravity-spread .gravity-tape{
+ display:block;width:max-content;max-width:85%;margin:13px auto 18px!important;
+ padding:8px 15px!important;font-size:10px!important;
+}
+#her-world .jc-gravity{
+ position:relative!important;display:block!important;
+ height:440px!important;min-height:440px!important;
+ margin:24px 0 26px!important;padding:8px!important;
+ box-sizing:border-box!important;overflow:visible!important;
+ background:
+  radial-gradient(ellipse at 50% 50%,#c4a77855,transparent 70%),
+  repeating-linear-gradient(90deg,#8a70451c 0 1px,transparent 1px 22px),
+  linear-gradient(145deg,#c8b48e,#e5d8b9)!important;
+ border:1px solid #9d8059;box-shadow:inset 0 0 22px #76533222,3px 6px 12px #38291f35;
+}
+#her-world .jc-gravity .junk-photo{
+ position:absolute!important;display:flex!important;flex-direction:column!important;
+ box-sizing:border-box!important;min-width:0!important;padding:7px 7px 5px!important;
+ background:#f7eedc!important;box-shadow:3px 6px 10px #35271d55!important;
+}
+#her-world .jc-gravity .junk-photo.jp-a{
+ left:3%!important;right:auto!important;top:12px!important;
+ width:49%!important;height:184px!important;transform:rotate(-4deg)!important;
+}
+#her-world .jc-gravity .junk-photo.jp-b{
+ left:auto!important;right:3%!important;top:25px!important;
+ width:46%!important;height:174px!important;transform:rotate(3deg)!important;
+}
+#her-world .jc-gravity .junk-photo img{
+ display:block!important;width:100%!important;height:137px!important;
+ min-height:0!important;flex:0 0 137px!important;object-fit:cover!important;
+}
+#her-world .jc-gravity .junk-photo figcaption{
+ display:block!important;width:100%!important;padding-top:6px!important;
+ text-align:center!important;font:9px/1.25 'Special Elite',serif!important;
+ white-space:normal!important;overflow-wrap:anywhere!important;
+}
+#her-world .jc-gravity .junk-clipping{
+ position:absolute!important;left:3%!important;right:auto!important;
+ top:235px!important;bottom:auto!important;width:48%!important;
+ min-width:0!important;box-sizing:border-box!important;padding:12px!important;
+ background:#f2e5c7!important;border:1px solid #b49a70!important;
+ box-shadow:2px 5px 8px #38291f44!important;transform:rotate(-2deg)!important;
+ z-index:3!important;
+}
+#her-world .jc-gravity .junk-clipping b,
+#her-world .jc-gravity .junk-clipping strong,
+#her-world .jc-gravity .junk-clipping span{display:block!important;white-space:normal!important;overflow-wrap:anywhere!important}
+#her-world .jc-gravity .junk-note{
+ position:absolute!important;left:auto!important;right:3%!important;
+ top:245px!important;bottom:auto!important;width:40%!important;
+ min-width:0!important;min-height:110px!important;height:auto!important;
+ box-sizing:border-box!important;padding:13px 11px!important;
+ background:#eee0bd!important;color:#754737!important;
+ border-left:3px solid #a44336!important;
+ white-space:normal!important;writing-mode:horizontal-tb!important;
+ word-break:normal!important;overflow-wrap:break-word!important;
+ font:italic 14px/1.45 Georgia,serif!important;
+ transform:rotate(3deg)!important;z-index:4!important;
+}
+#her-world .jc-gravity .junk-red-string{
+ position:absolute!important;left:14%!important;top:53%!important;
+ width:78%!important;height:2px!important;background:#a33c32!important;
+ transform:rotate(11deg)!important;z-index:5!important;pointer-events:none!important;
+}
+#her-world .jc-gravity .junk-clip{z-index:6!important}
+#her-world .gravity-chest-wrap{
+ display:flex!important;flex-direction:column!important;align-items:center!important;
+ gap:12px!important;width:100%!important;margin:22px auto 18px!important;
+}
+#her-world .gravity-chest{
+ flex:0 0 auto!important;width:min(78%,270px)!important;height:150px!important;
+ margin:8px auto 16px!important;cursor:pointer!important;
+}
+#her-world .gravity-chest .g-lid{height:52px!important}
+#her-world .gravity-chest .g-base{top:46px!important;height:96px!important}
+#her-world .gravity-chest .g-band{left:calc(50% - 18px)!important;height:142px!important}
+#her-world .gravity-chest .g-lock{left:calc(50% - 16px)!important;top:68px!important}
+#her-world .gravity-chest .g-label{
+ bottom:-25px!important;font:13px/1.2 'Special Elite',serif!important;
+ white-space:normal!important;
+}
+#her-world .gravity-chest.opened .g-lid{transform:translateY(-25px) rotate(-13deg)!important}
+#her-world .gravity-chest-reward{
+ display:flex!important;align-items:center!important;gap:13px!important;
+ width:min(100%,430px)!important;box-sizing:border-box!important;
+ padding:13px!important;background:#f4e7c8!important;
+ border:2px dashed #9d7651!important;box-shadow:3px 6px 12px #3c2a1f33!important;
+ transform:rotate(-1deg);
+}
+#her-world .gravity-chest-reward[hidden]{display:none!important}
+#her-world .gravity-chest-reward img{
+ display:block!important;flex:0 0 112px!important;width:112px!important;height:112px!important;
+ object-fit:contain!important;background:transparent!important;border:0!important;
+ border-radius:0!important;
+}
+#her-world .gravity-chest-reward div{display:flex;flex-direction:column;gap:5px;min-width:0}
+#her-world .gravity-chest-reward strong{font: bold 19px Georgia,serif;color:#8d3b2e}
+#her-world .gravity-chest-reward span{font: bold 14px Georgia,serif;color:#62452f}
+#her-world .gravity-chest-reward small{font:12px/1.4 Georgia,serif;color:#715b42}
+#her-world .gravity-evidence-pins{display:flex!important;flex-wrap:wrap!important;gap:9px!important}
+#her-world .gravity-evidence-pins span{max-width:32%;text-align:center;white-space:normal!important;line-height:1.25!important}
+#her-world .mystery-board{
+ min-height:190px!important;height:190px!important;
+ background:
+  radial-gradient(#765c3d2b 1px,transparent 1.5px),
+  linear-gradient(135deg,#b69a6e,#d1b88b)!important;
+ background-size:9px 9px,auto!important;
+}
+#her-world .mystery-board .mystery-photo{
+ position:absolute;left:5%;top:15px;width:35%;height:130px;
+ display:grid;place-content:center;text-align:center;
+ background:#f4e8ce;color:#59402d;border:7px solid #f4e8ce;
+ box-shadow:2px 4px 8px #38291f55;font:bold 17px/1.25 Georgia,serif;
+ transform:rotate(-5deg);
+}
+#her-world .gravity-decoder{
+ clip-path:none!important;transform:none!important;
+ margin:20px 0 10px!important;padding:15px!important;
+ background:#f5ecd9!important;border:1px dashed #9d805b!important;
+}
+#her-world .gravity-decoder input{box-sizing:border-box!important;min-width:0!important}
+#her-world .gravity-decoder button{clip-path:none!important;border-radius:0!important}
+#her-world .gravity-decoder small{line-height:1.4}
+@media(max-width:760px){
+ #her-world .gravity-spread{display:grid!important;grid-template-columns:minmax(0,1fr)!important}
+ #her-world .gravity-spread .scrapbook-page{min-width:0!important;padding:27px 19px 38px!important}
+ #her-world .gravity-spread .paper-left{border-right:0!important;border-bottom:2px dashed #a68a66!important}
+ #her-world .gravity-spread .gravity-photo{width:90%!important}
+ #her-world .gravity-spread .gravity-photo img{height:175px!important}
+ #her-world .jc-gravity{height:455px!important;min-height:455px!important}
+ #her-world .jc-gravity .junk-photo.jp-a{left:2%!important;top:12px!important;width:48%!important;height:166px!important}
+ #her-world .jc-gravity .junk-photo.jp-b{right:2%!important;top:22px!important;width:46%!important;height:160px!important}
+ #her-world .jc-gravity .junk-photo img{height:118px!important;flex-basis:118px!important}
+ #her-world .jc-gravity .junk-clipping{left:2%!important;top:220px!important;width:49%!important}
+ #her-world .jc-gravity .junk-note{right:2%!important;top:242px!important;width:42%!important;min-height:118px!important;font-size:13px!important}
+ #her-world .gravity-chest{width:min(76%,250px)!important}
+ #her-world .gravity-chest-reward{gap:9px!important;padding:10px!important}
+ #her-world .gravity-chest-reward img{flex-basis:92px!important;width:92px!important;height:92px!important}
+ #her-world .gravity-chest-reward small{font-size:11px!important}
+ #her-world .mystery-board{height:175px!important;min-height:175px!important}
+ #her-world .mystery-board .mystery-photo{height:120px!important;font-size:14px!important}
+}
+@media(max-width:390px){
+ #her-world .gravity-spread .scrapbook-page{padding-left:15px!important;padding-right:15px!important}
+ #her-world .jc-gravity{height:475px!important;min-height:475px!important}
+ #her-world .jc-gravity .junk-photo.jp-a,#her-world .jc-gravity .junk-photo.jp-b{height:150px!important}
+ #her-world .jc-gravity .junk-photo img{height:105px!important;flex-basis:105px!important}
+ #her-world .jc-gravity .junk-clipping{top:215px!important;width:48%!important;padding:9px!important}
+ #her-world .jc-gravity .junk-note{top:250px!important;width:43%!important;padding:10px!important;font-size:12px!important}
+ #her-world .gravity-chest-reward img{flex-basis:78px!important;width:78px!important;height:78px!important}
+}
 </body></html>
