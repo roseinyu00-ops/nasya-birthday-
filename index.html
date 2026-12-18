@@ -1552,11 +1552,24 @@ body.world-minecraft:after{background-image:linear-gradient(180deg,#182c1b33,#18
       <img src="https://assets.st-note.com/production/uploads/images/159313595/rectangle_large_type_2_20dfb0e233389a2556f340bd777f1ac4.jpeg?width=1280" alt="Коралина у потайной дверцы в Другой мир" loading="lazy">
       <figcaption>FOUND BEHIND THE WALL · 02:13</figcaption>
     </figure>
-    <div class="coral-door-feature">
-      <div class="coral-door-mini" aria-hidden="true"><span></span><i></i></div>
-      <div><b>THE LITTLE DOOR</b><span>Она всегда была здесь. Просто ты её не замечала.</span></div>
+    <button class="coral-door-feature" id="coralineDoor" type="button" aria-expanded="false" aria-controls="coralineDoorOffer" onclick="toggleCoralineDoor()">
+      <span class="coral-door-mini" aria-hidden="true"><span></span><i></i></span>
+      <span class="coral-door-copy"><b>THE LITTLE DOOR</b><span>Она всегда была здесь. Просто ты её не замечала.</span></span>
       <span class="coral-door-stamp">OPEN?</span>
-    </div>
+    </button>
+    <section class="coral-door-offer" id="coralineDoorOffer" hidden aria-live="polite">
+      <div class="coral-offer-eyes" aria-hidden="true"><span>●</span><span>●</span></div>
+      <div class="coral-offer-copy">
+        <span class="coral-offer-kicker">A MESSAGE FROM THE OTHER MOTHER</span>
+        <b>Какие красивые карие глазки...</b>
+        <p>Зачем тебе обычные глаза, если можно пришить две чудесные пуговки? Обещаю, будет совсем не больно. Почти.</p>
+        <div class="coral-offer-choices">
+          <button type="button" onclick="chooseCoralineEyes('brown')">Оставить мои карие глаза 🤎</button>
+          <button type="button" onclick="chooseCoralineEyes('buttons')">А давай пуговки...</button>
+        </div>
+        <p class="coral-offer-result" id="coralineEyesResult" hidden></p>
+      </div>
+    </section>
     <p class="coral-warning-note">не соглашайся на пуговицы вместо глаз.</p>
     <div class="coral-photo-pair">
       <figure><img src="https://img.quizur.com/f/img5defb4f29c4791.49350196.jpg?lastEdited=1575990519" alt="Розовый дворец из Коралины" loading="lazy"><figcaption>PINK PALACE · RAINY NIGHT</figcaption></figure>
@@ -2080,6 +2093,26 @@ function toggleUpsideDown(){const el=document.getElementById('upsideNote');if(el
 function openMinecraftChest(){const el=document.getElementById('chestReward');const chest=document.querySelector('.mc-treasure');if(el)el.textContent='✦ РЕДКИЙ ЛУТ: одна (1) элпешечка. Нельзя выбросить из инвентаря. ♡';if(chest){chest.classList.add('opened');const label=chest.querySelector('.mc-treasure-label');if(label)label.textContent='CHEST OPENED · RARE LOOT';}}
 function toggleAtelierNote(){const el=document.getElementById('atelierNote');if(el)el.classList.toggle('show');}
 
+function toggleCoralineDoor(){
+ const door=document.getElementById('coralineDoor');
+ const offer=document.getElementById('coralineDoorOffer');
+ if(!door||!offer)return;
+ const isOpen=door.classList.toggle('opened');
+ offer.hidden=!isOpen;
+ door.setAttribute('aria-expanded',String(isOpen));
+ if(!isOpen){
+  const result=document.getElementById('coralineEyesResult');
+  if(result){result.hidden=true;result.textContent='';}
+ }
+}
+function chooseCoralineEyes(choice){
+ const result=document.getElementById('coralineEyesResult');
+ if(!result)return;
+ result.hidden=false;
+ result.textContent=choice==='brown'
+  ?'Мудрое решение! Другая мама разочарованно убрала иголку. Карие глаза остаются на месте. 🤎'
+  :'ОЙ. Другая мама уже достала нитку... ШУТИМ! Пуговки отменяются: твои карие глаза слишком красивые, чтобы их менять. 🧵';
+}
 function toggleCoraline(){document.getElementById('coralineNote').classList.toggle('show');}
 let pixelCount=0;
 function buildPixelHeart(){
