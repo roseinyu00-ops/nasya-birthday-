@@ -1827,7 +1827,27 @@ body.world-minecraft:after{background-image:linear-gradient(180deg,#182c1b33,#18
  #diary-page-profile .prop figcaption{font-size:9px;padding:2px 3px}
 }
 </style>
-</head>
+<style id="nasya-dossier-rebuild">
+.dossier-book{width:min(1120px,calc(100% - 24px));margin:24px auto 34px;color:#49352f;font-family:Georgia,serif}
+.dossier-cover,.dossier-inside{position:relative;overflow:hidden;background:#ead9c8;background-image:radial-gradient(ellipse at 18% 12%,#fff9ed,transparent 38%),radial-gradient(ellipse at 85% 88%,#c6a99b55,transparent 42%),repeating-linear-gradient(4deg,#00000005 0 1px,transparent 1px 5px);border:1px solid #b99d8b;box-shadow:0 16px 38px #39251e2b,inset 0 0 0 8px #f7eadb,inset 0 0 0 10px #cdb4a2}
+.dossier-cover{min-height:390px;padding:54px 8% 36px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;transform:rotate(-.35deg)}
+.cover-tape{position:absolute;top:20px;left:calc(50% - 58px);width:116px;height:27px;background:#e6c8bbad;transform:rotate(-4deg);box-shadow:0 2px 4px #6a4c3a20}
+.dossier-kicker,.cover-bottom,.tiny-label,.dossier-topline,.birthday-slip>span{font:10px Arial,sans-serif;letter-spacing:.2em;color:#8b6557}
+.cover-script{font:italic 25px Georgia;margin:12px 0 0;color:#9b6d63}.dossier-cover h2{font:italic clamp(52px,9vw,94px)/.95 Georgia;font-weight:400;margin:4px 0 14px;color:#704b4c;text-shadow:2px 3px 0 #fff4e8,4px 6px 8px #6d4a3d30}.cover-subtitle{font:italic 15px Georgia;max-width:420px}
+.cover-seal{position:absolute;right:9%;top:29%;width:72px;height:72px;border:2px solid #a95f64;border-radius:50%;display:grid;place-content:center;color:#a95f64;font:italic 18px Georgia;transform:rotate(12deg);box-shadow:inset 0 0 0 4px #a95f6420}
+.cover-bottom{position:absolute;bottom:24px;left:7%;right:7%;display:flex;justify-content:space-between}.dossier-turn,.birthday-next{border:0;background:#805d60;color:#fff8ef;padding:12px 20px;font:italic 15px Georgia;box-shadow:3px 4px 0 #c4a99b;cursor:pointer}.dossier-turn{margin-top:24px}
+.dossier-inside{margin-top:28px;padding:36px clamp(18px,4vw,54px) 48px;background-color:#f0e3d5;background-image:radial-gradient(#9c786018 .7px,transparent .7px),linear-gradient(90deg,#b98e7b0c 1px,transparent 1px);background-size:8px 8px,100% 100%}
+.dossier-topline{display:flex;justify-content:space-between;border-bottom:1px solid #bda495;padding-bottom:9px}.dossier-heading{font:normal clamp(24px,4vw,39px) Georgia;margin:22px 0 6px;color:#61464a}.dossier-heading em{font-weight:400;color:#9a5d66}.dossier-intro{font:italic 15px Georgia;color:#84675c;margin:0 0 20px}
+.dossier-collage{position:relative;min-height:800px;padding:16px 2% 28px}
+.felt-portrait-card{position:relative;z-index:2;width:min(39%,340px);margin:12px auto 0 31%;padding:14px 15px 16px;background:#e4cbb5;background-image:repeating-linear-gradient(130deg,#ffffff0b 0 2px,transparent 2px 6px);box-shadow:4px 9px 18px #4b33252b;transform:rotate(-2deg);border:1px solid #b99b85}
+.felt-portrait-card:before{content:"";position:absolute;inset:7px;border:1px dashed #fff2dfaa;pointer-events:none}.tiny-label{display:block;text-align:center;font-size:8px;margin:0 0 7px}.felt-portrait{display:block;width:100%;height:auto;filter:drop-shadow(0 5px 5px #4c322d25)}.felt-caption{text-align:center;font:italic 19px Georgia;margin:4px 0;color:#754f4b}.felt-portrait-card small{display:block;text-align:center;font:10px Arial;color:#896b5c}
+.fact-paper{position:absolute;z-index:3;width:26%;min-height:145px;padding:18px 17px 15px;background:#f7eddf;background-image:repeating-linear-gradient(0deg,transparent 0 22px,#b38c7920 23px);box-shadow:2px 6px 12px #49362b25;border:1px solid #d4bba7}.fact-paper:after{content:"";position:absolute;top:-9px;left:35%;width:72px;height:18px;background:#d6b2a18c;transform:rotate(-5deg)}.fact-paper>b{display:block;font:italic 20px Georgia;color:#80565b;margin:4px 0 7px}.fact-paper p{font:13px/1.45 Georgia;margin:0}.fact-paper>span{font:10px Arial;letter-spacing:.15em;color:#aa8174}.fact-paper i{display:block;text-align:right;font:italic 11px Georgia;color:#a06b70;margin-top:10px}
+.fact-one{left:2%;top:8%;transform:rotate(-5deg)}.fact-two{right:2%;top:7%;transform:rotate(4deg)}.fact-three{left:4%;top:49%;transform:rotate(3deg)}
+.evidence{position:absolute;z-index:4;padding:11px 13px;background:#f1e5d6ed;box-shadow:2px 5px 10px #3f2b252b;border:1px solid #c8ae9c;max-width:210px}.evidence>b{display:block;font:9px Arial;letter-spacing:.15em;color:#8a5f5d;margin:4px 0}.evidence small{display:block;font:11px/1.35 Georgia;color:#624b43}.evidence>strong{display:block;font:39px Georgia;color:#6e8883}.evidence-pickaxe{right:2%;top:40%;width:185px;transform:rotate(5deg)}.evidence-coraline{right:4%;bottom:12%;transform:rotate(-4deg)}.evidence-coraline strong{color:#9c4c58}.evidence-demo{left:31%;bottom:3%;transform:rotate(2deg)}.evidence-demo strong{color:#6d4348}.evidence-sea{left:2%;top:32%;transform:rotate(-3deg)}.evidence-sea strong{color:#5d9da0}
+.pencil-note{position:absolute;font:italic 13px Georgia;color:#9a6e69}.pencil-left{left:4%;bottom:1%;transform:rotate(-8deg)}.pencil-right{right:2%;top:26%;transform:rotate(6deg)}.tape-strip{position:absolute;z-index:5;width:96px;height:25px;background:#d6b7a47d;box-shadow:0 2px 3px #4c38231c}.tape-a{top:4%;left:38%;transform:rotate(-7deg)}.tape-b{right:8%;bottom:30%;transform:rotate(9deg)}.paperclip{position:absolute;z-index:6;right:15%;top:2%;width:24px;height:56px;border:3px solid #a9a6a0;border-radius:14px;transform:rotate(11deg)}
+.birthday-slip{position:relative;max-width:690px;margin:30px auto 0;padding:26px 30px;background:#f8eee1;background-image:repeating-linear-gradient(0deg,transparent 0 27px,#a77f6c1c 28px);box-shadow:0 8px 18px #4b332527;border:1px solid #cdb3a0;transform:rotate(.5deg)}.birthday-slip:before{content:"";position:absolute;top:-10px;left:42%;width:100px;height:22px;background:#d8b8a48c;transform:rotate(-3deg)}.birthday-slip h3{font:italic clamp(25px,4vw,36px) Georgia;color:#83565e;margin:7px 0 12px}.birthday-slip p{font:15px/1.7 Georgia;margin:0}.slip-signature{text-align:right;font:italic 20px Georgia;color:#98636b;margin:14px 0}.birthday-next{display:block;margin:12px 0 0 auto}
+@media(max-width:700px){.dossier-book{width:calc(100% - 16px);margin:12px auto 22px}.dossier-cover{min-height:320px;padding:48px 18px 42px}.cover-seal{width:52px;height:52px;right:5%;top:19%;font-size:14px}.cover-bottom{font-size:8px;left:5%;right:5%;bottom:18px}.dossier-inside{padding:23px 13px 28px;margin-top:16px}.dossier-topline{font-size:8px}.dossier-heading{font-size:26px}.dossier-intro{font-size:13px;line-height:1.45}.dossier-collage{min-height:0;display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:10px 0 12px}.felt-portrait-card{grid-column:1/-1;width:min(76%,300px);margin:10px auto 16px;padding:10px;transform:rotate(-1deg)}.felt-portrait{max-height:310px}.fact-paper,.evidence{position:relative;inset:auto!important;width:auto;max-width:none;min-height:0;transform:none!important;margin:0;padding:12px}.fact-paper b{font-size:17px}.fact-paper p{font-size:12px}.fact-paper:after{width:48px;left:30%;height:13px;top:-7px}.evidence small{font-size:10px}.evidence>strong{font-size:32px}.pencil-note,.tape-strip,.paperclip{display:none}.birthday-slip{padding:22px 17px;margin-top:16px}.birthday-slip p{font-size:13px;line-height:1.6}.birthday-slip h3{font-size:25px}}
+</style></head>
 <body>
 <div class="cover" id="cover">
  <div class="cover-inner">
@@ -1868,34 +1888,45 @@ body.world-minecraft:after{background-image:linear-gradient(180deg,#182c1b33,#18
     </div>
   <div class="book-pages">
     <article class="book-spread active" id="diary-page-profile" role="tabpanel">
-<div class="paper-left scrapbook-page profile-page">
-<span class="paper-date">21 / 12 · личное дело №19</span><div class="collage-heading"><span>THE BIRTHDAY FILE</span><b>№ 019</b></div>
-<figure class="taped-photo profile-photo"><img src="assets/nasya-1.jpg" alt="Насюша"><figcaption>the birthday girl · 21.12</figcaption></figure>
-<p class="handwritten-note big-note">главная героиня этой истории — ты ♡</p>
-<div class="paper-clip-note"><b>наблюдения:</b><br>рисует на полях, шьёт свои маленькие миры, знает слишком много странных историй и умеет быть одновременно милой и хаотичной.</div>
-<figure class="felt-doll-note handmade-doll"><span class="felt-stitch-label">HANDMADE · ONE OF ONE</span><img src="assets/nasya-felt-doll.webp" alt="Миниатюрная кукла Настюши, сшитая из фетра: коричневые волосы, бантики, тёмная одежда и видимые швы"><figcaption><b>мини-Настюша из фетра</b><small>не фото, а маленькая мягкая копия — с тканевыми волосами, набивной формой и ручными стежками.</small></figcaption></figure>
-<span class="sticker-word">KEEP<br>THIS<br>PAGE</span></div>
-<div class="paper-right scrapbook-page profile-page">
-<div class="margin-date">PRIVATE · DO NOT LOSE</div><h3>Дневник №19</h3><p class="intro-hand">Небольшое досье на человека, которого невозможно перепутать ни с кем другим.</p>
-<div class="scrap-list"><div><b>01</b><span>может залипнуть в целый выдуманный мир</span></div><div><b>02</b><span>превращает ткань, нитки и карандаши во что-то своё</span></div><div><b>03</b><span>любит истории с секретными дверями и тайнами</span></div><div><b>04</b><span>официально заслужила отдельную тетрадку</span></div></div>
-<div class="torn-note">«очень классная»<br><small>проверено. мной.</small></div>
-<div class="profile-archive">
- <div class="archive-main">
-  <div class="profile-world-heading"><span>PERSONAL FILE · ATTACHED EVIDENCE</span><b>досье одной легенды</b></div>
-  <div class="dossier-stamp">APPROVED<br>BY BESTIE</div>
-  <div class="dossier-row"><b>Характер</b><span>творческий хаос, чувство юмора и подозрительно богатое воображение.</span></div>
-  <div class="dossier-row"><b>Суперсила</b><span>превращать кусочки ткани, нитки и идеи в целые миры.</span></div>
-  <div class="dossier-row"><b>Уровень легендарности</b><span>19/19 · подтверждено очевидцем.</span></div>
-  <p class="profile-world-footnote">Вещественные доказательства собраны по всей мультивселенной Насюши. ♡</p>
- </div>
- <aside class="prop-orbit" aria-label="Вещественные доказательства из любимых миров">
-  <figure class="prop prop-coraline"><img src="https://i.blogs.es/d0efc8/laika-coraline/840_560.jpeg" alt="Тряпичная кукла Коралины с пуговичными глазами"><figcaption>найдена в другом мире</figcaption><b>КОРАЛИНА</b></figure>
-  <figure class="prop prop-demogorgon"><img src="https://www.pngkey.com/png/full/978-9782866_stranger-things-demogorgon-mcfarlane.png" alt="Фигурка демогоргона из Очень странных дел"><figcaption>не кормить после полуночи</figcaption><b>UPSIDE DOWN</b></figure>
-  <figure class="prop prop-pickaxe"><img src="https://minecraft.wiki/images/Invicon_Diamond_Pickaxe.png" alt="Алмазная кирка Minecraft"><figcaption>на случай шахты</figcaption><b>DIAMOND PICKAXE</b></figure>
-  <figure class="prop prop-jelly"><img src="https://assets.nick.com/uri/mgid%3Aarc%3Aimageassetref%3Aws.kids.com%3A598836db-93de-41ed-ba7d-ed5c18acaa70?gen=ntrn&quality=0.7" alt="Спанч Боб среди розовых медуз"><figcaption>поймать одну? невозможно</figcaption><b>BIKINI BOTTOM</b></figure>
-  <figure class="prop prop-puhlya"><img src="https://toppng.com/uploads/preview/gravity-falls-waddles-115486305631sdhcxhszk.png" alt="Пухля из Гравити Фолз"><figcaption>свидетель по делу</figcaption><b>ПУХЛЯ</b></figure>
- </aside>
-</div><span class="page-corner">01</span></div></article>
+<div class="dossier-book">
+<section class="dossier-cover">
+<span class="dossier-kicker">PRIVATE ARCHIVE · 21 DECEMBER</span><div class="cover-tape"></div>
+<p class="cover-script">для моей</p><h2>Насюши</h2>
+<p class="cover-subtitle">личное дело № 019 · открыть осторожно, внутри много любви</p>
+<div class="cover-seal">N<br>୨୧</div><div class="cover-bottom"><span>СОБРАНО С 2009 ГОДА</span><span>НЕ ТЕРЯТЬ ♡</span></div>
+<button class="dossier-turn" onclick="document.getElementById('dossier-inside').scrollIntoView({behavior:'smooth'})">открыть досье ↘</button>
+</section>
+<section class="dossier-inside" id="dossier-inside">
+<div class="dossier-topline"><span>CASE FILE / 019</span><span>21 · 12 · 2026</span></div>
+<h3 class="dossier-heading">Объект наблюдения: <em>Насюша</em></h3>
+<p class="dossier-intro">Человек, с которым история началась так давно, что у неё уже несколько томов.</p>
+<div class="dossier-collage">
+<div class="felt-portrait-card"><span class="tiny-label">HAND-SEWN PORTRAIT STUDY</span>
+<svg class="felt-portrait" viewBox="0 0 360 410" role="img" aria-label="Текстильная аппликация: фетровый портрет девушки с русыми волосами, чёлкой и большими красновато-карими глазами">
+<defs><linearGradient id="fface" x2=".2" y2="1"><stop stop-color="#f4c9ae"/><stop offset="1" stop-color="#d99c83"/></linearGradient><linearGradient id="fhair" x2="1" y2="1"><stop stop-color="#8d573c"/><stop offset=".45" stop-color="#bd8157"/><stop offset="1" stop-color="#70432f"/></linearGradient><linearGradient id="fshirt" x2="0" y2="1"><stop stop-color="#40343b"/><stop offset="1" stop-color="#17171d"/></linearGradient><pattern id="ffibres" width="17" height="17" patternUnits="userSpaceOnUse"><path d="M1 4l5 1m4 7l5-2M3 15l3-1" stroke="#fff" stroke-opacity=".22"/><circle cx="12" cy="3" r=".8" fill="#4d3330" fill-opacity=".15"/></pattern><filter id="fshadow" x="-30%" y="-30%" width="160%" height="170%"><feGaussianBlur in="SourceAlpha" stdDeviation="5"/><feOffset dy="7"/><feComponentTransfer><feFuncA type="linear" slope=".24"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<path d="M48 381Q50 300 91 282Q116 263 180 263Q249 263 274 288Q309 323 314 381Z" fill="url(#fshirt)" stroke="#17151a" stroke-width="7" filter="url(#fshadow)"/>
+<path d="M126 262Q180 294 235 262L254 310Q180 349 106 310Z" fill="#ead8c8" stroke="#c6a995" stroke-width="5"/>
+<path d="M91 147Q76 54 166 36Q275 20 285 128L270 260Q251 311 180 318Q105 307 85 244Z" fill="url(#fhair)" stroke="#70452f" stroke-width="8" filter="url(#fshadow)"/>
+<path d="M111 132Q113 76 166 67Q234 58 255 122L253 231Q237 278 180 282Q126 274 109 229Z" fill="url(#fface)" stroke="#c88e77" stroke-width="6"/>
+<path d="M108 147Q93 87 139 61Q168 43 195 58Q228 43 256 93L269 151Q238 126 226 99Q190 129 142 116Q127 139 108 147Z" fill="url(#fhair)" stroke="#70452f" stroke-width="6"/>
+<path d="M111 111Q102 155 117 193L102 241Q75 219 83 151ZM250 111Q274 150 255 218L268 251Q292 211 279 144Z" fill="#925c43" stroke="#70452f" stroke-width="5"/>
+<path d="M127 167Q147 151 164 166M198 165Q218 150 238 166" fill="none" stroke="#69463a" stroke-width="7" stroke-linecap="round"/>
+<ellipse cx="147" cy="184" rx="17" ry="13" fill="#fff0df"/><ellipse cx="218" cy="184" rx="17" ry="13" fill="#fff0df"/><ellipse cx="148" cy="184" rx="8" ry="10" fill="#9a4145"/><ellipse cx="219" cy="184" rx="8" ry="10" fill="#9a4145"/><ellipse cx="148" cy="184" rx="4" ry="7" fill="#30252a"/><ellipse cx="219" cy="184" rx="4" ry="7" fill="#30252a"/><circle cx="151" cy="180" r="2.7" fill="#fff8ec"/><circle cx="222" cy="180" r="2.7" fill="#fff8ec"/>
+<path d="M179 188Q170 207 181 211M158 235Q180 246 204 232" fill="none" stroke="#a65f60" stroke-width="4" stroke-linecap="round"/>
+<path d="M125 277Q180 300 237 277M51 379Q180 394 309 379" fill="none" stroke="#e6b9a1" stroke-width="3" stroke-dasharray="3 7"/>
+<rect x="40" y="25" width="280" height="355" rx="30" fill="url(#ffibres)" opacity=".65"/><path d="M65 52Q180 34 295 52M65 355Q180 371 295 355" fill="none" stroke="#fff1e3" stroke-width="2.5" stroke-dasharray="2 8"/></svg>
+<p class="felt-caption">маленькая тканевая версия тебя</p><small>слои фетра · мягкая набивка · ручные стежки</small></div>
+<div class="fact-paper fact-one"><span>01</span><b>С трёх лет</b><p>Мы знакомы с самого детства. Это уже не просто дружба, а целая общая история.</p><i>давно-давно ♡</i></div>
+<div class="fact-paper fact-two"><span>02</span><b>Девять лет рядом</b><p>Столько лет в одном классе — и всё равно нам есть что ещё обсудить.</p><i>школьный архив</i></div>
+<div class="fact-paper fact-three"><span>03</span><b>Руки всё помнят</b><p>Ты шьёшь и рисуешь — превращаешь обычные материалы в вещи со своим характером.</p><i>сохранить навсегда</i></div>
+<div class="evidence evidence-pickaxe"><strong>⛏</strong><b>ИНСТРУМЕНТ</b><small>алмазная кирка · на случай, если улику придётся добывать в шахте</small></div>
+<div class="evidence evidence-coraline"><strong>◉　◉</strong><b>ДРУГОЙ МИР</b><small>Коралина найдена за потайной дверью. Пуговицы не трогать.</small></div>
+<div class="evidence evidence-demo"><strong>✹</strong><b>ПРАВИЛО № 3</b><small>Демогоргона не кормить после полуночи.</small></div>
+<div class="evidence evidence-sea"><strong>○ · ○</strong><b>МОРСКАЯ ЗАМЕТКА</b><small>Спанч Боб где-то рядом. Медузы замечены над полями.</small></div>
+<span class="pencil-note pencil-left">улики прикреплены скотчем</span><span class="pencil-note pencil-right">не показывать посторонним</span><div class="tape-strip tape-a"></div><div class="tape-strip tape-b"></div><div class="paperclip"></div>
+</div>
+<div class="birthday-slip"><span>И САМОЕ ГЛАВНОЕ</span><h3>С днём рождения, моя Насюша!</h3><p>Я рада, что мы всё ещё пишем эту историю вместе. Пусть впереди будет много поводов смеяться, встречаться, придумывать своё и просто быть собой. Люблю тебя — с трёх лет и дальше.</p><div class="slip-signature">твоя элпешко ♡</div><button class="birthday-next" onclick="showView('quiz')">перейти к нашему тесту →</button></div>
+</section></div></article>
 
 </div>
   <div class="book-footer"><span>если найдено — вернуть владелице</span><b>୨୧</b><span>конец записи · 21.12</span></div>
