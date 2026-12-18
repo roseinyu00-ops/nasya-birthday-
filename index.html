@@ -3005,4 +3005,123 @@ document.addEventListener('DOMContentLoaded',()=>{renderQuestion();});
 
 
 
+
+<style id="mobile-scrapbook-composition-fix">
+/* Mobile audit fix: remove the legacy 800px collage floor and use a phone-native layout. */
+@media (max-width:760px){
+  html,body{width:100%;max-width:100%;overflow-x:clip}
+  #her-world{width:100%;max-width:100%;min-width:0}
+  #her-world .dossier-wrap{
+    width:100%;max-width:100%;min-width:0;
+    padding:13px 10px 19px;
+    overflow:visible;
+  }
+  #her-world .dossier-collage{
+    display:grid!important;
+    grid-template-columns:repeat(2,minmax(0,1fr))!important;
+    grid-auto-flow:row!important;
+    grid-auto-rows:max-content!important;
+    align-items:start!important;
+    gap:11px 10px!important;
+    width:100%!important;height:auto!important;min-height:0!important;
+    margin:0!important;padding:4px 2px 15px!important;
+  }
+  #her-world .d-piece{
+    min-width:0!important;min-height:0!important;
+    width:auto!important;max-width:100%!important;
+    margin:0!important;align-self:start;
+  }
+  #her-world .d-hero-photo{
+    grid-column:1/-1!important;grid-row:auto!important;
+    width:min(76%,300px)!important;justify-self:center;
+    padding:9px 9px 14px!important;
+  }
+  #her-world .d-photo-window{
+    width:100%!important;min-width:0!important;min-height:0!important;
+    height:auto!important;aspect-ratio:4/5;
+  }
+  #her-world .d-photo-window img{
+    display:block;width:100%;height:auto;max-height:360px;
+    object-fit:contain!important;object-position:center;
+  }
+  #her-world .d-info-sheet{
+    grid-column:1/-1!important;grid-row:auto!important;
+    margin:0!important;padding:14px 14px 16px!important;
+  }
+  #her-world .d-minecraft{grid-column:1!important;grid-row:auto!important;margin:0!important}
+  #her-world .d-coraline{grid-column:2!important;grid-row:auto!important;margin:0!important}
+  #her-world .d-childhood{grid-column:1/-1!important;grid-row:auto!important}
+  #her-world .d-hobby{grid-column:1!important;grid-row:auto!important}
+  #her-world .d-likes{grid-column:2!important;grid-row:auto!important;margin:0!important}
+  #her-world .d-gravity{grid-column:1!important;grid-row:auto!important}
+  #her-world .d-facts{grid-column:2!important;grid-row:auto!important}
+  #her-world .d-pony{grid-column:1!important;grid-row:auto!important;margin:0!important}
+  #her-world .d-spongebob{grid-column:2!important;grid-row:auto!important;margin:0!important}
+  #her-world .d-secret{grid-column:1/-1!important;grid-row:auto!important}
+  #her-world .d-preferences{grid-column:1/-1!important;grid-row:auto!important;margin:0!important}
+  #her-world .d-mini-photo{
+    grid-column:span 1!important;grid-row:auto!important;
+    width:100%!important;min-width:0!important;
+    padding:7px!important;
+  }
+  #her-world .d-mini-photo .d-photo-window{
+    min-height:0!important;aspect-ratio:1.15/1;
+  }
+  #her-world .d-bottom-note{
+    grid-column:1/-1!important;grid-row:auto!important;
+    width:100%;max-width:100%;margin:2px 0 0!important;
+    padding:14px 13px!important;
+  }
+  #her-world .d-paper{
+    min-width:0!important;max-width:100%!important;
+    padding:13px 12px 15px!important;
+  }
+  #her-world .d-paper h3{font-size:22px!important;line-height:1.12!important}
+  #her-world .d-paper p{
+    font-size:13px!important;line-height:1.5!important;
+    white-space:normal!important;word-break:normal!important;
+    overflow-wrap:break-word!important;hyphens:none!important;
+    writing-mode:horizontal-tb!important;
+  }
+  #her-world .d-paper small,#her-world .d-info-grid span,
+  #her-world .d-info-grid b,#her-world .d-photo-caption,
+  #her-world .d-photo-placeholder,#her-world .d-bottom-note{
+    max-width:100%;white-space:normal!important;
+    word-break:normal!important;overflow-wrap:break-word!important;
+    hyphens:none!important;writing-mode:horizontal-tb!important;
+  }
+  #her-world .d-info-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 12px}
+  #her-world .d-info-grid b{font-size:16px!important;line-height:1.25}
+  #her-world .d-sticker{min-width:0;padding:8px 6px}
+  #her-world .d-sticker svg{max-width:94px}
+  #her-world .d-sticker span{font-size:15px;line-height:1.2}
+  #her-world .d-photo-placeholder{padding:14px 10px}
+  #her-world .d-photo-placeholder .camera{font-size:34px}
+  #her-world .d-photo-placeholder b{font-size:23px;line-height:1.15}
+  #her-world .d-photo-placeholder small{font-size:9px;letter-spacing:.07em}
+}
+@media (max-width:390px){
+  #her-world .dossier-wrap{padding:11px 8px 16px}
+  #her-world .dossier-collage{gap:9px 8px!important}
+  #her-world .d-paper{padding:11px 10px 13px!important}
+  #her-world .d-paper h3{font-size:20px!important}
+  #her-world .d-paper p{font-size:12.5px!important}
+  #her-world .d-info-grid{gap:8px 9px}
+  #her-world .d-info-grid b{font-size:15px!important}
+}
+@media (max-width:360px){
+  #her-world .dossier-topline{gap:5px;padding-inline:5px;font-size:8px}
+  #her-world .dossier-title{padding:16px 5px 20px}
+  #her-world .dossier-title h2{font-size:42px}
+  #her-world .d-photo-window{aspect-ratio:1/1.12}
+  #her-world .d-info-sheet{padding:12px 10px!important}
+  #her-world .d-info-grid{gap:8px 7px}
+  #her-world .d-info-grid b{font-size:14px!important}
+  #her-world .d-paper p{font-size:12px!important}
+}
+@media (prefers-reduced-motion:reduce){
+  #her-world .d-piece,#her-world .d-reveal{transition:none!important;animation:none!important}
+}
+</style>
+
 </body></html>
