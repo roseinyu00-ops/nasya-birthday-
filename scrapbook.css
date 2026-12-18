@@ -217,3 +217,329 @@
   #her-world .junk-photo{padding:5px 5px 19px!important}
   #her-world .junk-photo figcaption{font-size:7px!important}
 }
+
+
+/* WORLD FINISH PASS — each spread gets its own visual language and physical scene. */
+#her-world .book-spread:not([hidden]) .scrapbook-page{
+  isolation:isolate;
+}
+#her-world .scrapbook-page > *{position:relative;z-index:1}
+#her-world .scrapbook-page .junk-collage{isolation:isolate}
+
+/* CORALINE — stitched wallpaper, velvet shadows, button-and-thread details. */
+#her-world .coraline-paper{
+  background-image:
+    radial-gradient(ellipse at 14% 18%,#ffffff50,transparent 32%),
+    repeating-linear-gradient(90deg,transparent 0 27px,#5c456414 28px,#fff2 29px,transparent 30px),
+    repeating-linear-gradient(0deg,#34283a08 0 3px,transparent 3px 9px),
+    linear-gradient(145deg,#e9dce9 0%,#d5c6d9 52%,#eee4e9 100%)!important;
+  box-shadow:inset 0 0 35px #392b4530,0 7px 16px #30233430!important;
+}
+#her-world .coraline-paper:after{
+  content:"";position:absolute;inset:10px;z-index:0;pointer-events:none;
+  border:1px dashed #78617e88;box-shadow:inset 0 0 0 5px #ffffff18;
+}
+#her-world .coral-file-heading{
+  display:flex!important;align-items:center;justify-content:space-between;gap:10px;
+  margin:12px 0 14px;padding:10px 12px;
+  color:#f5eaf4;background:linear-gradient(100deg,#3c3044,#69556d 55%,#3a2d40);
+  border:1px solid #a58ca9;box-shadow:0 5px 0 #9b849d,0 8px 13px #30233435;
+  font:700 10px/1.3 'Special Elite',serif;letter-spacing:.12em;
+}
+#her-world .coral-file-heading b{padding:5px 7px;border:1px solid #e6b8c5;color:#f3c4d0;transform:rotate(4deg)}
+#her-world .coral-wall-scene{
+  padding:12px!important;background:#302638!important;
+  border:1px solid #8f7895!important;box-shadow:0 8px 17px #251c2b55!important;
+}
+#her-world .coral-wall-scene>img{
+  border:5px solid #e7dce7!important;box-shadow:0 0 0 1px #9b849d,0 5px 12px #100d16a8!important;
+}
+#her-world .coral-door-prop{
+  box-shadow:inset 0 0 0 3px #8c7894, inset 0 0 0 7px #302437, 0 8px 14px #120d18a8!important;
+  background:linear-gradient(90deg,#241b2a,#57445e 18%,#33263a 20%,#4c3b52 80%,#211925)!important;
+  border:5px solid #1c1520!important;border-radius:58px 58px 2px 2px!important;
+}
+#her-world .coral-door-prop.opened{filter:brightness(1.35);transform:perspective(260px) rotateY(-18deg)}
+#her-world .coral-button-cluster i{
+  background:radial-gradient(circle at 32% 28%,#f5dfe8,#9a748e 48%,#3a2b40 78%)!important;
+  border:2px solid #59435f!important;box-shadow:inset 0 0 0 3px #d8c0d6,0 3px 5px #241b2b55!important;
+}
+#her-world .coral-stitch-line{border-color:#8d6f94!important}
+#her-world .coral-evidence{
+  background:linear-gradient(135deg,#e4d6e8,#cbbbd2)!important;
+  border:1px dashed #806a88!important;box-shadow:inset 0 0 18px #5c48601e,0 5px 10px #34253b20!important;
+}
+#her-world .coral-pocket,#her-world .coral-pocket .hidden-note{
+  background:#f2eaf1!important;border-color:#a994ae!important;color:#55435e!important;
+}
+
+/* EQUESTRIA — storybook sky, cloud layers, rainbow and jewel-like keepsakes. */
+#her-world .pony-paper{
+  background-image:
+    radial-gradient(ellipse at 50% 0%,#fff 0%,#fff0 42%),
+    radial-gradient(#b99bce24 .8px,transparent 1px),
+    linear-gradient(180deg,#e3f4ff 0%,#f8efff 47%,#fff0f5 100%)!important;
+  box-shadow:inset 0 0 28px #a98ac01c,0 7px 16px #69517c20!important;
+}
+#her-world .pony-paper:after{
+  content:"";position:absolute;left:0;right:0;top:0;height:13px;z-index:0;pointer-events:none;
+  background:linear-gradient(90deg,#f4a7c5,#f7d88b,#b9e7c9,#9ed9ee,#c9b4e9,#f4a7c5);
+  opacity:.85;
+}
+#her-world .pony-ribbon{
+  display:block!important;width:fit-content;max-width:100%;margin:9px auto 12px;padding:8px 18px;
+  background:linear-gradient(90deg,#e9c5ed,#fff0f8,#d8c9f4);
+  border:1px solid #c4a5d2;color:#76558d;
+  box-shadow:0 4px 0 #c9b1d5,0 7px 12px #9271a522;
+  clip-path:polygon(0 0,100% 0,94% 50%,100% 100%,0 100%,6% 50%);
+  font:700 9px/1.3 'Special Elite',serif;letter-spacing:.13em;text-align:center;
+}
+#her-world .pony-paper h3{text-shadow:1px 2px #fff,0 0 12px #fff!important}
+#her-world .pony-castle-photo{
+  padding:9px 9px 24px!important;background:#fffdfd!important;
+  border:1px solid #d7c4e3!important;box-shadow:2px 8px 16px #80648f30!important;
+  transform:rotate(-1deg);
+}
+#her-world .pony-castle-photo:after{
+  content:"";position:absolute;left:18%;right:18%;bottom:8px;height:4px;border-radius:50%;
+  background:linear-gradient(90deg,#f2a7c5,#f4d98d,#a9d9b8,#9bcde8,#c6a8df);
+}
+#her-world .pony-clouds,#her-world .pony-garland{
+  text-align:center;color:#9a83bf;text-shadow:0 2px #fff,0 0 8px #fff;
+  letter-spacing:.35em;font-size:clamp(17px,3vw,27px);padding:5px 0;
+}
+#her-world .pony-note{
+  width:fit-content;max-width:90%;margin:12px auto;padding:9px 15px;
+  background:#fff9ff;border:1px dashed #c5a4d4;color:#88679a;
+  box-shadow:2px 4px 9px #856b9520;transform:rotate(-2deg);
+}
+#her-world .pony-card-row{
+  display:flex!important;align-items:center!important;justify-content:center!important;
+  flex-wrap:wrap!important;gap:14px!important;margin:13px 0!important;
+}
+#her-world .pony-card-row figure{flex:1 1 180px;max-width:270px}
+#her-world .harmony-card{
+  flex:1 1 120px;max-width:180px;min-height:125px;display:flex!important;
+  flex-direction:column;align-items:center;justify-content:center;gap:6px;
+  background:linear-gradient(145deg,#fff,#f5e8ff)!important;border:2px solid #d6b9e6!important;
+  box-shadow:0 5px 0 #c5a6d8,0 8px 12px #82659a24!important;color:#79568e!important;
+}
+
+/* GRAVITY FALLS — aged field journal, stamped evidence and a real investigation board. */
+#her-world .gravity-paper{
+  background-image:
+    radial-gradient(#654a2c28 .8px,transparent 1px),
+    linear-gradient(90deg,#7b5a3420 0 1px,transparent 1px 100%),
+    linear-gradient(135deg,#f0e2c1,#d6c098 72%,#e9d9b8)!important;
+  box-shadow:inset 0 0 28px #6b4c2c20,0 7px 16px #49321d28!important;
+}
+#her-world .gravity-paper:after{
+  content:"";position:absolute;inset:12px;z-index:0;pointer-events:none;
+  border:1px solid #94764d55;outline:1px dashed #94764d35;outline-offset:4px;
+}
+#her-world .gravity-stamp{
+  padding:8px 9px!important;border:3px double #a34435!important;color:#a34435!important;
+  background:#f0dfc2b8;box-shadow:0 2px 4px #54351e30;transform:rotate(8deg)!important;
+}
+#her-world .gravity-photo{
+  padding:8px 8px 24px!important;background:#f8efd9!important;
+  border:1px solid #b9a078!important;box-shadow:2px 6px 12px #47341f3d!important;
+  transform:rotate(-1.5deg);
+}
+#her-world .gravity-photo img{border:1px solid #81694a!important;filter:sepia(.12) contrast(1.04)}
+#her-world .gravity-tape{
+  width:fit-content;max-width:90%;margin:-3px auto 12px;padding:5px 12px;
+  background:#c8b27eaa;color:#57452f;border:1px solid #a38b5d;
+  font:700 9px 'Special Elite',serif;letter-spacing:.12em;transform:rotate(2deg);
+}
+#her-world .cipher-paper{
+  display:block!important;width:fit-content;max-width:100%;margin:12px 0;padding:11px 16px;
+  background:#f5e9cf;border:1px dashed #9b7b4e;color:#744d36;
+  font:700 15px/1.55 'Special Elite',serif;letter-spacing:.14em;
+  box-shadow:3px 4px 8px #5b43251f;transform:rotate(-2deg);
+}
+#her-world .mystery-board{
+  min-height:170px!important;padding:18px!important;
+  background:repeating-linear-gradient(0deg,#b88c5a12 0 2px,transparent 2px 8px),linear-gradient(135deg,#6d4c3b,#49352f)!important;
+  border:7px solid #8e6847!important;box-shadow:inset 0 0 0 2px #c6a77c,0 7px 13px #30231c40!important;
+  color:#f3dfb8!important;
+}
+#her-world .mystery-board .mystery-photo{
+  background:#e9d9b6!important;border:4px solid #f4e9d3!important;
+  box-shadow:2px 4px 8px #1b141188!important;color:#49372e!important;
+}
+#her-world .mystery-board .red-string,#her-world .gravity-paper .junk-red-string{
+  background:#a62e2e!important;box-shadow:0 0 4px #e35b4c88!important;
+}
+#her-world .gravity-decoder{
+  padding:13px!important;background:#efe1c3!important;border:1px dashed #97744c!important;
+  box-shadow:inset 0 0 12px #71533418!important;
+}
+#her-world .gravity-decoder input{max-width:100%;background:#fff9e9!important;border:1px solid #a78a61!important}
+
+/* STRANGER THINGS — dark Hawkins file, warm bulbs, red signal from the other side. */
+#her-world .stranger-paper{
+  background-image:
+    radial-gradient(ellipse at 50% 0%,#6b354344,transparent 48%),
+    radial-gradient(#d28b9220 .8px,transparent 1px),
+    linear-gradient(145deg,#28232e,#191a24 62%,#34212b)!important;
+  box-shadow:inset 0 0 35px #07070d88,0 7px 18px #100d16aa!important;
+}
+#her-world .stranger-paper:after{
+  content:"";position:absolute;inset:10px;z-index:0;pointer-events:none;
+  border:1px solid #a14c4d77;box-shadow:inset 0 0 22px #9b32321a;
+}
+#her-world .stranger-topline{
+  padding:7px 9px!important;background:#17151e;color:#e6b9a9!important;
+  border-top:1px solid #a55a5b;border-bottom:1px solid #a55a5b;
+  font:9px/1.4 'Special Elite',serif!important;letter-spacing:.12em;text-align:center;
+}
+#her-world .alphabet-wall{
+  padding:8px!important;background:#16151d!important;border:1px solid #80565a!important;
+  box-shadow:0 0 0 4px #17151d,0 0 22px #d34c4c30!important;
+}
+#her-world .alphabet-wall>img{opacity:.78;filter:saturate(.72) contrast(1.12)}
+#her-world .alphabet-wall .wall-lights{
+  color:#f2e4c8!important;text-shadow:0 0 5px #ffd16a,0 0 12px #e99c42!important;
+  font-family:'Special Elite',serif!important;letter-spacing:.2em!important;line-height:1.8!important;
+}
+#her-world .byers-bulbs i{
+  background:#ffd879!important;box-shadow:0 0 6px #ffd879,0 0 14px #e7a849!important;
+}
+#her-world .stranger-filmstrip{
+  display:flex!important;flex-wrap:wrap;justify-content:space-between;gap:5px;
+  margin:14px 0;padding:8px 5px;background:#14131a;border-block:5px dotted #6e5353;
+  color:#e6c5bb;font:9px 'Special Elite',serif;letter-spacing:.12em;
+}
+#her-world .stranger-vines{
+  opacity:.85;filter:drop-shadow(0 0 4px #9d3434);
+}
+#her-world .stranger-evidence{
+  padding:14px!important;background:linear-gradient(135deg,#302631,#201c28)!important;
+  border:1px solid #8f4c55!important;box-shadow:inset 0 0 20px #b537371e,0 5px 12px #08070c66!important;
+}
+#her-world .cassette{
+  background:linear-gradient(145deg,#d9c4b4,#9e8580)!important;
+  border:5px solid #5a4246!important;box-shadow:0 5px 0 #17131a,0 9px 13px #0008!important;
+}
+#her-world .cassette-label{background:#f1dfc8!important;color:#4d3338!important}
+
+/* MINECRAFT — hard pixel edges, block terrain, inventory and crafting-table language. */
+#her-world .minecraft-paper{
+  background-image:
+    linear-gradient(90deg,#6b744a10 1px,transparent 1px),
+    linear-gradient(#6b744a10 1px,transparent 1px),
+    linear-gradient(145deg,#f0e8d0,#d8d1b8 70%,#e9dfc7)!important;
+  background-size:18px 18px,18px 18px,auto!important;
+  box-shadow:inset 0 0 24px #5a58301b,0 7px 16px #49452b25!important;
+}
+#her-world .minecraft-paper:after{
+  content:"";position:absolute;inset:9px;z-index:0;pointer-events:none;
+  border:4px solid #a7a080;box-shadow:inset 0 0 0 3px #e8dfc7;
+}
+#her-world .minecraft-land{
+  padding:0!important;border:7px solid #6c6b4c!important;
+  box-shadow:0 0 0 3px #c5b993,0 7px 14px #4d4b2d55!important;
+  image-rendering:pixelated;
+}
+#her-world .minecraft-land img{image-rendering:pixelated!important;filter:saturate(1.08) contrast(1.04)}
+#her-world .mc-coordinate{
+  display:block!important;position:static!important;padding:7px 9px!important;
+  background:#343a2c!important;color:#e5e6b8!important;
+  font:10px 'Special Elite',serif!important;letter-spacing:.12em;text-align:center;
+}
+#her-world .mc-map{
+  display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;
+  gap:4px!important;max-width:270px;margin:12px auto;padding:7px;
+  background:#66654a;border:4px solid #343d2d;box-shadow:4px 5px 0 #a69c72;
+}
+#her-world .mc-map span{
+  display:grid!important;place-items:center;min-height:43px;
+  background:#b8ad7d;border:3px solid #756e4d;box-shadow:inset 3px 3px #ffffff35,inset -3px -3px #403d2c35;
+  font-size:21px!important;
+}
+#her-world .inventory-frame{
+  background:#c5c0a5!important;border:5px solid #77785d!important;
+  box-shadow:inset 0 0 0 3px #e5dfc2,0 6px 0 #595d48,0 10px 15px #403d2d40!important;
+}
+#her-world .inventory-slots i{
+  background:#918d70!important;border:3px solid #5f604b!important;
+  box-shadow:inset 2px 2px #d5cba5!important;
+}
+#her-world .mc-treasure{filter:drop-shadow(3px 5px 0 #5c5037)!important}
+
+/* ATELIER — tactile linen, paper patterns, pinned fabric samples and working notes. */
+#her-world .atelier-paper{
+  background-image:
+    repeating-linear-gradient(0deg,#9e7c6410 0 1px,transparent 1px 5px),
+    repeating-linear-gradient(90deg,#9e7c640c 0 1px,transparent 1px 5px),
+    linear-gradient(135deg,#f5eadb,#e6d5c2 70%,#f4e9dc)!important;
+  box-shadow:inset 0 0 28px #76543a18,0 7px 16px #49332120!important;
+}
+#her-world .atelier-paper:after{
+  content:"";position:absolute;inset:11px;z-index:0;pointer-events:none;
+  border:1px dashed #9b8066;outline:5px solid #ffffff18;outline-offset:-8px;
+}
+#her-world .atelier-flatlay{
+  padding:10px!important;background:#f8f0e5!important;border:1px solid #c8b39b!important;
+  box-shadow:2px 7px 14px #5e46322e!important;transform:rotate(-1deg);
+}
+#her-world .atelier-flatlay>img{border:1px solid #d0bca5!important}
+#her-world .fabric-swatches{
+  display:flex!important;flex-wrap:wrap;gap:9px!important;justify-content:center;
+  margin:17px auto!important;padding:9px 7px!important;
+  background:#e7d6c4;border:1px dashed #a88d72;
+}
+#her-world .fabric-swatches i{
+  display:block!important;flex:0 0 42px!important;width:42px!important;height:42px!important;
+  border:1px solid #9b8068!important;box-shadow:2px 3px 5px #4d38252c!important;
+  transform:rotate(-4deg);
+}
+#her-world .fabric-swatches i:nth-child(even){transform:rotate(5deg)}
+#her-world .atelier-tools{
+  display:flex!important;flex-wrap:wrap!important;gap:7px!important;justify-content:center;
+  margin:13px 0!important;
+}
+#her-world .atelier-tools span{
+  padding:7px 9px!important;background:#f7efe4!important;border:1px solid #c6ae95!important;
+  box-shadow:2px 3px 5px #72573c22!important;color:#765c48!important;
+}
+#her-world .open-pattern{
+  display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:9px!important;
+  padding:10px!important;background:#ddcbb6;border:1px solid #b39a7e;
+}
+#her-world .pattern-page{
+  min-height:132px!important;padding:12px!important;background:#fffaf0!important;
+  border:1px dashed #ad987e!important;box-shadow:2px 3px 7px #6a51331f!important;
+}
+#her-world .pattern-page:before{
+  content:"";position:absolute;inset:6px;border:1px solid #d7c7ae;pointer-events:none;
+}
+#her-world .fabric-note{
+  background:#e9dccb!important;border:1px dashed #a88c6e!important;
+  box-shadow:2px 4px 8px #59412b24!important;
+}
+#her-world .atelier-pocket{
+  padding:13px!important;background:#eee0cf!important;border:1px solid #b89c7e!important;
+  box-shadow:inset 0 0 15px #8e6f4a1c!important;
+}
+
+/* Shared mobile safeguards: keep keepsakes in flow and prevent narrow screens from crushing them. */
+@media(max-width:760px){
+  #her-world .coral-file-heading{align-items:flex-start!important;flex-wrap:wrap!important}
+  #her-world .coral-wall-scene{padding:8px!important}
+  #her-world .coral-wall-scene>img{width:100%!important;height:auto!important}
+  #her-world .pony-card-row{gap:10px!important}
+  #her-world .pony-card-row figure{flex:1 1 100%!important;max-width:100%!important}
+  #her-world .harmony-card{max-width:100%!important;min-height:90px!important}
+  #her-world .gravity-photo,#her-world .minecraft-land,#her-world .atelier-flatlay{max-width:100%!important}
+  #her-world .stranger-filmstrip{font-size:8px!important}
+  #her-world .open-pattern{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  #her-world .fabric-swatches i{flex-basis:36px!important;width:36px!important;height:36px!important}
+}
+@media(max-width:390px){
+  #her-world .scrapbook-page h3{font-size:23px!important}
+  #her-world .coral-file-heading{font-size:8px!important}
+  #her-world .mc-map span{min-height:35px!important;font-size:18px!important}
+  #her-world .pattern-page{min-height:115px!important;padding:8px!important}
+}
