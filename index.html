@@ -3267,4 +3267,67 @@ body.world-mode #her-world{
 }
 </style>
 
+
+<style id="dossier-collage-final-repair">
+/* Desktop: layered scrapbook composition, not a grid of sticker cards. */
+@media (min-width:761px){
+ #her-world .dossier-collage{position:relative!important;display:block!important;height:1390px!important;min-height:1390px!important;padding:0!important;margin:0 8px!important}
+ #her-world .dossier-collage>.d-piece{position:absolute!important;grid-column:auto!important;grid-row:auto!important;margin:0!important}
+ #her-world .d-hero-photo{left:5%!important;top:22px!important;width:36%!important;z-index:2!important;padding:9px 9px 16px!important}
+ #her-world .d-info-sheet{left:47%!important;top:28px!important;width:34%!important;z-index:2!important}
+ #her-world .d-minecraft{left:1%!important;top:8px!important;width:14%!important;z-index:5!important;transform:rotate(-13deg)!important}
+ #her-world .d-coraline{left:34%!important;top:215px!important;width:14%!important;z-index:6!important;transform:rotate(8deg)!important}
+ #her-world .d-demogorgon{left:39%!important;top:365px!important;width:13%!important;z-index:5!important;transform:rotate(-9deg)!important}
+ #her-world .d-childhood{left:51%!important;top:285px!important;width:34%!important;z-index:3!important;transform:rotate(1deg)!important}
+ #her-world .d-hobby{left:3%!important;top:470px!important;width:35%!important;z-index:2!important}
+ #her-world .d-likes{left:43%!important;top:490px!important;width:39%!important;z-index:2!important}
+ #her-world .d-gravity{left:1%!important;top:730px!important;width:17%!important;z-index:4!important;transform:rotate(-8deg)!important}
+ #her-world .d-facts{left:23%!important;top:730px!important;width:36%!important;z-index:2!important}
+ #her-world .d-pony{left:68%!important;top:755px!important;width:17%!important;z-index:4!important;transform:rotate(9deg)!important}
+ #her-world .d-spongebob{left:81%!important;top:970px!important;width:16%!important;z-index:4!important;transform:rotate(-9deg)!important}
+ #her-world .d-secret{left:6%!important;top:1030px!important;width:36%!important;z-index:2!important}
+ #her-world .d-preferences{left:48%!important;top:1010px!important;width:38%!important;z-index:2!important}
+ #her-world .d-mini-photo:nth-of-type(14){left:2%!important;top:1260px!important;width:18%!important}
+ #her-world .d-mini-photo:nth-of-type(15){left:23%!important;top:1250px!important;width:18%!important}
+ #her-world .d-bottom-note{left:49%!important;top:1280px!important;width:40%!important}
+}
+/* A true instant-photo frame: no blank header panel above the image. */
+#her-world .d-hero-photo{padding:9px 9px 15px!important}
+#her-world .d-hero-photo .d-photo-window{display:block!important;width:100%!important;height:auto!important;min-height:0!important;aspect-ratio:4/5!important;padding:0!important;border:0!important;background:#f8eef0!important;overflow:hidden!important}
+#her-world .d-hero-photo .d-photo-window:before{display:none!important}
+#her-world .d-hero-photo .d-photo-window img{display:block!important;width:100%!important;height:100%!important;max-height:none!important;object-fit:cover!important}
+#her-world .d-hero-photo .d-photo-label{top:7px!important;left:-8px!important;z-index:3!important}
+/* Cut-out stickers: remove the matching white rectangular backing. */
+#her-world .d-sticker{display:block!important;padding:0!important;background:transparent!important;border:0!important;box-shadow:2px 5px 10px #49313a24!important;overflow:visible!important}
+#her-world .d-sticker img{display:block!important;width:100%!important;height:auto!important;max-height:160px!important;object-fit:contain!important;filter:drop-shadow(2px 4px 4px #49313a25)}
+#her-world .d-sticker span{display:inline-block!important;margin:3px 0 0!important;padding:2px 6px!important;background:#fff8eddf!important;color:#805565!important;font:14px 'Caveat',cursive!important;transform:rotate(-2deg)}
+#her-world .d-gravity img{max-height:145px!important}
+#her-world .d-pony img,#her-world .d-spongebob img{max-height:125px!important}
+/* Mobile: keep paper blocks in a readable flow; stickers become free-floating cut-outs in their own slots. */
+@media(max-width:760px){
+ #her-world .dossier-collage{position:relative!important;display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;grid-auto-flow:row!important;grid-auto-rows:max-content!important;gap:13px 10px!important;height:auto!important;min-height:0!important;padding:8px 2px 18px!important;margin:0!important}
+ #her-world .d-piece{min-width:0!important;max-width:100%!important}
+ #her-world .d-hero-photo{grid-column:1/-1!important;grid-row:auto!important;position:relative!important;width:min(76%,300px)!important;justify-self:center!important;z-index:2!important}
+ #her-world .d-hero-photo .d-photo-window{aspect-ratio:4/5!important;min-height:0!important;height:auto!important}
+ #her-world .d-info-sheet{grid-column:1/-1!important;grid-row:auto!important;position:relative!important;margin:0!important;width:auto!important}
+ #her-world .d-minecraft{grid-column:1!important;grid-row:auto!important;position:relative!important;width:76%!important;justify-self:center!important;transform:rotate(-11deg)!important;z-index:4!important}
+ #her-world .d-coraline{grid-column:2!important;grid-row:auto!important;position:relative!important;width:76%!important;justify-self:center!important;transform:rotate(8deg)!important;z-index:4!important}
+ #her-world .d-demogorgon{grid-column:1/-1!important;grid-row:auto!important;position:relative!important;width:38%!important;justify-self:end!important;transform:rotate(-7deg)!important}
+ #her-world .d-childhood,#her-world .d-hobby,#her-world .d-likes,#her-world .d-facts,#her-world .d-secret,#her-world .d-preferences{position:relative!important;grid-column:1/-1!important;grid-row:auto!important;width:auto!important;margin:0!important}
+ #her-world .d-gravity{grid-column:1!important;grid-row:auto!important;position:relative!important;width:78%!important;justify-self:center!important;transform:rotate(-7deg)!important}
+ #her-world .d-pony{grid-column:2!important;grid-row:auto!important;position:relative!important;width:78%!important;justify-self:center!important;transform:rotate(8deg)!important}
+ #her-world .d-spongebob{grid-column:2!important;grid-row:auto!important;position:relative!important;width:76%!important;justify-self:center!important;transform:rotate(-8deg)!important}
+ #her-world .d-mini-photo{grid-column:span 1!important;grid-row:auto!important;position:relative!important;width:100%!important}
+ #her-world .d-bottom-note{position:relative!important;grid-column:1/-1!important;grid-row:auto!important;left:auto!important;top:auto!important;width:auto!important;margin:0!important}
+ #her-world .d-sticker img{max-height:125px!important}
+ #her-world .d-sticker span{font-size:13px!important;line-height:1.1!important}
+ #her-world .d-art-pair img{height:125px!important}
+}
+@media(max-width:390px){
+ #her-world .d-hero-photo{width:min(82%,270px)!important}
+ #her-world .d-sticker img{max-height:105px!important}
+ #her-world .d-paper{padding:12px 10px 14px!important}
+}
+</style>
+
 </body></html>
