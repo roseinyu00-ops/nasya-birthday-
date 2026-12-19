@@ -2116,7 +2116,6 @@ function openDossierPhoto(title,copy,source){const m=document.getElementById('do
 <script>
 
 function showView(view, updateHistory=true){
- document.body.classList.toggle('world-mode',view==='her-world');
  document.body.classList.remove('world-stranger');
  const allowed=['home','note','photos','timeline','her-world','quiz','secret','letter'];
  if(!allowed.includes(view))view='home';
