@@ -3472,4 +3472,93 @@ body.world-mode #her-world{
 }
 </style>
 
+
+<style id="dossier-collage-spacing-artfix-2026-12-19">
+/* Fill the right-side gaps with loose cut-outs tucked into paper edges. */
+@media(min-width:761px){
+ #her-world .dossier-collage{height:1345px!important;min-height:1345px!important}
+ /* Bring the first three references right up to the identity photo/card. */
+ #her-world .d-minecraft{left:35%!important;top:72px!important;width:12%!important;z-index:9!important;transform:rotate(-12deg)!important}
+ #her-world .d-coraline{left:37%!important;top:215px!important;width:12%!important;z-index:10!important;transform:rotate(8deg)!important}
+ #her-world .d-demogorgon{left:36%!important;top:365px!important;width:12%!important;z-index:9!important;transform:rotate(-8deg)!important}
+ /* Journal overlaps the outer edge of the universe note; pony and SpongeBob
+    break up the right margin beside facts and preferences instead of forming a column. */
+ #her-world .d-gravity{left:82%!important;top:540px!important;width:15%!important;z-index:10!important;transform:rotate(-9deg)!important}
+ #her-world .d-pony{left:58%!important;top:875px!important;width:15%!important;z-index:10!important;transform:rotate(9deg)!important}
+ #her-world .d-spongebob{left:83%!important;top:1080px!important;width:14%!important;z-index:10!important;transform:rotate(-8deg)!important}
+ #her-world .d-likes{left:43%!important;width:43%!important}
+ #her-world .d-facts{left:19%!important;width:41%!important}
+ #her-world .d-preferences{left:43%!important;width:43%!important}
+}
+/* Actual sticker silhouettes: transparent artwork with only a small handwritten tag. */
+#her-world .d-sticker{
+ background:transparent!important;border:0!important;border-radius:0!important;
+ padding:0!important;box-shadow:none!important;overflow:visible!important;
+}
+#her-world .d-sticker img{
+ display:block!important;width:100%!important;height:auto!important;
+ object-fit:contain!important;object-position:center!important;
+ filter:drop-shadow(2px 5px 5px #49313a45)!important;
+}
+#her-world .d-sticker span{
+ max-width:100%!important;width:max-content!important;
+ padding:1px 5px 2px!important;margin:2px 0 0!important;
+ background:#fff8ed!important;box-shadow:1px 2px 4px #49313a20!important;
+ font:14px/1.05 'Caveat',cursive!important;
+}
+/* Keep both sketchbook images at their intrinsic proportions on every viewport. */
+#her-world .d-art-pair{
+ display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;
+ align-items:start!important;gap:10px!important;width:100%!important;
+}
+#her-world .d-art-pair figure{
+ display:block!important;min-width:0!important;width:100%!important;
+ height:auto!important;min-height:0!important;margin:0!important;
+ padding:5px 5px 8px!important;overflow:visible!important;
+}
+#her-world .d-art-pair figure img{
+ display:block!important;width:100%!important;height:auto!important;
+ min-height:0!important;max-height:none!important;aspect-ratio:auto!important;
+ object-fit:contain!important;object-position:center top!important;
+}
+#her-world .d-art-pair figure figcaption{
+ display:block!important;white-space:normal!important;
+ font-size:10px!important;line-height:1.2!important;
+}
+/* Phone layout stays in normal document flow: no sticker can cover readable copy
+   or extend beyond the viewport. The collage still feels layered via rotation. */
+@media(max-width:760px){
+ #her-world .dossier-collage{
+   overflow:visible!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;
+   column-gap:9px!important;row-gap:12px!important;
+ }
+ #her-world .d-sticker{
+   position:relative!important;left:auto!important;right:auto!important;top:auto!important;
+   justify-self:center!important;align-self:center!important;
+   width:min(76%,132px)!important;max-width:calc(100% - 8px)!important;
+   min-width:0!important;margin:2px auto!important;
+ }
+ #her-world .d-minecraft{grid-column:1!important}
+ #her-world .d-coraline{grid-column:2!important}
+ #her-world .d-demogorgon{grid-column:1/-1!important;width:min(38%,145px)!important;justify-self:end!important;margin-right:5%!important}
+ #her-world .d-gravity{grid-column:2!important;grid-row:auto!important}
+ #her-world .d-pony{grid-column:1!important;grid-row:auto!important}
+ #her-world .d-spongebob{grid-column:2!important;grid-row:auto!important}
+ #her-world .d-sticker img{width:100%!important;max-width:100%!important;height:auto!important;max-height:112px!important}
+ #her-world .d-sticker span{max-width:100%!important;white-space:normal!important;font-size:12px!important}
+ #her-world .d-art-pair{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:7px!important}
+ #her-world .d-art-pair figure{width:100%!important;min-width:0!important;padding:4px 4px 7px!important}
+ #her-world .d-art-pair figure img{
+   width:100%!important;height:auto!important;max-height:none!important;
+   aspect-ratio:auto!important;object-fit:contain!important;
+ }
+}
+@media(max-width:400px){
+ #her-world .d-sticker{width:min(78%,120px)!important;max-width:calc(100% - 10px)!important}
+ #her-world .d-sticker img{max-height:100px!important}
+ #her-world .d-art-pair{gap:6px!important}
+ #her-world .d-art-pair figure figcaption{font-size:9px!important}
+}
+</style>
+
 </body></html>
