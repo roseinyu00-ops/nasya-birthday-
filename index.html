@@ -55,7 +55,9 @@ nav a{font-size:11px;color:#a66e82;text-decoration:none;padding:8px 12px;border:
 :root{--pink:#e9aebf;--rose:#bd718c;--ink:#57434b;--paper:#fff9fa;--line:#f0dce2;--plum:#805565}
 body{background-color:#fff8fa;background-image:radial-gradient(ellipse at 10% 12%,#f8e9ef 0,transparent 30%),radial-gradient(ellipse at 92% 70%,#f9edf1 0,transparent 28%)}
 body:before{opacity:.17;background-image:radial-gradient(#c98da1 .65px,transparent .65px);background-size:13px 13px}
-.wrap{max-width:1020px}
+.wrap{max-width:1020px;isolation:isolate}
+.heart-hunt{z-index:0!important}
+.wrap>.top,.wrap>nav,.wrap>.hero,.wrap>.section,.wrap>.footer{position:relative;z-index:1}
 .top{padding:9px 13px;border-top:1px dashed #dfb9c6;border-bottom:1px dashed #dfb9c6;background:#fffafc}
 .top:before{content:"୨୧";color:#cf91a6;font-size:17px;margin-right:5px}
 nav a{border-style:dashed;background:#fffdfd;box-shadow:0 3px 8px #9f64700b}
@@ -1910,8 +1912,8 @@ body.world-minecraft:after{background-image:linear-gradient(180deg,#182c1b33,#18
   <div class="hint">можно нажать прямо на конверт</div>
  </div>
 </div>
-<div class="heart-hunt" id="heartHunt" aria-label="Собери секретные сердечки"></div>
 <main class="wrap" id="main">
+<div class="heart-hunt" id="heartHunt" aria-label="Собери секретные сердечки"></div>
 <header class="top"><span>альбом наших воспоминаний</span><span>21 декабря · ♡</span></header>
 <nav aria-label="Навигация"><a href="#home" data-view="home" class="nav-active">главная</a><a href="#note" data-view="note">про нас</a><a href="#photos" data-view="photos">фотографии</a><a href="#timeline" data-view="timeline">наша история</a><a href="#her-world" data-view="her-world">её дневник</a><a href="#quiz" data-view="quiz">тест</a><a href="#secret" data-view="secret">секретик</a><a href="#letter" data-view="letter">поздравление</a></nav>
 <section class="hero active-view" id="home"><div class="bow">୨୧</div><div class="eyebrow">сегодня всё для тебя</div><h1>С днём <em>рождения!</em><br>Насюша ♡</h1><p class="sub">Моему любимому человеку, с которым мы растём уже столько лет.</p><div class="pill">15+ лет дружбы <span class="spark">♡</span></div></section>
