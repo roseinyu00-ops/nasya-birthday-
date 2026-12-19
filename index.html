@@ -56,7 +56,9 @@ nav a{font-size:11px;color:#a66e82;text-decoration:none;padding:8px 12px;border:
 body{background-color:#fff8fa;background-image:radial-gradient(ellipse at 10% 12%,#f8e9ef 0,transparent 30%),radial-gradient(ellipse at 92% 70%,#f9edf1 0,transparent 28%)}
 body:before{opacity:.17;background-image:radial-gradient(#c98da1 .65px,transparent .65px);background-size:13px 13px}
 .wrap{max-width:1020px;isolation:isolate}
-.heart-hunt{z-index:0!important}
+.heart-hunt{z-index:auto!important;isolation:auto!important;pointer-events:none!important}
+.floating-heart{z-index:0!important;pointer-events:none!important}
+.floating-heart.target{z-index:2!important;pointer-events:auto!important}
 .wrap>.top,.wrap>nav,.wrap>.hero,.wrap>.section,.wrap>.footer{position:relative;z-index:1}
 .top{padding:9px 13px;border-top:1px dashed #dfb9c6;border-bottom:1px dashed #dfb9c6;background:#fffafc}
 .top:before{content:"୨୧";color:#cf91a6;font-size:17px;margin-right:5px}
