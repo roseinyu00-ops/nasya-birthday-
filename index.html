@@ -3428,25 +3428,27 @@ body.world-mode #her-world{
 
 
 <style id="main-site-contrast-restoration">
-/* Restore solid paper surfaces and readable contrast across the main site. */
-body{color:#49343d;background-color:#fff9fb}
-.top{background:#fffdfd!important;color:#986477!important;border-color:#d9a9b8!important}
-nav a{background:#fff!important;color:#875466!important;border-color:#d9b5c1!important;box-shadow:0 3px 0 #ead0d9!important}
-nav a.nav-active{background:#f5e2e9!important;color:#754456!important;border-color:#cb8fa4!important}
-.hero{background:#fffdfd!important;border-color:#dfbdc8!important}
+/* Solid paper, readable text, and no washed-out overlay on the main site. */
+body{color:#49343d!important;background:#fff9fb!important;background-image:none!important}
+body:before{opacity:.10!important}
+body.opened .wrap{opacity:1!important;visibility:visible!important;filter:none!important}
+.wrap{filter:none!important}
+.top{background:#fff!important;color:#805565!important;border-color:#d9a9b8!important}
+nav a{background:#fff!important;color:#805466!important;border-color:#d9b5c1!important;box-shadow:0 3px 0 #ead0d9!important}
+nav a.nav-active{background:#f2dce5!important;color:#704354!important;border-color:#c9829a!important}
+.hero{background:#fff!important;border:1px solid #dfbdc8!important}
 .hero h1{color:#684653!important}
 .hero h1 em{color:#b96785!important}
-.hero .sub,.section-head small{color:#916477!important}
+.hero .sub,.section-head small{color:#805565!important}
 .section h2{color:#704b5a!important}
-.intro,.letter,.quiz{background:#fff!important;border-color:#dcb9c5!important}
-.intro,.letter{color:#69515a!important}
-.intro p,.letter p{color:#69515a!important}
-.quiz-q{color:#704b5a!important}
-.quiz-progress{color:#956276!important}
-.quiz-answers button,.quiz-next,.secretbtn{background:#fff!important;color:#875466!important;border-color:#d7aab9!important}
-.quiz-answers button:hover,.quiz-next:hover,.secretbtn:hover{background:#f8e8ee!important}
-.footer{color:#a66f83!important;border-color:#dfbdc8!important}
-.pill{background:#fff!important;color:#956078!important;border-color:#d9adbb!important}
+.intro,.letter,.quiz,.photo{background:#fff!important;border-color:#d5aebb!important}
+.intro,.letter,.intro p,.letter p{color:#59434c!important}
+.quiz-q{color:#654653!important}
+.quiz-progress{color:#805565!important}
+.quiz-answers button,.quiz-next,.secretbtn{background:#fff!important;color:#754456!important;border-color:#c995a8!important}
+.quiz-answers button:hover,.quiz-next:hover,.secretbtn:hover{background:#f7e5ec!important}
+.footer{color:#916174!important;border-color:#d9b5c1!important}
+.pill{background:#fff!important;color:#805466!important;border-color:#d4a7b7!important}
 </style>
 
 </body></html>
