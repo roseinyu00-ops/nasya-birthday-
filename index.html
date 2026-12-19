@@ -3331,465 +3331,169 @@ body.world-mode #her-world{
 </style>
 
 
-<style id="dossier-collage-correction-2026-12-19">
-/* PHOTO 01: preserve the complete original photograph; let the frame follow its natural ratio. */
-#her-world .d-hero-photo{
-  width: min(35%, 360px)!important;
-  max-width:360px!important;
-  padding:9px 9px 15px!important;
-  transform:rotate(-1deg)!important;
-  overflow:visible!important;
-}
-#her-world .d-hero-photo .d-photo-window{
-  display:block!important;
+<style id="dossier-layout-final-audit">
+/* Единая раскладка досье. Все прежние конфликтующие переопределения удалены. */
+#her-world .dossier-wrap{overflow:visible!important}
+#her-world .dossier-collage{
+  position:relative!important;
+  display:grid!important;
+  grid-template-columns:repeat(2,minmax(0,1fr))!important;
+  grid-auto-flow:row!important;
+  grid-auto-rows:auto!important;
+  align-items:start!important;
+  gap:16px 14px!important;
   width:100%!important;
   height:auto!important;
   min-height:0!important;
-  aspect-ratio:auto!important;
-  padding:0!important;
-  margin:0!important;
+  padding:14px 12px 22px!important;
   overflow:visible!important;
-  border:0!important;
-  background:transparent!important;
-}
-#her-world .d-hero-photo .d-photo-window img{
-  display:block!important;
-  width:100%!important;
-  height:auto!important;
-  max-height:none!important;
-  aspect-ratio:auto!important;
-  object-fit:contain!important;
-  object-position:center top!important;
-}
-#her-world .d-hero-photo .d-photo-label{
-  top:-13px!important;
-  left:10px!important;
-  transform:rotate(-1deg)!important;
-  z-index:4!important;
-}
-#her-world .d-hero-photo .d-photo-caption{margin-top:9px!important}
-
-/* Dense desktop junk-journal placement: cut-outs overlap paper edges, not the writing. */
-@media(min-width:761px){
- #her-world .dossier-collage{
-   height:1320px!important;min-height:1320px!important;
- }
- #her-world .d-hero-photo{left:7%!important;top:42px!important;width:34%!important;z-index:3!important}
- #her-world .d-info-sheet{left:45%!important;top:24px!important;width:36%!important;z-index:2!important}
- #her-world .d-minecraft{left:1%!important;top:95px!important;width:13%!important;z-index:7!important;transform:rotate(-12deg)!important}
- #her-world .d-coraline{left:33%!important;top:245px!important;width:13%!important;z-index:8!important;transform:rotate(8deg)!important}
- #her-world .d-demogorgon{left:34%!important;top:395px!important;width:12%!important;z-index:7!important;transform:rotate(-8deg)!important}
- #her-world .d-childhood{left:49%!important;top:300px!important;width:36%!important;z-index:3!important;transform:rotate(1deg)!important}
- #her-world .d-hobby{left:3%!important;top:500px!important;width:36%!important;z-index:2!important}
- #her-world .d-likes{left:44%!important;top:515px!important;width:40%!important;z-index:2!important}
- #her-world .d-gravity{left:1%!important;top:735px!important;width:16%!important;z-index:8!important;transform:rotate(-8deg)!important}
- #her-world .d-facts{left:20%!important;top:760px!important;width:38%!important;z-index:3!important}
- #her-world .d-pony{left:72%!important;top:790px!important;width:16%!important;z-index:8!important;transform:rotate(9deg)!important}
- #her-world .d-spongebob{left:82%!important;top:990px!important;width:15%!important;z-index:8!important;transform:rotate(-8deg)!important}
- #her-world .d-secret{left:4%!important;top:1040px!important;width:36%!important;z-index:3!important}
- #her-world .d-preferences{left:46%!important;top:1020px!important;width:40%!important;z-index:3!important}
- #her-world .d-mini-photo:nth-of-type(14){left:2%!important;top:1260px!important;width:18%!important}
- #her-world .d-mini-photo:nth-of-type(15){left:22%!important;top:1250px!important;width:18%!important}
- #her-world .d-bottom-note{left:48%!important;top:1270px!important;width:41%!important}
-}
-/* Stickers are transparent cut-outs, not white rectangular product cards. */
-#her-world .d-sticker{
- display:block!important;
- padding:0!important;
- margin:0!important;
- background:transparent!important;
- border:0!important;
- border-radius:0!important;
- box-shadow:none!important;
- overflow:visible!important;
-}
-#her-world .d-sticker img{
- display:block!important;
- width:100%!important;
- height:auto!important;
- max-height:155px!important;
- object-fit:contain!important;
- filter:drop-shadow(2px 5px 5px #49313a42)!important;
-}
-#her-world .d-sticker span{
- display:table!important;
- position:relative!important;
- margin:3px 0 0!important;
- padding:2px 6px!important;
- background:#fff8ed!important;
- box-shadow:1px 2px 4px #49313a20!important;
- color:#805565!important;
- font:14px/1.05 'Caveat',cursive!important;
- white-space:normal!important;
-}
-#her-world .d-minecraft span{transform:rotate(-3deg)!important}
-#her-world .d-coraline span{transform:rotate(3deg)!important}
-#her-world .d-demogorgon span{transform:rotate(-2deg)!important}
-#her-world .d-gravity span{transform:rotate(2deg)!important}
-#her-world .d-pony span{transform:rotate(-3deg)!important}
-#her-world .d-spongebob span{transform:rotate(3deg)!important}
-#her-world .d-gravity img{max-height:145px!important}
-#her-world .d-pony img,#her-world .d-spongebob img{max-height:130px!important}
-
-/* Phones: full portrait stays visible; sticker cut-outs sit close to the paper pieces. */
-@media(max-width:760px){
- #her-world .d-hero-photo{
-   width:min(86%,340px)!important;
-   max-width:340px!important;
-   justify-self:center!important;
-   transform:rotate(-.5deg)!important;
- }
- #her-world .d-hero-photo .d-photo-window{
-   width:100%!important;height:auto!important;aspect-ratio:auto!important;
-   overflow:visible!important;
- }
- #her-world .d-hero-photo .d-photo-window img{
-   width:100%!important;height:auto!important;max-height:none!important;
-   object-fit:contain!important;object-position:center top!important;
- }
- #her-world .d-sticker{
-   align-self:center!important;
-   width:76%!important;
-   padding:0!important;
-   background:transparent!important;
-   border:0!important;
-   box-shadow:none!important;
- }
- #her-world .d-minecraft{transform:rotate(-10deg)!important}
- #her-world .d-coraline{transform:rotate(8deg)!important}
- #her-world .d-demogorgon{transform:rotate(-7deg)!important}
- #her-world .d-gravity{transform:rotate(-8deg)!important}
- #her-world .d-pony{transform:rotate(9deg)!important}
- #her-world .d-spongebob{transform:rotate(-8deg)!important}
- #her-world .d-sticker img{max-height:120px!important;filter:drop-shadow(2px 4px 4px #49313a42)!important}
- #her-world .d-sticker span{font-size:13px!important}
-}
-@media(max-width:400px){
- #her-world .d-hero-photo{width:min(90%,330px)!important}
- #her-world .d-hero-photo .d-photo-window img{max-height:none!important}
- #her-world .d-sticker{width:82%!important}
- #her-world .d-sticker img{max-height:108px!important}
-}
-</style>
-
-
-<style id="dossier-collage-spacing-artfix-2026-12-19">
-/* Fill the right-side gaps with loose cut-outs tucked into paper edges. */
-@media(min-width:761px){
- #her-world .dossier-collage{height:1345px!important;min-height:1345px!important}
- /* Bring the first three references right up to the identity photo/card. */
- #her-world .d-minecraft{left:35%!important;top:72px!important;width:12%!important;z-index:9!important;transform:rotate(-12deg)!important}
- #her-world .d-coraline{left:37%!important;top:215px!important;width:12%!important;z-index:10!important;transform:rotate(8deg)!important}
- #her-world .d-demogorgon{left:36%!important;top:365px!important;width:12%!important;z-index:9!important;transform:rotate(-8deg)!important}
- /* Journal overlaps the outer edge of the universe note; pony and SpongeBob
-    break up the right margin beside facts and preferences instead of forming a column. */
- #her-world .d-gravity{left:82%!important;top:540px!important;width:15%!important;z-index:10!important;transform:rotate(-9deg)!important}
- #her-world .d-pony{left:58%!important;top:875px!important;width:15%!important;z-index:10!important;transform:rotate(9deg)!important}
- #her-world .d-spongebob{left:83%!important;top:1080px!important;width:14%!important;z-index:10!important;transform:rotate(-8deg)!important}
- #her-world .d-likes{left:43%!important;width:43%!important}
- #her-world .d-facts{left:19%!important;width:41%!important}
- #her-world .d-preferences{left:43%!important;width:43%!important}
-}
-/* Actual sticker silhouettes: transparent artwork with only a small handwritten tag. */
-#her-world .d-sticker{
- background:transparent!important;border:0!important;border-radius:0!important;
- padding:0!important;box-shadow:none!important;overflow:visible!important;
-}
-#her-world .d-sticker img{
- display:block!important;width:100%!important;height:auto!important;
- object-fit:contain!important;object-position:center!important;
- filter:drop-shadow(2px 5px 5px #49313a45)!important;
-}
-#her-world .d-sticker span{
- max-width:100%!important;width:max-content!important;
- padding:1px 5px 2px!important;margin:2px 0 0!important;
- background:#fff8ed!important;box-shadow:1px 2px 4px #49313a20!important;
- font:14px/1.05 'Caveat',cursive!important;
-}
-/* Keep both sketchbook images at their intrinsic proportions on every viewport. */
-#her-world .d-art-pair{
- display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;
- align-items:start!important;gap:10px!important;width:100%!important;
-}
-#her-world .d-art-pair figure{
- display:block!important;min-width:0!important;width:100%!important;
- height:auto!important;min-height:0!important;margin:0!important;
- padding:5px 5px 8px!important;overflow:visible!important;
-}
-#her-world .d-art-pair figure img{
- display:block!important;width:100%!important;height:auto!important;
- min-height:0!important;max-height:none!important;aspect-ratio:auto!important;
- object-fit:contain!important;object-position:center top!important;
-}
-#her-world .d-art-pair figure figcaption{
- display:block!important;white-space:normal!important;
- font-size:10px!important;line-height:1.2!important;
-}
-/* Phone layout stays in normal document flow: no sticker can cover readable copy
-   or extend beyond the viewport. The collage still feels layered via rotation. */
-@media(max-width:760px){
- #her-world .dossier-collage{
-   overflow:visible!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;
-   column-gap:9px!important;row-gap:12px!important;
- }
- #her-world .d-sticker{
-   position:relative!important;left:auto!important;right:auto!important;top:auto!important;
-   justify-self:center!important;align-self:center!important;
-   width:min(76%,132px)!important;max-width:calc(100% - 8px)!important;
-   min-width:0!important;margin:2px auto!important;
- }
- #her-world .d-minecraft{grid-column:1!important}
- #her-world .d-coraline{grid-column:2!important}
- #her-world .d-demogorgon{grid-column:1/-1!important;width:min(38%,145px)!important;justify-self:end!important;margin-right:5%!important}
- #her-world .d-gravity{grid-column:2!important;grid-row:auto!important}
- #her-world .d-pony{grid-column:1!important;grid-row:auto!important}
- #her-world .d-spongebob{grid-column:2!important;grid-row:auto!important}
- #her-world .d-sticker img{width:100%!important;max-width:100%!important;height:auto!important;max-height:112px!important}
- #her-world .d-sticker span{max-width:100%!important;white-space:normal!important;font-size:12px!important}
- #her-world .d-art-pair{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:7px!important}
- #her-world .d-art-pair figure{width:100%!important;min-width:0!important;padding:4px 4px 7px!important}
- #her-world .d-art-pair figure img{
-   width:100%!important;height:auto!important;max-height:none!important;
-   aspect-ratio:auto!important;object-fit:contain!important;
- }
-}
-@media(max-width:400px){
- #her-world .d-sticker{width:min(78%,120px)!important;max-width:calc(100% - 10px)!important}
- #her-world .d-sticker img{max-height:100px!important}
- #her-world .d-art-pair{gap:6px!important}
- #her-world .d-art-pair figure figcaption{font-size:9px!important}
-}
-</style>
-
-
-<style id="dossier-true-overlap-collage-2026-12-19">
-/* Одна общая сцена: бумажные блоки формируют высоту, шесть вырезок лежат поверх неё. */
-#her-world .dossier-collage{
-  position:relative!important;display:grid!important;
-  grid-template-columns:repeat(12,minmax(0,1fr))!important;
-  grid-auto-rows:minmax(20px,auto)!important;gap:9px 10px!important;
-  min-height:0!important;height:auto!important;padding:8px 5px 18px!important;
-  overflow:visible!important;
-}
-#her-world .d-hero-photo{grid-column:1/6!important;grid-row:1/9!important}
-#her-world .d-info-sheet{grid-column:7/13!important;grid-row:1/8!important}
-#her-world .d-childhood{grid-column:1/6!important;grid-row:9/14!important}
-#her-world .d-hobby{grid-column:1/6!important;grid-row:14/25!important}
-#her-world .d-likes{grid-column:7/13!important;grid-row:9/17!important}
-#her-world .d-facts{grid-column:7/13!important;grid-row:17/25!important}
-#her-world .d-secret{grid-column:1/6!important;grid-row:25/32!important}
-#her-world .d-preferences{grid-column:7/13!important;grid-row:25/34!important}
-#her-world .d-mini-photo:nth-of-type(1){grid-column:1/7!important;grid-row:34/40!important}
-#her-world .d-mini-photo:nth-of-type(2){grid-column:7/13!important;grid-row:34/40!important}
-#her-world .d-bottom-note{grid-column:1/13!important;grid-row:40/42!important}
-
-/* Шесть независимых absolute-вырезок. Координаты намеренно заходят на соседние листы. */
-#her-world .dossier-collage>.d-minecraft,
-#her-world .dossier-collage>.d-coraline,
-#her-world .dossier-collage>.d-demogorgon,
-#her-world .dossier-collage>.d-gravity,
-#her-world .dossier-collage>.d-pony,
-#her-world .dossier-collage>.d-spongebob{
-  position:absolute!important;display:flex!important;min-width:0!important;
-  padding:4px!important;background:transparent!important;border:0!important;
-  box-shadow:none!important;z-index:12!important;pointer-events:auto;
-}
-#her-world .dossier-collage>.d-minecraft{top:7%;left:37%;right:auto;bottom:auto;width:13%;transform:rotate(-8deg)!important;z-index:14!important}
-#her-world .dossier-collage>.d-coraline{top:22%;right:1%;left:auto;bottom:auto;width:13%;transform:rotate(5deg)!important;z-index:15!important}
-#her-world .dossier-collage>.d-demogorgon{top:42%;left:37%;right:auto;bottom:auto;width:13%;transform:rotate(-4deg)!important;z-index:16!important}
-#her-world .dossier-collage>.d-gravity{top:39%;right:0;left:auto;bottom:auto;width:15%;transform:rotate(7deg)!important;z-index:17!important}
-#her-world .dossier-collage>.d-pony{top:66%;left:37%;right:auto;bottom:auto;width:13%;transform:rotate(-8deg)!important;z-index:18!important}
-#her-world .dossier-collage>.d-spongebob{top:70%;right:0;left:auto;bottom:auto;width:13%;transform:rotate(5deg)!important;z-index:19!important}
-#her-world .dossier-collage>.d-sticker img{height:auto!important;max-height:145px!important;width:100%!important;object-fit:contain!important}
-#her-world .dossier-collage>.d-sticker span{font-size:clamp(11px,1.35vw,16px)!important;line-height:1.05!important;text-shadow:0 1px 0 #fff}
-#her-world .dossier-collage>.d-sticker:hover{z-index:30!important}
-@media(max-width:760px){
- #her-world .dossier-collage{
-  grid-template-columns:repeat(6,minmax(0,1fr))!important;
-  grid-auto-rows:minmax(19px,auto)!important;gap:8px 7px!important;
-  padding:5px 2px 14px!important;
- }
- #her-world .d-hero-photo{grid-column:1/6!important;grid-row:1/9!important}
- #her-world .d-info-sheet{grid-column:2/7!important;grid-row:9/16!important;margin:0!important}
- #her-world .d-childhood{grid-column:1/6!important;grid-row:16/21!important}
- #her-world .d-hobby{grid-column:1/6!important;grid-row:21/33!important}
- #her-world .d-likes{grid-column:2/7!important;grid-row:33/41!important;margin:0!important}
- #her-world .d-facts{grid-column:1/6!important;grid-row:41/49!important}
- #her-world .d-secret{grid-column:1/6!important;grid-row:49/56!important}
- #her-world .d-preferences{grid-column:2/7!important;grid-row:56/66!important;margin:0!important}
- #her-world .d-mini-photo:nth-of-type(1){grid-column:1/4!important;grid-row:66/72!important}
- #her-world .d-mini-photo:nth-of-type(2){grid-column:4/7!important;grid-row:66/72!important}
- #her-world .d-bottom-note{grid-column:1/7!important;grid-row:72/75!important}
- #her-world .dossier-collage>.d-minecraft{top:6%;left:69%;right:auto;bottom:auto;width:23%;transform:rotate(-8deg)!important}
- #her-world .dossier-collage>.d-coraline{top:18%;right:0;left:auto;bottom:auto;width:22%;transform:rotate(5deg)!important}
- #her-world .dossier-collage>.d-demogorgon{top:34%;left:0;right:auto;bottom:auto;width:22%;transform:rotate(-4deg)!important}
- #her-world .dossier-collage>.d-gravity{top:48%;right:0;left:auto;bottom:auto;width:23%;transform:rotate(7deg)!important}
- #her-world .dossier-collage>.d-pony{top:67%;left:0;right:auto;bottom:auto;width:22%;transform:rotate(-8deg)!important}
- #her-world .dossier-collage>.d-spongebob{top:79%;right:0;left:auto;bottom:auto;width:22%;transform:rotate(5deg)!important}
- #her-world .dossier-collage>.d-sticker{padding:2px!important}
- #her-world .dossier-collage>.d-sticker img{max-height:88px!important}
- #her-world .dossier-collage>.d-sticker span{font-size:11px!important}
-}
-@media(max-width:390px){
- #her-world .dossier-collage>.d-minecraft,
- #her-world .dossier-collage>.d-coraline,
- #her-world .dossier-collage>.d-demogorgon,
- #her-world .dossier-collage>.d-gravity,
- #her-world .dossier-collage>.d-pony,
- #her-world .dossier-collage>.d-spongebob{width:20%!important}
- #her-world .dossier-collage>.d-sticker img{max-height:74px!important}
- #her-world .dossier-collage>.d-sticker span{font-size:10px!important}
-}
-</style>
-
-
-<style id="dossier-collage-mini-photo-placement-fix">
-#her-world .dossier-collage>.d-mini-photo:not(:last-of-type){grid-column:1/7!important;grid-row:34/40!important}
-#her-world .dossier-collage>.d-mini-photo:last-of-type{grid-column:7/13!important;grid-row:34/40!important}
-@media(max-width:760px){
- #her-world .dossier-collage>.d-mini-photo:not(:last-of-type){grid-column:1/4!important;grid-row:56/62!important}
- #her-world .dossier-collage>.d-mini-photo:last-of-type{grid-column:4/7!important;grid-row:56/62!important}
- #her-world .d-bottom-note{grid-row:62/64!important}
-}
-</style>
-
-
-<style id="dossier-layout-clean-rebuild-2026-12-19">
-/* Clean, readable dossier: one central portrait, decorative cut-outs, then orderly paper sections. */
-#her-world .dossier-wrap{overflow:visible!important}
-#her-world .dossier-collage{
- position:relative!important;display:grid!important;
- grid-template-columns:repeat(2,minmax(0,1fr))!important;
- grid-auto-flow:row!important;grid-auto-rows:auto!important;
- align-items:start!important;gap:20px 18px!important;
- height:auto!important;min-height:0!important;
- padding:12px 14px 24px!important;overflow:visible!important;
+  box-sizing:border-box!important;
 }
 #her-world .dossier-collage>.d-hero-photo{
- position:relative!important;grid-column:1/-1!important;grid-row:auto!important;
- justify-self:center!important;width:min(54%,540px)!important;max-width:540px!important;
- margin:12px auto 18px!important;z-index:2!important;
- padding:10px 10px 17px!important;background:#fff!important;
- border:1px solid #e6d8d1!important;box-shadow:4px 9px 18px #563a4326!important;
- transform:rotate(-1.2deg)!important;
+  position:relative!important;
+  grid-column:1/-1!important;
+  grid-row:auto!important;
+  justify-self:center!important;
+  width:min(56%,540px)!important;
+  max-width:540px!important;
+  min-width:0!important;
+  margin:12px auto 18px!important;
+  padding:9px 9px 15px!important;
+  box-sizing:border-box!important;
+  background:#fff!important;
+  border:1px solid #e6d8d1!important;
+  box-shadow:4px 9px 18px #563a4326!important;
+  transform:rotate(-1deg)!important;
+  z-index:2!important;
 }
 #her-world .d-hero-photo .d-photo-window{
- display:block!important;width:100%!important;height:auto!important;min-height:0!important;
- aspect-ratio:auto!important;overflow:visible!important;background:transparent!important;
- border:0!important;padding:0!important;
+  display:block!important;width:100%!important;height:auto!important;
+  min-height:0!important;aspect-ratio:auto!important;
+  overflow:visible!important;padding:0!important;border:0!important;
+  background:transparent!important;
 }
 #her-world .d-hero-photo .d-photo-window:before{display:none!important}
 #her-world .d-hero-photo .d-photo-window img{
- display:block!important;width:100%!important;height:auto!important;max-height:none!important;
- aspect-ratio:auto!important;object-fit:contain!important;object-position:center top!important;
+  display:block!important;width:100%!important;height:auto!important;
+  max-height:none!important;aspect-ratio:auto!important;
+  object-fit:contain!important;object-position:center top!important;
 }
-#her-world .d-hero-photo .d-photo-caption{padding-top:9px!important}
+#her-world .d-hero-photo .d-photo-caption{padding-top:8px!important}
 #her-world .dossier-collage>.d-info-sheet{
- position:relative!important;grid-column:1/-1!important;grid-row:auto!important;
- width:min(76%,760px)!important;justify-self:center!important;margin:0 auto 8px!important;
- transform:rotate(.5deg)!important;z-index:2!important;
+  position:relative!important;grid-column:1/-1!important;grid-row:auto!important;
+  justify-self:center!important;width:min(78%,760px)!important;
+  min-width:0!important;margin:0 auto 8px!important;
+  transform:rotate(.4deg)!important;z-index:2!important;
 }
-/* Reference images are transparent cut-outs, never cards. All six sit around the portrait. */
+/* Вырезки — именно абсолютные прозрачные картинки, без белых карточек и подписей. */
 #her-world .dossier-collage>.d-sticker{
- position:absolute!important;display:block!important;flex:none!important;
- width:clamp(76px,11%,132px)!important;max-width:132px!important;min-width:0!important;
- height:auto!important;margin:0!important;padding:0!important;
- background:transparent!important;border:0!important;border-radius:0!important;
- box-shadow:none!important;overflow:visible!important;text-align:center!important;
+  position:absolute!important;display:block!important;flex:none!important;
+  width:clamp(82px,12%,138px)!important;max-width:138px!important;
+  min-width:0!important;height:auto!important;margin:0!important;padding:0!important;
+  background:transparent!important;border:0!important;border-radius:0!important;
+  box-shadow:none!important;overflow:visible!important;text-align:center!important;
+  z-index:10!important;pointer-events:none!important;
 }
 #her-world .dossier-collage>.d-sticker img{
- display:block!important;width:100%!important;height:auto!important;max-height:none!important;
- object-fit:contain!important;object-position:center!important;
- filter:drop-shadow(2px 5px 5px #49313a35)!important;
- mix-blend-mode:multiply!important;
+  display:block!important;width:100%!important;height:auto!important;
+  max-height:none!important;object-fit:contain!important;
+  object-position:center!important;
+  filter:drop-shadow(2px 5px 5px #49313a35)!important;
+  mix-blend-mode:multiply!important;
 }
 #her-world .dossier-collage>.d-sticker span{display:none!important}
-#her-world .dossier-collage>.d-minecraft{top:3.5%!important;left:4%!important;right:auto!important;bottom:auto!important;transform:rotate(-8deg)!important;z-index:8!important}
-#her-world .dossier-collage>.d-pony{top:2%!important;right:4%!important;left:auto!important;bottom:auto!important;transform:rotate(7deg)!important;z-index:9!important}
-#her-world .dossier-collage>.d-coraline{top:24%!important;right:1%!important;left:auto!important;bottom:auto!important;transform:rotate(5deg)!important;z-index:10!important}
-#her-world .dossier-collage>.d-gravity{top:29%!important;left:1%!important;right:auto!important;bottom:auto!important;transform:rotate(-7deg)!important;z-index:9!important}
-#her-world .dossier-collage>.d-demogorgon{top:43%!important;left:4%!important;right:auto!important;bottom:auto!important;width:clamp(66px,9%,108px)!important;transform:rotate(-4deg)!important;z-index:8!important;background:transparent!important}
-#her-world .dossier-collage>.d-spongebob{top:43%!important;right:3%!important;left:auto!important;bottom:auto!important;transform:rotate(6deg)!important;z-index:8!important}
+#her-world .dossier-collage>.d-minecraft{top:34px!important;left:3%!important;right:auto!important;transform:rotate(-8deg)!important;z-index:12!important}
+#her-world .dossier-collage>.d-pony{top:28px!important;right:3%!important;left:auto!important;transform:rotate(7deg)!important;z-index:13!important}
+#her-world .dossier-collage>.d-coraline{top:178px!important;right:0!important;left:auto!important;transform:rotate(5deg)!important;z-index:14!important}
+#her-world .dossier-collage>.d-gravity{top:230px!important;left:0!important;right:auto!important;transform:rotate(-7deg)!important;z-index:13!important}
+#her-world .dossier-collage>.d-demogorgon{top:350px!important;left:4%!important;right:auto!important;width:clamp(68px,9%,108px)!important;transform:rotate(-4deg)!important;z-index:12!important}
+#her-world .dossier-collage>.d-spongebob{top:350px!important;right:3%!important;left:auto!important;transform:rotate(6deg)!important;z-index:12!important}
+/* Текстовые листы идут в потоке: ни одна картинка не участвует в их раскладке. */
 #her-world .dossier-collage>.d-childhood,
 #her-world .dossier-collage>.d-hobby,
 #her-world .dossier-collage>.d-likes,
 #her-world .dossier-collage>.d-facts,
 #her-world .dossier-collage>.d-secret,
 #her-world .dossier-collage>.d-preferences{
- position:relative!important;grid-row:auto!important;align-self:start!important;
- width:auto!important;max-width:none!important;min-width:0!important;
- margin:0!important;transform:none!important;z-index:1!important;
+  position:relative!important;grid-row:auto!important;
+  align-self:start!important;width:auto!important;max-width:none!important;
+  min-width:0!important;margin:0!important;transform:none!important;z-index:1!important;
+  box-sizing:border-box!important;
 }
-#her-world .dossier-collage>.d-childhood{grid-column:1/-1!important}
-#her-world .dossier-collage>.d-hobby{grid-column:1/-1!important}
-#her-world .dossier-collage>.d-likes{grid-column:1/-1!important}
+#her-world .dossier-collage>.d-childhood,
+#her-world .dossier-collage>.d-hobby,
+#her-world .dossier-collage>.d-likes,
+#her-world .dossier-collage>.d-preferences{grid-column:1/-1!important}
 #her-world .dossier-collage>.d-facts{grid-column:1!important}
 #her-world .dossier-collage>.d-secret{grid-column:2!important}
-#her-world .dossier-collage>.d-preferences{grid-column:1/-1!important}
 #her-world .dossier-collage>.d-mini-photo{
- position:relative!important;grid-row:auto!important;grid-column:span 1!important;
- width:auto!important;max-width:none!important;min-width:0!important;
- margin:0!important;align-self:start!important;transform:none!important;z-index:1!important;
+  position:relative!important;grid-row:auto!important;grid-column:span 1!important;
+  width:auto!important;max-width:none!important;min-width:0!important;
+  margin:0!important;align-self:start!important;transform:none!important;z-index:1!important;
 }
 #her-world .dossier-collage>.d-mini-photo .d-photo-window{
- display:block!important;width:100%!important;height:auto!important;min-height:0!important;
- aspect-ratio:auto!important;overflow:hidden!important;
+  display:block!important;width:100%!important;height:auto!important;
+  min-height:0!important;aspect-ratio:auto!important;overflow:hidden!important;
 }
 #her-world .dossier-collage>.d-mini-photo .d-photo-window img{
- display:block!important;width:100%!important;height:auto!important;max-height:none!important;
- aspect-ratio:auto!important;object-fit:contain!important;
+  display:block!important;width:100%!important;height:auto!important;
+  max-height:none!important;aspect-ratio:auto!important;object-fit:contain!important;
 }
 #her-world .dossier-collage>.d-bottom-note{
- position:relative!important;grid-column:1/-1!important;grid-row:auto!important;
- justify-self:stretch!important;width:auto!important;max-width:none!important;
- margin:0!important;transform:rotate(-.5deg)!important;z-index:1!important;
+  position:relative!important;grid-column:1/-1!important;grid-row:auto!important;
+  justify-self:stretch!important;width:auto!important;max-width:none!important;
+  margin:0!important;transform:rotate(-.5deg)!important;z-index:1!important;
 }
-#her-world .d-art-pair{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important;align-items:start!important}
-#her-world .d-art-pair figure{width:100%!important;min-width:0!important;height:auto!important;min-height:0!important;margin:0!important;overflow:visible!important}
-#her-world .d-art-pair figure img{display:block!important;width:100%!important;height:auto!important;max-height:none!important;aspect-ratio:auto!important;object-fit:contain!important;object-position:center top!important}
+#her-world .d-art-pair{
+  display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;
+  gap:10px!important;align-items:start!important;
+}
+#her-world .d-art-pair figure{
+  display:block!important;width:100%!important;min-width:0!important;
+  height:auto!important;min-height:0!important;margin:0!important;
+  padding:5px 5px 8px!important;overflow:visible!important;
+}
+#her-world .d-art-pair figure img{
+  display:block!important;width:100%!important;height:auto!important;
+  max-height:none!important;aspect-ratio:auto!important;
+  object-fit:contain!important;object-position:center top!important;
+}
+#her-world .d-art-pair figure figcaption{
+  display:block!important;white-space:normal!important;
+  font-size:10px!important;line-height:1.25!important;
+}
 @media(max-width:760px){
- #her-world .dossier-collage{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:14px 10px!important;padding:8px 5px 18px!important}
- #her-world .dossier-collage>.d-hero-photo{width:min(70%,390px)!important;margin:20px auto 16px!important}
- #her-world .dossier-collage>.d-info-sheet{width:88%!important;margin:0 auto 8px!important}
- #her-world .dossier-collage>.d-sticker{width:clamp(54px,17%,96px)!important;max-width:96px!important}
- #her-world .dossier-collage>.d-minecraft{top:2.5%!important;left:1%!important}
- #her-world .dossier-collage>.d-pony{top:2%!important;right:1%!important}
- #her-world .dossier-collage>.d-coraline{top:19%!important;right:0!important}
- #her-world .dossier-collage>.d-gravity{top:25%!important;left:0!important}
- #her-world .dossier-collage>.d-demogorgon{top:36%!important;left:1%!important;width:clamp(48px,14%,78px)!important}
- #her-world .dossier-collage>.d-spongebob{top:36%!important;right:1%!important}
- #her-world .dossier-collage>.d-facts{grid-column:1/-1!important}
- #her-world .dossier-collage>.d-secret{grid-column:1/-1!important}
- #her-world .dossier-collage>.d-preferences{grid-column:1/-1!important}
- #her-world .dossier-collage>.d-mini-photo{grid-column:span 1!important}
- #her-world .d-art-pair{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:7px!important}
+  #her-world .dossier-collage{
+    grid-template-columns:repeat(2,minmax(0,1fr))!important;
+    gap:14px 9px!important;padding:8px 5px 18px!important;
+  }
+  #her-world .dossier-collage>.d-hero-photo{
+    width:min(72%,390px)!important;margin:20px auto 16px!important;
+  }
+  #her-world .dossier-collage>.d-info-sheet{width:88%!important;margin:0 auto 8px!important}
+  #her-world .dossier-collage>.d-sticker{
+    width:clamp(54px,20%,92px)!important;max-width:92px!important;
+  }
+  #her-world .dossier-collage>.d-minecraft{top:25px!important;left:0!important}
+  #her-world .dossier-collage>.d-pony{top:25px!important;right:0!important}
+  #her-world .dossier-collage>.d-coraline{top:145px!important;right:0!important}
+  #her-world .dossier-collage>.d-gravity{top:190px!important;left:0!important}
+  #her-world .dossier-collage>.d-demogorgon{top:300px!important;left:0!important;width:clamp(48px,16%,76px)!important}
+  #her-world .dossier-collage>.d-spongebob{top:300px!important;right:0!important}
+  #her-world .dossier-collage>.d-facts,
+  #her-world .dossier-collage>.d-secret,
+  #her-world .dossier-collage>.d-preferences{grid-column:1/-1!important}
+  #her-world .dossier-collage>.d-mini-photo{grid-column:span 1!important}
+  #her-world .d-art-pair{gap:7px!important}
+  #her-world .d-art-pair figure{padding:4px 4px 7px!important}
 }
 @media(max-width:400px){
- #her-world .dossier-collage>.d-hero-photo{width:min(72%,330px)!important}
- #her-world .dossier-collage>.d-sticker{width:clamp(48px,16%,72px)!important}
- #her-world .dossier-collage>.d-demogorgon{width:clamp(42px,13%,62px)!important}
- #her-world .d-paper{padding:13px 11px 15px!important}
-}
-</style>
-
-
-<style id="dossier-sticker-photo-zone-fix">
-/* Anchor the cut-outs to the portrait zone, not percentages of the full long page. */
-@media(min-width:761px){
- #her-world .dossier-collage>.d-minecraft{top:34px!important;left:3%!important}
- #her-world .dossier-collage>.d-pony{top:28px!important;right:3%!important}
- #her-world .dossier-collage>.d-coraline{top:178px!important;right:0!important}
- #her-world .dossier-collage>.d-gravity{top:230px!important;left:0!important}
- #her-world .dossier-collage>.d-demogorgon{top:350px!important;left:4%!important}
- #her-world .dossier-collage>.d-spongebob{top:350px!important;right:3%!important}
-}
-@media(max-width:760px){
- #her-world .dossier-collage>.d-minecraft{top:25px!important;left:0!important}
- #her-world .dossier-collage>.d-pony{top:25px!important;right:0!important}
- #her-world .dossier-collage>.d-coraline{top:145px!important;right:0!important}
- #her-world .dossier-collage>.d-gravity{top:190px!important;left:0!important}
- #her-world .dossier-collage>.d-demogorgon{top:300px!important;left:0!important}
- #her-world .dossier-collage>.d-spongebob{top:300px!important;right:0!important}
+  #her-world .dossier-collage>.d-hero-photo{width:min(74%,330px)!important}
+  #her-world .dossier-collage>.d-sticker{width:clamp(48px,19%,76px)!important}
+  #her-world .dossier-collage>.d-demogorgon{width:clamp(42px,15%,62px)!important}
+  #her-world .d-paper{padding:13px 11px 15px!important}
+  #her-world .d-art-pair{gap:6px!important}
+  #her-world .d-art-pair figure figcaption{font-size:9px!important}
 }
 </style>
 
