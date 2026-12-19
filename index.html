@@ -3653,4 +3653,123 @@ body.world-mode #her-world{
 }
 </style>
 
+
+<style id="dossier-layout-clean-rebuild-2026-12-19">
+/* Clean, readable dossier: one central portrait, decorative cut-outs, then orderly paper sections. */
+#her-world .dossier-wrap{overflow:visible!important}
+#her-world .dossier-collage{
+ position:relative!important;display:grid!important;
+ grid-template-columns:repeat(2,minmax(0,1fr))!important;
+ grid-auto-flow:row!important;grid-auto-rows:auto!important;
+ align-items:start!important;gap:20px 18px!important;
+ height:auto!important;min-height:0!important;
+ padding:12px 14px 24px!important;overflow:visible!important;
+}
+#her-world .dossier-collage>.d-hero-photo{
+ position:relative!important;grid-column:1/-1!important;grid-row:auto!important;
+ justify-self:center!important;width:min(54%,540px)!important;max-width:540px!important;
+ margin:12px auto 18px!important;z-index:2!important;
+ padding:10px 10px 17px!important;background:#fff!important;
+ border:1px solid #e6d8d1!important;box-shadow:4px 9px 18px #563a4326!important;
+ transform:rotate(-1.2deg)!important;
+}
+#her-world .d-hero-photo .d-photo-window{
+ display:block!important;width:100%!important;height:auto!important;min-height:0!important;
+ aspect-ratio:auto!important;overflow:visible!important;background:transparent!important;
+ border:0!important;padding:0!important;
+}
+#her-world .d-hero-photo .d-photo-window:before{display:none!important}
+#her-world .d-hero-photo .d-photo-window img{
+ display:block!important;width:100%!important;height:auto!important;max-height:none!important;
+ aspect-ratio:auto!important;object-fit:contain!important;object-position:center top!important;
+}
+#her-world .d-hero-photo .d-photo-caption{padding-top:9px!important}
+#her-world .dossier-collage>.d-info-sheet{
+ position:relative!important;grid-column:1/-1!important;grid-row:auto!important;
+ width:min(76%,760px)!important;justify-self:center!important;margin:0 auto 8px!important;
+ transform:rotate(.5deg)!important;z-index:2!important;
+}
+/* Reference images are transparent cut-outs, never cards. All six sit around the portrait. */
+#her-world .dossier-collage>.d-sticker{
+ position:absolute!important;display:block!important;flex:none!important;
+ width:clamp(76px,11%,132px)!important;max-width:132px!important;min-width:0!important;
+ height:auto!important;margin:0!important;padding:0!important;
+ background:transparent!important;border:0!important;border-radius:0!important;
+ box-shadow:none!important;overflow:visible!important;text-align:center!important;
+}
+#her-world .dossier-collage>.d-sticker img{
+ display:block!important;width:100%!important;height:auto!important;max-height:none!important;
+ object-fit:contain!important;object-position:center!important;
+ filter:drop-shadow(2px 5px 5px #49313a35)!important;
+ mix-blend-mode:multiply!important;
+}
+#her-world .dossier-collage>.d-sticker span{display:none!important}
+#her-world .dossier-collage>.d-minecraft{top:3.5%!important;left:4%!important;right:auto!important;bottom:auto!important;transform:rotate(-8deg)!important;z-index:8!important}
+#her-world .dossier-collage>.d-pony{top:2%!important;right:4%!important;left:auto!important;bottom:auto!important;transform:rotate(7deg)!important;z-index:9!important}
+#her-world .dossier-collage>.d-coraline{top:24%!important;right:1%!important;left:auto!important;bottom:auto!important;transform:rotate(5deg)!important;z-index:10!important}
+#her-world .dossier-collage>.d-gravity{top:29%!important;left:1%!important;right:auto!important;bottom:auto!important;transform:rotate(-7deg)!important;z-index:9!important}
+#her-world .dossier-collage>.d-demogorgon{top:43%!important;left:4%!important;right:auto!important;bottom:auto!important;width:clamp(66px,9%,108px)!important;transform:rotate(-4deg)!important;z-index:8!important;background:transparent!important}
+#her-world .dossier-collage>.d-spongebob{top:43%!important;right:3%!important;left:auto!important;bottom:auto!important;transform:rotate(6deg)!important;z-index:8!important}
+#her-world .dossier-collage>.d-childhood,
+#her-world .dossier-collage>.d-hobby,
+#her-world .dossier-collage>.d-likes,
+#her-world .dossier-collage>.d-facts,
+#her-world .dossier-collage>.d-secret,
+#her-world .dossier-collage>.d-preferences{
+ position:relative!important;grid-row:auto!important;align-self:start!important;
+ width:auto!important;max-width:none!important;min-width:0!important;
+ margin:0!important;transform:none!important;z-index:1!important;
+}
+#her-world .dossier-collage>.d-childhood{grid-column:1/-1!important}
+#her-world .dossier-collage>.d-hobby{grid-column:1/-1!important}
+#her-world .dossier-collage>.d-likes{grid-column:1/-1!important}
+#her-world .dossier-collage>.d-facts{grid-column:1!important}
+#her-world .dossier-collage>.d-secret{grid-column:2!important}
+#her-world .dossier-collage>.d-preferences{grid-column:1/-1!important}
+#her-world .dossier-collage>.d-mini-photo{
+ position:relative!important;grid-row:auto!important;grid-column:span 1!important;
+ width:auto!important;max-width:none!important;min-width:0!important;
+ margin:0!important;align-self:start!important;transform:none!important;z-index:1!important;
+}
+#her-world .dossier-collage>.d-mini-photo .d-photo-window{
+ display:block!important;width:100%!important;height:auto!important;min-height:0!important;
+ aspect-ratio:auto!important;overflow:hidden!important;
+}
+#her-world .dossier-collage>.d-mini-photo .d-photo-window img{
+ display:block!important;width:100%!important;height:auto!important;max-height:none!important;
+ aspect-ratio:auto!important;object-fit:contain!important;
+}
+#her-world .dossier-collage>.d-bottom-note{
+ position:relative!important;grid-column:1/-1!important;grid-row:auto!important;
+ justify-self:stretch!important;width:auto!important;max-width:none!important;
+ margin:0!important;transform:rotate(-.5deg)!important;z-index:1!important;
+}
+#her-world .d-art-pair{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important;align-items:start!important}
+#her-world .d-art-pair figure{width:100%!important;min-width:0!important;height:auto!important;min-height:0!important;margin:0!important;overflow:visible!important}
+#her-world .d-art-pair figure img{display:block!important;width:100%!important;height:auto!important;max-height:none!important;aspect-ratio:auto!important;object-fit:contain!important;object-position:center top!important}
+@media(max-width:760px){
+ #her-world .dossier-collage{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:14px 10px!important;padding:8px 5px 18px!important}
+ #her-world .dossier-collage>.d-hero-photo{width:min(70%,390px)!important;margin:20px auto 16px!important}
+ #her-world .dossier-collage>.d-info-sheet{width:88%!important;margin:0 auto 8px!important}
+ #her-world .dossier-collage>.d-sticker{width:clamp(54px,17%,96px)!important;max-width:96px!important}
+ #her-world .dossier-collage>.d-minecraft{top:2.5%!important;left:1%!important}
+ #her-world .dossier-collage>.d-pony{top:2%!important;right:1%!important}
+ #her-world .dossier-collage>.d-coraline{top:19%!important;right:0!important}
+ #her-world .dossier-collage>.d-gravity{top:25%!important;left:0!important}
+ #her-world .dossier-collage>.d-demogorgon{top:36%!important;left:1%!important;width:clamp(48px,14%,78px)!important}
+ #her-world .dossier-collage>.d-spongebob{top:36%!important;right:1%!important}
+ #her-world .dossier-collage>.d-facts{grid-column:1/-1!important}
+ #her-world .dossier-collage>.d-secret{grid-column:1/-1!important}
+ #her-world .dossier-collage>.d-preferences{grid-column:1/-1!important}
+ #her-world .dossier-collage>.d-mini-photo{grid-column:span 1!important}
+ #her-world .d-art-pair{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:7px!important}
+}
+@media(max-width:400px){
+ #her-world .dossier-collage>.d-hero-photo{width:min(72%,330px)!important}
+ #her-world .dossier-collage>.d-sticker{width:clamp(48px,16%,72px)!important}
+ #her-world .dossier-collage>.d-demogorgon{width:clamp(42px,13%,62px)!important}
+ #her-world .d-paper{padding:13px 11px 15px!important}
+}
+</style>
+
 </body></html>
