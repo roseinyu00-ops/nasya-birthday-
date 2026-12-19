@@ -3397,6 +3397,30 @@ body.world-mode #her-world{
  #her-world .d-art-pair{gap:6px!important}
  #her-world .d-art-pair figure figcaption{font-size:9px!important}
 }
+
+/* Sticker cut-outs: no paper tiles, cream fills, borders or rectangular shadows. */
+#her-world .d-photo-stage>.d-sticker,
+#her-world .d-photo-stage>.d-sticker::before,
+#her-world .d-photo-stage>.d-sticker::after{
+  background:transparent!important;
+  background-color:transparent!important;
+  border:0!important;
+  outline:0!important;
+  box-shadow:none!important;
+  border-radius:0!important;
+}
+#her-world .d-photo-stage>.d-sticker img{
+  display:block!important;
+  background:transparent!important;
+  background-color:transparent!important;
+  border:0!important;
+  outline:0!important;
+  box-shadow:none!important;
+  mix-blend-mode:multiply!important;
+  filter:drop-shadow(1px 3px 3px #49313a22)!important;
+}
+#her-world .d-photo-stage>.d-sticker span,
+#her-world .d-photo-stage>.d-sticker figcaption{display:none!important}
 </style>
 
 </body></html>
