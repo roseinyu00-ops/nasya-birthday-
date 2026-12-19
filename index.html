@@ -2059,9 +2059,8 @@ body.world-minecraft:after{background-image:linear-gradient(180deg,#182c1b33,#18
   <figure class="d-cutout d-cutout-rarity" aria-label="Рарити"><div class="rarity-pony"><i></i><b>✦</b><em></em></div><span>Rarity ♡</span></figure>
   <figure class="d-cutout d-cutout-bill" aria-label="Билл Шифр и дневник номер 3"><div class="bill-shape"><b>◉</b><i></i></div><span>JOURNAL № 3</span></figure>
   <figure class="d-cutout d-cutout-jelly" aria-label="Медуза Спанч Боба"><div class="jelly-shape"><i></i><i></i><i></i><i></i></div><span>jellyfish fields</span></figure>
-  <div class="dossier-paper-note d-note-bottom"><small>ODD LITTLE DETAILS</small><h3>заметки на полях</h3><p>Детский поп, мечта о торте с моего дня рождения и статус «тру Ева» — всё задокументировано.</p><span>всё самое настюшкино ♡</span></div>
+  <div class="dossier-paper-note d-note-bottom"><small>ODD LITTLE DETAILS</small><h3>заметки на полях</h3><p>Детский поп, мечта о торте с моего дня рождения и статус «тру Ева» — всё задокументировано.</p><p class="d-note-music"><b>на повторе:</b> Даня Кашин · Мазелов · Хаски · японщина · Славик КПСС · Стинтик ам...</p><span>всё самое настюшкино ♡</span></div>
   <div class="d-edge-tag d-tag-apple">🍎 Applejack</div><div class="d-edge-tag d-tag-twilight">✦ Twilight</div><div class="d-edge-tag d-tag-luca">🐟 Лука</div><div class="d-edge-tag d-tag-puhlya">☁ Пухля</div>
-  <div class="dossier-music-note"><b>на повторе</b><span>Даня Кашин · Мазелов · Хаски · японщина · Славик КПСС · Стинтик ам...</span></div>
 </div></div>
 <div class="dossier-modal" id="dossier-modal" onclick="if(event.target===this)this.classList.remove('open')"><div class="dossier-modal-card"><button class="dossier-modal-close" type="button" onclick="document.getElementById('dossier-modal').classList.remove('open')">×</button><h3 id="dossier-modal-title">Личный архив</h3><img id="dossier-modal-image" alt="" style="display:none"><p id="dossier-modal-copy"></p></div></div>
 </div>
@@ -3275,6 +3274,8 @@ body.world-mode #her-world{
 #her-world .dossier-paper-note h3{font:26px 'Caveat',cursive;color:#9a6074;margin:0 0 8px}
 #her-world .dossier-paper-note p{font:15px/1.45 'Cormorant Garamond',serif;margin:0}
 #her-world .dossier-paper-note>span{display:block;text-align:right;margin-top:9px;color:#ae7488;font:18px 'Caveat',cursive}
+#her-world .d-note-music{margin:7px 0 0!important;font:11px/1.35 'Special Elite',serif!important;color:#8e7377!important}
+#her-world .d-note-music b{color:#a66c80}
 #her-world .d-note-left{left:5%;top:185px;width:25%;transform:rotate(-3deg)}
 #her-world .d-note-right{right:4%;top:185px;width:25%;transform:rotate(2.5deg)}
 #her-world .d-info-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px 8px}
@@ -3310,9 +3311,6 @@ body.world-mode #her-world{
 #her-world .d-note-bottom{left:31%;bottom:44px;width:38%;transform:rotate(-1.5deg);z-index:2}
 #her-world .d-edge-tag{position:absolute;z-index:7;padding:5px 9px;background:#fff8f4;border:1px dashed #d7aab8;box-shadow:2px 3px 7px #58404a22;color:#9c6879;font:15px 'Caveat',cursive}
 #her-world .d-tag-apple{left:29%;top:35px;transform:rotate(-7deg)}#her-world .d-tag-twilight{right:28%;top:174px;transform:rotate(5deg)}#her-world .d-tag-luca{left:31%;bottom:20px;transform:rotate(-4deg)}#her-world .d-tag-puhlya{right:29%;bottom:18px;transform:rotate(4deg)}
-#her-world .dossier-music-note{position:absolute;left:31%;top:630px;width:38%;z-index:3;text-align:center;color:#936b78}
-#her-world .dossier-music-note b{display:block;font:17px 'Caveat',cursive}
-#her-world .dossier-music-note span{display:block;font:11px/1.4 'Special Elite',serif}
 @media(max-width:760px){
  #her-world .dossier-collage.d-one-sheet{height:790px!important;margin:0 auto 12px!important}
  #her-world .d-one-sheet .d-hero-photo{top:160px!important;left:50%!important;width:48%!important;height:390px!important;padding:7px 7px 29px!important}
@@ -3330,8 +3328,6 @@ body.world-mode #her-world{
  #her-world .d-cutout-jelly{right:3%;bottom:120px;width:78px;height:90px}
  #her-world .d-cutout>span{font-size:11px}
  #her-world .d-note-bottom{bottom:23px}
- #her-world .dossier-music-note{left:23%;top:570px;width:54%}
- #her-world .dossier-music-note span{font-size:9px}
  #her-world .d-edge-tag{font-size:11px;padding:3px 5px}
  #her-world .d-tag-apple{left:2%;top:126px}#her-world .d-tag-twilight{right:2%;top:268px}
  #her-world .d-tag-luca{left:24%;bottom:6px}#her-world .d-tag-puhlya{right:24%;bottom:6px}
@@ -3347,7 +3343,6 @@ body.world-mode #her-world{
  #her-world .d-cutout-rarity{width:68px;height:88px}
  #her-world .d-cutout-bill{width:68px;height:83px}
  #her-world .d-cutout-jelly{width:68px;height:80px}
- #her-world .dossier-music-note{top:555px}
 }
 </style>
 
