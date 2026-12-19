@@ -3642,4 +3642,15 @@ body.world-mode #her-world{
 }
 </style>
 
+
+<style id="dossier-collage-mini-photo-placement-fix">
+#her-world .dossier-collage>.d-mini-photo:not(:last-of-type){grid-column:1/7!important;grid-row:34/40!important}
+#her-world .dossier-collage>.d-mini-photo:last-of-type{grid-column:7/13!important;grid-row:34/40!important}
+@media(max-width:760px){
+ #her-world .dossier-collage>.d-mini-photo:not(:last-of-type){grid-column:1/4!important;grid-row:56/62!important}
+ #her-world .dossier-collage>.d-mini-photo:last-of-type{grid-column:4/7!important;grid-row:56/62!important}
+ #her-world .d-bottom-note{grid-row:62/64!important}
+}
+</style>
+
 </body></html>
