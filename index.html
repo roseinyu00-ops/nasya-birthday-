@@ -2062,7 +2062,7 @@ body.world-minecraft:after{background-image:linear-gradient(180deg,#182c1b33,#18
 <section class="d-piece d-paper d-facts d-reveal" style="--tilt:-1.5deg"><small>ODD LITTLE DETAILS</small><h3>интересные факты</h3><ul class="d-fact-list"><li>Настюшка — любительница детских поп.</li><li>Настя всё ещё мечтает о торте с моего дня рождения.</li><li>Настя — тру Ева.</li></ul><span class="scribble">зафиксировано в архиве ♡</span></section>
 <figure class="d-piece d-sticker d-pony d-reveal" style="--tilt:2deg"><svg viewBox="0 0 150 140" aria-label="Волшебная пони с цветной гривой и знаком звезды"><path d="M31 71Q20 38 49 27Q77 12 101 39L119 50L110 67L127 78L113 92L105 117L88 108L79 91L56 98L41 88Z" fill="#d6b5e9" stroke="#87679c" stroke-width="4"/><path d="M38 47Q20 18 50 16Q70 14 78 38Q88 12 108 26Q121 38 99 57" fill="none" stroke="#e8a2b9" stroke-width="10" stroke-linecap="round"/><circle cx="88" cy="63" r="4" fill="#493942"/><path d="M55 78l5-10 5 10 11 2-8 7 2 10-10-5-9 5 2-10-8-7Z" fill="#fff4a8" stroke="#bd91c9" stroke-width="2"/><path d="M35 75Q18 93 28 111" fill="none" stroke="#87679c" stroke-width="6" stroke-linecap="round"/></svg><span>немного магии и cutie marks</span></figure>
 <figure class="d-piece d-sticker d-spongebob d-reveal" style="--tilt:-1.5deg"><svg viewBox="0 0 150 140" aria-label="Жёлтая морская звёздочка и пузыри"><path d="M42 35Q51 22 63 35L75 45L88 32Q102 26 108 42L103 60L119 73Q128 89 110 97L92 98L86 119Q75 132 62 118L56 99L35 102Q18 95 26 78L42 65Z" fill="#f3d45c" stroke="#c69b39" stroke-width="4"/><circle cx="58" cy="64" r="5" fill="#493942"/><circle cx="85" cy="64" r="5" fill="#493942"/><path d="M59 81Q73 94 88 80" fill="none" stroke="#9b5360" stroke-width="4" stroke-linecap="round"/><circle cx="22" cy="27" r="8" fill="none" stroke="#8fc9d3" stroke-width="3"/><circle cx="121" cy="22" r="5" fill="none" stroke="#8fc9d3" stroke-width="2"/><circle cx="127" cy="116" r="7" fill="none" stroke="#8fc9d3" stroke-width="2"/></svg><span>подводная почта ♡</span></figure>
-<section class="d-piece d-paper d-secret d-reveal" style="--tilt:1deg"><small>CONFIDENTIAL · OPEN WHEN READY</small><h3>секретные заметки</h3><p>Некоторые записки не должны лежать на виду.</p><button type="button" onclick="this.nextElementSibling.classList.toggle('open')">открыть конверт ↗</button><div class="secret-answer">Здесь можно оставить личную шутку, тёплое пожелание или маленькое воспоминание, понятное только вам двоим. <span style="font:10px 'Special Elite',serif">[заменить своим текстом]</span></div></section>
+<section class="d-piece d-paper d-secret d-reveal" style="--tilt:1deg"><small>CONFIDENTIAL · OPEN WHEN READY</small><h3>секретные заметки</h3><p>Некоторые записки не должны лежать на виду.</p><button type="button" onclick="this.nextElementSibling.classList.toggle('open')">открыть конверт ↗</button><div class="secret-answer">Это секрет, но..... забудь подруга мои цифры удали с контакта не звони мне больше мне больше ничего не надо от тебя от тебя</div></section>
 <section class="d-piece d-paper d-preferences d-reveal" style="--tilt:-1deg"><small>LIKES / DISLIKES / LITTLE THINGS</small><h3>личные предпочтения</h3><div class="d-preference-group"><b>Музыка</b><p>Даня Кашин · Мазелов · Хаски · японщина какая-то · Славик КПСС · Стинтик ам...</p></div><div class="d-preference-group"><b>Персонажи</b><p>Коралинка · Эплджек · Рарити · Твайлайт · Варя дура · некий мистер С · Спанч Боб · Лука · Пухля</p></div><div class="d-preference-group"><b>Занятия и места</b><p>Квартира дядь Ромы · дом · квартира бабушки · шитьё · рисование · практика с детишками</p></div><span class="scribble">всё самое настюшкино ♡</span></section>
 <figure class="d-piece d-mini-photo d-reveal" style="--tilt:-3deg"><button class="d-photo-window" type="button" onclick="openDossierPhoto('Фотография из архива','Место для ещё одного настоящего снимка.',this)"><span class="d-photo-placeholder"><span class="camera">✧</span><b>фото № 02</b><small>ДОБАВИТЬ СНИМОК</small></span></button><figcaption class="d-photo-caption">маленький фрагмент истории</figcaption></figure>
 <figure class="d-piece d-mini-photo d-reveal" style="--tilt:2deg"><button class="d-photo-window" type="button" onclick="openDossierPhoto('Фотография из архива','Место для ещё одного настоящего снимка.',this)"><span class="d-photo-placeholder"><span class="camera">✧</span><b>фото № 03</b><small>ДОБАВИТЬ СНИМОК</small></span></button><figcaption class="d-photo-caption">из личной коллекции</figcaption></figure>
@@ -3175,5 +3175,82 @@ document.addEventListener('DOMContentLoaded',()=>{renderQuestion();});
 #her-world .d-info-sheet{background-color:#fff9ec!important}
 #her-world .d-sticker,
 #her-world .d-mini-photo{background-color:#fff!important}
+</style>
+
+<style id="dossier-header-nav-and-note-fix">
+/* The dossier heading is a light paper label, with readable dark lettering. */
+body.world-mode #her-world .section-head{
+  background:linear-gradient(135deg,#fff9f7,#f7e8ed)!important;
+  border:1px solid #e6c6d0!important;
+  border-radius:18px!important;
+  box-shadow:0 8px 24px #160d1238!important;
+  color:#59424b!important;
+  text-shadow:none!important;
+}
+body.world-mode #her-world .section-head small{
+  color:#986779!important;
+  opacity:1!important;
+  text-shadow:none!important;
+}
+body.world-mode #her-world .section-head h2{
+  color:#805565!important;
+  text-shadow:none!important;
+}
+body.world-mode #her-world .section-head .world-intro{
+  color:#765965!important;
+  text-shadow:none!important;
+}
+/* Keep the main section navigation visible while the dossier is open. */
+body.world-mode .wrap>nav{
+  display:flex!important;
+  position:fixed!important;
+  z-index:30!important;
+  top:8px!important;
+  left:50%!important;
+  transform:translateX(-50%)!important;
+  width:min(96vw,900px)!important;
+  max-height:76px!important;
+  overflow-y:auto!important;
+  justify-content:center!important;
+  align-content:center!important;
+  flex-wrap:wrap!important;
+  gap:6px!important;
+  margin:0!important;
+  padding:7px 9px!important;
+  background:#fff8fbeF!important;
+  border:1px solid #e8cbd3!important;
+  border-radius:18px!important;
+  box-shadow:0 5px 22px #160d1238!important;
+  backdrop-filter:blur(10px)!important;
+}
+body.world-mode .wrap>nav a{
+  color:#805565!important;
+  background:#fffafc!important;
+  border-color:#e8cbd3!important;
+  font-size:10px!important;
+  padding:7px 10px!important;
+}
+body.world-mode #her-world{
+  padding-top:100px!important;
+}
+@media(max-width:600px){
+  body.world-mode .wrap>nav{
+    top:5px!important;
+    width:calc(100vw - 12px)!important;
+    max-height:88px!important;
+    gap:4px!important;
+    padding:6px!important;
+  }
+  body.world-mode .wrap>nav a{
+    font-size:9px!important;
+    padding:6px 8px!important;
+  }
+  body.world-mode #her-world{padding-top:112px!important}
+}
+/* The revealed private note uses the supplied inside joke, not placeholder copy. */
+#her-world .d-secret .secret-answer{
+  color:#694957!important;
+  overflow-wrap:anywhere;
+}
 </style>
 </body></html>
